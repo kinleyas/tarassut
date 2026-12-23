@@ -1,0 +1,8 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "analiz", "runtimeExecutable": "node", "runtimeArgs": ["server.mjs"], "port": 4173 },
+    { "name": "analiz-ag", "runtimeExecutable": "node", "runtimeArgs": ["server.mjs", "--ag"], "port": 4173 },
+    { "name": "analiz-durgun", "runtimeExecutable": "node", "runtimeArgs": ["-e", "process.env.OTOMATIK='0';import('./server.mjs')"], "port": 4173 }
+  ]
+}

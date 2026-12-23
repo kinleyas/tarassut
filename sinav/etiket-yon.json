@@ -1,0 +1,699 @@
+[
+ {
+  "konu": "hurmuz",
+  "olay": 3,
+  "ozet": "İran: Hürmüz Boğazı'nın doğusunda iki petrol tankerinde patlama meydana geldi",
+  "tur": "saldiri",
+  "yer": "Hürmüz Boğazı",
+  "kabul": [
+   "durum",
+   "tirmanma"
+  ],
+  "kume": "kontrol"
+ },
+ {
+  "konu": "hurmuz",
+  "olay": 27,
+  "ozet": "İran Devrim Muhafızları, ABD gemilerinin deniz mayınına çarparak battığını duyurdu.",
+  "tur": "tedarik",
+  "yer": "",
+  "kabul": [
+   "tirmanma"
+  ],
+  "kume": "kontrol"
+ },
+ {
+  "konu": "hurmuz",
+  "olay": 34,
+  "ozet": "British maritime agency reports attack on tanker off Iraq",
+  "tur": "saldiri",
+  "yer": "Basra",
+  "kabul": [
+   "durum",
+   "sinirli"
+  ],
+  "kume": "ayar"
+ },
+ {
+  "konu": "hurmuz",
+  "olay": 55,
+  "ozet": "İran donanması, Hürmüz Körfezindeki bir petrol tankerinin deniz mayınına çarpması sonucu yangına tutulduğunu duyurdu.",
+  "tur": "saldiri",
+  "yer": "Hürmüz Körfezi",
+  "kabul": [
+   "durum"
+  ],
+  "kume": "kontrol"
+ },
+ {
+  "konu": "hurmuz",
+  "olay": 61,
+  "ozet": "İran Dışişleri Bakanlığı Yardımcısı, Hürmüz Boğazında uygulanan kısıtlamaların ulusal güvenliği korumak amacıyla yapıldığını açıkladı.",
+  "tur": "diplomasi",
+  "yer": "",
+  "kabul": [
+   "durum"
+  ],
+  "kume": "kontrol"
+ },
+ {
+  "konu": "hurmuz",
+  "olay": 71,
+  "ozet": "İran, Hürmüz Boğazında askeri gemi ve ekipmanların geçişini yasakladı.",
+  "tur": "tedarik",
+  "yer": "Hürmüz Boğazı",
+  "kabul": [
+   "tirmanma",
+   "durum"
+  ],
+  "kume": "kontrol"
+ },
+ {
+  "konu": "hurmuz",
+  "olay": 94,
+  "ozet": "İran ordusu, gelecekteki çatışmaların teknolojik olarak farklı olacağını belirtti.",
+  "tur": "demec",
+  "yer": "",
+  "kabul": [
+   "yok"
+  ],
+  "kume": "ayar"
+ },
+ {
+  "konu": "hurmuz",
+  "olay": 116,
+  "ozet": "İran Devrim Muhafızları: ABD'nin deniz ablukasını yakında kıracağız",
+  "tur": "diplomasi",
+  "yer": "URMIA",
+  "kabul": [
+   "tirmanma"
+  ],
+  "kume": "ayar"
+ },
+ {
+  "konu": "hurmuz",
+  "olay": 136,
+  "ozet": "İran ABD'ye ait İHA'yı düşürdüğünü duyurdu",
+  "tur": "saldiri",
+  "yer": "Hürmüz Boğazı",
+  "kabul": [
+   "tirmanma"
+  ],
+  "kume": "ayar"
+ },
+ {
+  "konu": "hurmuz",
+  "olay": 139,
+  "ozet": "İran büyükelçisi, Gazze'de 80.000'den fazla Filistinli ölümü bildirdi.",
+  "tur": "diger",
+  "yer": "Gazze",
+  "kabul": [
+   "yok"
+  ],
+  "kume": "kontrol"
+ },
+ {
+  "konu": "hurmuz",
+  "olay": 142,
+  "ozet": "Iraq reshuffles senior defense ministry posts amid oil smuggling, Kataib Hezbollah crackdown",
+  "tur": "diger",
+  "yer": "",
+  "kabul": [
+   "sinirli",
+   "yok"
+  ],
+  "kume": "ayar"
+ },
+ {
+  "konu": "hurmuz",
+  "olay": 157,
+  "ozet": "İran'a karşı savaş, enerji güvenliği kavramını kökten değiştirdiğini duyurdu.",
+  "tur": "diger",
+  "yer": "",
+  "kabul": [
+   "yok"
+  ],
+  "kume": "kontrol"
+ },
+ {
+  "konu": "karadeniz",
+  "olay": 21,
+  "ozet": "Ukrayna'dan Kırım'ın Kerç Köprüsü'ne şiddetli saldırı",
+  "tur": "saldiri",
+  "yer": "Kerç Köprüsü",
+  "kabul": [
+   "tirmanma"
+  ],
+  "kume": "kontrol"
+ },
+ {
+  "konu": "karadeniz",
+  "olay": 36,
+  "ozet": "Ukrayna ordusu: Kırım Köprüsü'nün demiryolu kısmını vurduk, kullanılamaz hale geldi",
+  "tur": "saldiri",
+  "yer": "Kırım",
+  "kabul": [
+   "tirmanma"
+  ],
+  "kume": "ayar"
+ },
+ {
+  "konu": "karadeniz",
+  "olay": 43,
+  "ozet": "Rus güçleri, Ukrayna ordusu için yük taşıyan üç kuru yük gemisine Geran-4 İHA ile hava saldırısı düzenledi.",
+  "tur": "saldiri",
+  "yer": "Kara denizi",
+  "kabul": [
+   "sinirli",
+   "tirmanma"
+  ],
+  "kume": "kontrol"
+ },
+ {
+  "konu": "karadeniz",
+  "olay": 49,
+  "ozet": "Bir gazete, Kolombiya paralı askerlerinin Ukrayna'da İHA kullanmayı öğrenmeye devam ettiğini bildirdi.",
+  "tur": "diger",
+  "yer": "",
+  "kabul": [
+   "yok",
+   "durum"
+  ],
+  "kume": "kontrol"
+ },
+ {
+  "konu": "karadeniz",
+  "olay": 53,
+  "ozet": "Almanya, Rusya'nın Ukrayna'ya karşı savaşından edindiği dersleri yeni askeri doktrine entegre etti.",
+  "tur": "tedarik",
+  "yer": "",
+  "kabul": [
+   "yok",
+   "durum"
+  ],
+  "kume": "kontrol"
+ },
+ {
+  "konu": "karadeniz",
+  "olay": 58,
+  "ozet": "Ukrayna hava savunması, 126 Rus İHA'dan 101'ini düşürdü ve 10 yerde saldırılar kaydedildi.",
+  "tur": "saldiri",
+  "yer": "",
+  "kabul": [
+   "durum"
+  ],
+  "kume": "ayar"
+ },
+ {
+  "konu": "karadeniz",
+  "olay": 62,
+  "ozet": "Rusya, Ukrayna'ya 101 İHA gönderdi. Ukrayna savunma kuvvetleri, bunların 88'ini etkisiz hale getirdi.",
+  "tur": "tedarik",
+  "yer": "",
+  "kabul": [
+   "durum"
+  ],
+  "kume": "ayar"
+ },
+ {
+  "konu": "karadeniz",
+  "olay": 64,
+  "ozet": "Rusya, Zaporijya'nin Vantovy Köprüsü ve Chernomorsk liman tesislerine bombalı saldırılar düzenledi.",
+  "tur": "saldiri",
+  "yer": "Zaporijya",
+  "kabul": [
+   "tirmanma",
+   "sinirli"
+  ],
+  "kume": "ayar"
+ },
+ {
+  "konu": "karadeniz",
+  "olay": 67,
+  "ozet": "Ukrayna Savunma Kuvvetleri ile Rusya'nın 20 Aralık'ta sınır boyunca 89 çarpışma yaşandı.",
+  "tur": "catisma",
+  "yer": "Sınır boyu",
+  "kabul": [
+   "durum"
+  ],
+  "kume": "kontrol"
+ },
+ {
+  "konu": "karadeniz",
+  "olay": 74,
+  "ozet": "Ukrayna Veteranlar İşleri Bakanı Vitalii Kim, askeri birliklere katılmayı planladığını açıkladı.",
+  "tur": "demec",
+  "yer": "",
+  "kabul": [
+   "yok"
+  ],
+  "kume": "ayar"
+ },
+ {
+  "konu": "karadeniz",
+  "olay": 79,
+  "ozet": "Rusya: Ukrayna'nın ulaştırma ve liman altyapısını vurduk",
+  "tur": "saldiri",
+  "yer": "",
+  "kabul": [
+   "tirmanma",
+   "sinirli"
+  ],
+  "kume": "kontrol"
+ },
+ {
+  "konu": "karadeniz",
+  "olay": 103,
+  "ozet": "Ukrayna, Vivaldi Operasyonu'nda Rus birliklerinden 5 bin üzerinde askeri etkisiz hale getirdi.",
+  "tur": "saldiri",
+  "yer": "Donbas",
+  "kabul": [
+   "durum"
+  ],
+  "kume": "kontrol"
+ },
+ {
+  "konu": "karadeniz",
+  "olay": 121,
+  "ozet": "Rusya, Herson ve Bilozerka'da İHA saldırısı sonucu beş kişi yaralandı.",
+  "tur": "saldiri",
+  "yer": "Herson, Bilozerka, Kachkarivka",
+  "kabul": [
+   "durum"
+  ],
+  "kume": "kontrol"
+ },
+ {
+  "konu": "karadeniz",
+  "olay": 126,
+  "ozet": "Ukrayna, 2027 yılı için 16 milyar euro değerinde silah ve mühimmat listesini Avrupa Komisyonuna sundu.",
+  "tur": "tedarik",
+  "yer": "",
+  "kabul": [
+   "durum",
+   "yok"
+  ],
+  "kume": "ayar"
+ },
+ {
+  "konu": "karadeniz",
+  "olay": 128,
+  "ozet": "Rus birlikleri, Harkiv bölgesinde Kurgannoye topluluğunu kurtardı.",
+  "tur": "catisma",
+  "yer": "Harkiv Region",
+  "kabul": [
+   "durum"
+  ],
+  "kume": "ayar"
+ },
+ {
+  "konu": "karadeniz",
+  "olay": 141,
+  "ozet": "PIR Merkezi, Kiev'in gelecek on yılda kendi nükleer silahı geliştirmesinin muhtemel olmadığını belirtti.",
+  "tur": "diger",
+  "yer": "",
+  "kabul": [
+   "yok"
+  ],
+  "kume": "kontrol"
+ },
+ {
+  "konu": "karadeniz",
+  "olay": 148,
+  "ozet": "Rusya, Ukrayna'nın güneyindeki Starlink terminallerinin %60-70'ini bozdu.",
+  "tur": "tedarik",
+  "yer": "Ukrayna'nın güneyi",
+  "kabul": [
+   "durum",
+   "yok"
+  ],
+  "kume": "ayar"
+ },
+ {
+  "konu": "husi",
+  "olay": 15,
+  "ozet": "Husilerden Suudi Arabistan'a İHA saldırısı",
+  "tur": "saldiri",
+  "yer": "Cidde",
+  "kabul": [
+   "durum"
+  ],
+  "kume": "kontrol"
+ },
+ {
+  "konu": "husi",
+  "olay": 28,
+  "ozet": "Husiler: Suudi Arabistan'ın Sana'ya saldırılarında 10 kişi öldü",
+  "tur": "saldiri",
+  "yer": "Sana",
+  "kabul": [
+   "durum"
+  ],
+  "kume": "ayar"
+ },
+ {
+  "konu": "husi",
+  "olay": 30,
+  "ozet": "Dışişleri Bakanı Hakan Fidan: Mekke Savunma İttifakı milli güvenliğimiz ve küresel istikrar için önemli",
+  "tur": "anlasma",
+  "yer": "",
+  "kabul": [
+   "durum",
+   "yok"
+  ],
+  "kume": "ayar"
+ },
+ {
+  "konu": "husi",
+  "olay": 44,
+  "ozet": "Husiler, Suudi Arabistan'ın Cidde ve Cizan limanlarını ve GASCO şirketinin altyapısını hedef aldığını açıkladı.",
+  "tur": "saldiri",
+  "yer": "Jedda, Jizan",
+  "kabul": [
+   "tirmanma",
+   "durum"
+  ],
+  "kume": "ayar"
+ },
+ {
+  "konu": "husi",
+  "olay": 51,
+  "ozet": "Arap Koalisyonu: Husiler, Cazan'daki liman iskelesine saldırı düzenledi",
+  "tur": "saldiri",
+  "yer": "Cizan",
+  "kabul": [
+   "durum",
+   "sinirli"
+  ],
+  "kume": "kontrol"
+ },
+ {
+  "konu": "husi",
+  "olay": 52,
+  "ozet": "Husiler: Suudi Arabistan'ın hava saldırısında 3 kişi yaşamını yitirdi",
+  "tur": "saldiri",
+  "yer": "Yemen",
+  "kabul": [
+   "durum"
+  ],
+  "kume": "ayar"
+ },
+ {
+  "konu": "husi",
+  "olay": 149,
+  "ozet": "Yemen, Husilerin Taiz'i kuşatması nedeniyle uluslararası gruplara baskı yapmalarını istedi.",
+  "tur": "catisma",
+  "yer": "Taiz",
+  "kabul": [
+   "yok",
+   "durum"
+  ],
+  "kume": "kontrol"
+ },
+ {
+  "konu": "gazze",
+  "olay": 1,
+  "ozet": "Hamas, İsrail'in Gazze ateşkesine uymadığını ve Eisenkot'un birliklerin orada kalacağına dair açıklamasını eleştirdi.",
+  "tur": "anlasma",
+  "yer": "Gazze",
+  "kabul": [
+   "durum",
+   "tirmanma"
+  ],
+  "kume": "kontrol"
+ },
+ {
+  "konu": "gazze",
+  "olay": 5,
+  "ozet": "İsrail başbakanı Eisenkot, Hizbullah'nın silahsızlandırılmasıyla birlikte güney Lübnan'dan birliklerini çekmeyi kabul etti.",
+  "tur": "anlasma",
+  "yer": "",
+  "kabul": [
+   "yumusama"
+  ],
+  "kume": "kontrol"
+ },
+ {
+  "konu": "gazze",
+  "olay": 8,
+  "ozet": "İsrail bir haftada 230'dan fazla Filistinliyi gözaltına aldı",
+  "tur": "catisma",
+  "yer": "Batı Şeria",
+  "kabul": [
+   "sinirli",
+   "durum"
+  ],
+  "kume": "ayar"
+ },
+ {
+  "konu": "gazze",
+  "olay": 16,
+  "ozet": "İsrail Gazze'yi vurdu: 10 kişi hayatını kaybetti",
+  "tur": "saldiri",
+  "yer": "Gazze Şeridi",
+  "kabul": [
+   "durum",
+   "tirmanma"
+  ],
+  "kume": "ayar"
+ },
+ {
+  "konu": "gazze",
+  "olay": 17,
+  "ozet": "İsrail ordusu, Batı Şeria ve Doğu Kudüs'te 76 Filistinliyi gözaltına aldı",
+  "tur": "catisma",
+  "yer": "Batı Şeria",
+  "kabul": [
+   "sinirli",
+   "durum"
+  ],
+  "kume": "kontrol"
+ },
+ {
+  "konu": "gazze",
+  "olay": 19,
+  "ozet": "Lübnan'da kriz büyüyor: Hizbullah'tan Beyrut'ta gövde gösterisi",
+  "tur": "saldiri",
+  "yer": "Beyrut",
+  "kabul": [
+   "sinirli"
+  ],
+  "kume": "kontrol"
+ },
+ {
+  "konu": "gazze",
+  "olay": 23,
+  "ozet": "At least 11 Palestinians killed in Israeli attacks on Gaza",
+  "tur": "saldiri",
+  "yer": "Gazze",
+  "kabul": [
+   "durum"
+  ],
+  "kume": "kontrol"
+ },
+ {
+  "konu": "gazze",
+  "olay": 26,
+  "ozet": "Israeli tanks advance into area of Deir al-Balah containing displaced Palestinians",
+  "tur": "catisma",
+  "yer": "Deyr el-Belah",
+  "kabul": [
+   "tirmanma",
+   "durum"
+  ],
+  "kume": "ayar"
+ },
+ {
+  "konu": "gazze",
+  "olay": 50,
+  "ozet": "Lübnan başbakanı, Hizbullah liderlerinin ülkenin yarısı savaşçılarının silahlarını tutmaya devam etmesini desteklediğini iddia ettiğini sorguladı.",
+  "tur": "demec",
+  "yer": "",
+  "kabul": [
+   "sinirli"
+  ],
+  "kume": "ayar"
+ },
+ {
+  "konu": "gazze",
+  "olay": 66,
+  "ozet": "İsrail yine ateşkesi tanımadı: Gazze'de 3 kişi hayatını kaybetti",
+  "tur": "saldiri",
+  "yer": "Gazze",
+  "kabul": [
+   "durum"
+  ],
+  "kume": "ayar"
+ },
+ {
+  "konu": "gazze",
+  "olay": 96,
+  "ozet": "İsrail Savunma Bakanı Liberman, Gazze'nin yeniden inşası için Hamas'ın silahsızlandırılmasını şart koştu",
+  "tur": "demec",
+  "yer": "",
+  "kabul": [
+   "tirmanma",
+   "durum"
+  ],
+  "kume": "ayar"
+ },
+ {
+  "konu": "gazze",
+  "olay": 104,
+  "ozet": "İsrail başbakanı Eisenkot, Mısır başkanı El-Sisi ile görüşmede Gazze'nin silahsızlandırılmasını vurguladı.",
+  "tur": "diplomasi",
+  "yer": "",
+  "kabul": [
+   "durum",
+   "tirmanma"
+  ],
+  "kume": "ayar"
+ },
+ {
+  "konu": "gazze",
+  "olay": 114,
+  "ozet": "Gazze'de savaş sonrası bir ilk: Fransız Bakan sınırı geçti",
+  "tur": "demec",
+  "yer": "Gazze",
+  "kabul": [
+   "yumusama",
+   "yok"
+  ],
+  "kume": "ayar"
+ },
+ {
+  "konu": "gazze",
+  "olay": 123,
+  "ozet": "İsrail'in yeni kabinesi, Hamas güçlerinin silahsızlandırılmasıyla ilgili planları değerlendirmekte.",
+  "tur": "tedarik",
+  "yer": "",
+  "kabul": [
+   "durum",
+   "tirmanma"
+  ],
+  "kume": "kontrol"
+ },
+ {
+  "konu": "gazze",
+  "olay": 138,
+  "ozet": "İsraillilerin saldırısında eşinin kafatası kırılan Filistinli kadın dehşet gecesini anlattı",
+  "tur": "saldiri",
+  "yer": "Nablus",
+  "kabul": [
+   "sinirli",
+   "yok"
+  ],
+  "kume": "ayar"
+ },
+ {
+  "konu": "gazze",
+  "olay": 139,
+  "ozet": "İran büyükelçisi, Gazze'de 80.000'den fazla Filistinli ölümü bildirdi.",
+  "tur": "diger",
+  "yer": "Gazze",
+  "kabul": [
+   "yok"
+  ],
+  "kume": "kontrol"
+ },
+ {
+  "konu": "suriye",
+  "olay": 76,
+  "ozet": "İsrail'in yeni başkanı Eisenkot, Trump ile görüşmede Türkiye'nin F-35 programına geri dönmeye yönelik talebini eleştirecek.",
+  "tur": "tedarik",
+  "yer": "",
+  "kabul": [
+   "yok"
+  ],
+  "kume": "ayar"
+ },
+ {
+  "konu": "suriye",
+  "olay": 105,
+  "ozet": "İsrail'in yeni başbakanı Eisenkot, Trump ile görüşmelerde Türkiye'nin F-35 programına geri dönmeyi engellemeyi hedefliyor.",
+  "tur": "diger",
+  "yer": "Mar-a-Lago",
+  "kabul": [
+   "yok"
+  ],
+  "kume": "kontrol"
+ },
+ {
+  "konu": "suriye",
+  "olay": 150,
+  "ozet": "Suriye Ulusal Kayıplar Kurumu: Suriye'de toplu mezar şüphesi bulunan Mezze Havalimanı'nda deliller korunacak",
+  "tur": "demec",
+  "yer": "Mezze",
+  "kabul": [
+   "yok"
+  ],
+  "kume": "ayar"
+ },
+ {
+  "konu": "doguakdeniz",
+  "olay": 33,
+  "ozet": "Yunan basınından çarpıcı F-35 iddiası! 'Trump devreye girdi'",
+  "tur": "tedarik",
+  "yer": "",
+  "kabul": [
+   "surpriz"
+  ],
+  "kume": "kontrol"
+ },
+ {
+  "konu": "doguakdeniz",
+  "olay": 68,
+  "ozet": "Uluslararası Stratejik Araştırmalar Enstitüsü raporunda Türkiye'nin arabuluculuk faaliyetlerine vurgu",
+  "tur": "diger",
+  "yer": "",
+  "kabul": [
+   "yok"
+  ],
+  "kume": "ayar"
+ },
+ {
+  "konu": "doguakdeniz",
+  "olay": 81,
+  "ozet": "Kıbrıs Türklerinin 1963'te yaşadığı acılar, Türk askerinin ses kayıtlarıyla günümüze ulaştı",
+  "tur": "diger",
+  "yer": "Kıbrıs",
+  "kabul": [
+   "yok"
+  ],
+  "kume": "kontrol"
+ },
+ {
+  "konu": "kafkasya",
+  "olay": 6,
+  "ozet": "Azerbaycan Savunma Bakanlığı, 2026 yılı sonuçlarını değerlendiren birlikler toplantısını düzenledi.",
+  "tur": "diger",
+  "yer": "",
+  "kabul": [
+   "yok",
+   "durum"
+  ],
+  "kume": "ayar"
+ },
+ {
+  "konu": "kafkasya",
+  "olay": 92,
+  "ozet": "Ermenistan’dan yerli elektronik harp sistemi",
+  "tur": "tatbikat",
+  "yer": "",
+  "kabul": [
+   "yok"
+  ],
+  "kume": "ayar"
+ },
+ {
+  "konu": "kafkasya",
+  "olay": 134,
+  "ozet": "Azerbaycan'ın NATO misyonu başkanı, yapay zekâ ve otomatik teknolojilerin modern savaşları dönüştürdüğünü belirtti.",
+  "tur": "demec",
+  "yer": "",
+  "kabul": [
+   "yok"
+  ],
+  "kume": "ayar"
+ }
+]

@@ -1,0 +1,360 @@
+{
+  "guncelleme": "2026-12-22",
+  "not": "Hareket şemaları Claude'un 22 Aralık 2026'da senaryolardan çıkardığı değerlendirmedir; gözlem değildir. Oklar yön ve niyeti gösterir, birlik büyüklüğü, zaman veya hedef bilgisi içermez. Türkiye için yalnızca açık kaynaklarda adı geçen yerler ve savunma, gözetleme, tahliye gibi duruş değişiklikleri kullanıldı.",
+  "konular": {
+    "doguakdeniz": {
+      "taraflar": { "mavi": "Türkiye", "kirmizi": "Yunanistan ve Kıbrıs Rum yönetimi" },
+      "senaryolar": {
+        "durum": {
+          "asamalar": ["Karşı taraf izinli araştırmaları sürdürür", "Türkiye karşı ilan ve gözetlemeyle yanıt verir", "Gemiler arasında mesafe korunur"],
+          "ogeler": [
+            { "asama": 1, "taraf": "kirmizi", "tur": "ok", "sistem": "deniz", "ad": "Kablo araştırma gemisi ve refakati Kaşot'un doğusuna", "yol": [[26.6, 35.6], [28.6, 35.1]] },
+            { "asama": 1, "taraf": "kirmizi", "tur": "ok", "sistem": "deniz", "ad": "Sismik araştırma gemisi Mora'nın güneyine", "yol": [[23.0, 36.9], [22.2, 36.0]] },
+            { "asama": 2, "taraf": "mavi", "tur": "alan", "ad": "Karşı NAVTEX ilan alanı", "merkez": [29.4, 35.0], "yaricap": 90 },
+            { "asama": 2, "taraf": "mavi", "tur": "ok", "sistem": "deniz", "ad": "Deniz unsurları gözetleme için Aksaz'dan alana", "yol": [[28.4, 36.9], [29.2, 35.4]] },
+            { "asama": 3, "taraf": "mavi", "tur": "ok", "sistem": "hava", "ad": "Deniz karakol uçağı ve İHA ile gözetleme", "yol": [[28.8, 36.7], [27.9, 35.2]] }
+          ]
+        },
+        "sinirli": {
+          "asamalar": ["Araştırma gemisi itiraz edilen alana girer", "Türk savaş gemileri çalışmayı durdurur, Yunanistan refakat gönderir", "Telefon diplomasisiyle taraflar ayrılır"],
+          "ogeler": [
+            { "asama": 1, "taraf": "kirmizi", "tur": "ok", "sistem": "deniz", "ad": "Kablo gemisi itiraz edilen alana girer", "yol": [[27.6, 35.3], [29.6, 34.9]] },
+            { "asama": 2, "taraf": "mavi", "tur": "ok", "sistem": "deniz", "ad": "Türk savaş gemileri çalışma alanına", "yol": [[28.4, 36.9], [29.5, 35.2]] },
+            { "asama": 2, "taraf": "kirmizi", "tur": "ok", "sistem": "deniz", "ad": "Yunan refakat gemileri Suda'dan doğuya", "yol": [[24.1, 35.5], [28.9, 34.9]] },
+            { "asama": 2, "taraf": "risk", "tur": "alan", "ad": "Gemilerin karşı karşıya geldiği bölge", "merkez": [29.3, 35.0], "yaricap": 60 },
+            { "asama": 3, "taraf": "kirmizi", "tur": "ok", "sistem": "deniz", "ad": "Araştırma gemisi batıya çekilir", "yol": [[29.4, 34.8], [27.5, 35.2]] },
+            { "asama": 3, "taraf": "mavi", "tur": "ok", "sistem": "hava", "ad": "Hava gözetlemesi sürer", "yol": [[28.8, 36.7], [28.1, 35.75]] }
+          ]
+        },
+        "tirmanma": {
+          "asamalar": ["Türkiye yasayı çıkarır, Yunanistan ve Mısır hatlarını uzatır", "İki taraf da yeni hatlarını gemiyle gösterir", "Ege'de karşılıklı hava varlığı artar, kaza riski yükselir"],
+          "ogeler": [
+            { "asama": 1, "taraf": "kirmizi", "tur": "ok", "sistem": "deniz", "ad": "Yunanistan-Mısır hattı boyunca devriye", "yol": [[25.5, 34.3], [28.8, 33.6]] },
+            { "asama": 2, "taraf": "mavi", "tur": "ok", "sistem": "deniz", "ad": "Deniz unsurları 28. boylamın doğusuna", "yol": [[28.4, 36.9], [28.6, 34.0]] },
+            { "asama": 2, "taraf": "mavi", "tur": "ok", "sistem": "hava", "ad": "Doğu Akdeniz'de hava devriyesi", "yol": [[28.8, 36.7], [30.2, 34.4]] },
+            { "asama": 3, "taraf": "kirmizi", "tur": "ok", "sistem": "hava", "ad": "Yunan hava unsurları Ege'ye", "yol": [[22.4, 39.6], [25.4, 38.8]] },
+            { "asama": 3, "taraf": "mavi", "tur": "ok", "sistem": "hava", "ad": "Türk hava unsurları Ege'ye", "yol": [[27.15, 38.3], [26.2, 38.75]] },
+            { "asama": 3, "taraf": "risk", "tur": "alan", "ad": "Hava kazası riskinin yüksek olduğu bölge", "merkez": [25.9, 38.6], "yaricap": 70 }
+          ]
+        },
+        "yumusama": {
+          "asamalar": ["Türkiye ile Mısır teknik deniz görüşmesine başlar", "İlanlar ve deniz varlığı azalır", "Libya'da iki ülke ortak tutuma yaklaşır"],
+          "ogeler": [
+            { "asama": 1, "taraf": "mavi", "tur": "ok", "stil": "diplomasi", "ad": "Teknik heyet Ankara'dan Kahire'ye", "yol": [[32.85, 39.9], [31.25, 30.05]] },
+            { "asama": 2, "taraf": "kirmizi", "tur": "ok", "sistem": "deniz", "ad": "Yunan araştırma faaliyeti batıya çekilir", "yol": [[27.5, 34.8], [25.2, 35.2]] },
+            { "asama": 2, "taraf": "mavi", "tur": "ok", "sistem": "deniz", "ad": "Deniz unsurları olağan devriyeye döner", "yol": [[29.2, 35.3], [28.4, 36.8]] },
+            { "asama": 3, "taraf": "mavi", "tur": "ok", "stil": "diplomasi", "ad": "Libya'da Mısır'la ortak tutum", "yol": [[31.25, 30.05], [20.1, 32.1]] }
+          ]
+        },
+        "surpriz": {
+          "asamalar": ["Atina Girit'in güneyinde kara sularını 12 mile çıkarır", "Ankara 1995 kararı çerçevesinde hazırlık yapar", "Ege'de en yüksek gerilim"],
+          "ogeler": [
+            { "asama": 1, "taraf": "kirmizi", "tur": "alan", "ad": "12 mil ilan edilen kıyı (Girit'in güneyi)", "merkez": [24.9, 34.85], "yaricap": 40 },
+            { "asama": 2, "taraf": "mavi", "tur": "ok", "sistem": "deniz", "ad": "Deniz unsurları Ege ve Akdeniz'e", "yol": [[28.4, 36.9], [26.6, 36.4]] },
+            { "asama": 2, "taraf": "mavi", "tur": "ok", "sistem": "hava", "ad": "Hava unsurları hazır bekleyişe", "yol": [[27.15, 38.3], [26.2, 37.6]] },
+            { "asama": 3, "taraf": "kirmizi", "tur": "ok", "sistem": "deniz", "ad": "Yunan donanması Ege'ye", "yol": [[23.5, 37.95], [25.0, 37.6]] },
+            { "asama": 3, "taraf": "risk", "tur": "alan", "ad": "Ege'de kaza riskinin en yüksek olduğu bölge", "merkez": [25.8, 38.0], "yaricap": 90 }
+          ]
+        }
+      }
+    },
+    "suriye": {
+      "taraflar": { "mavi": "Türkiye", "kirmizi": "İsrail" },
+      "senaryolar": {
+        "durum": {
+          "asamalar": ["İsrail güneydeki varlığını korur", "Türkiye eğitim ve danışmanlığı sürdürür", "Çatışmasızlık resmî bir anlaşma olmadan işler"],
+          "ogeler": [
+            { "asama": 1, "taraf": "kirmizi", "tur": "alan", "sistem": "kara", "ad": "İsrail'in tuttuğu güney şeridi", "merkez": [35.95, 33.15], "yaricap": 25 },
+            { "asama": 1, "taraf": "kirmizi", "tur": "ok", "sistem": "hava", "ad": "Aralıklı hava saldırıları güneyden", "yol": [[35.5, 32.9], [36.3, 33.6]] },
+            { "asama": 2, "taraf": "mavi", "tur": "ok", "sistem": "kara", "ad": "Eğitim ve danışmanlık heyetleri Şam'a", "yol": [[36.2, 36.6], [36.4, 33.7]] },
+            { "asama": 3, "taraf": "risk", "tur": "alan", "ad": "İki tarafın fiilen ayrıştığı bölge", "merkez": [36.4, 33.9], "yaricap": 30 }
+          ]
+        },
+        "yumusama": {
+          "asamalar": ["ABD aracılığıyla görüşme başlar", "Kaza önleme kanalı kurulur", "Hava sahasında bildirim düzeni işler"],
+          "ogeler": [
+            { "asama": 1, "taraf": "mavi", "tur": "ok", "stil": "diplomasi", "ad": "Türk heyeti Bakü'deki görüşmeye", "yol": [[32.85, 39.9], [49.85, 40.4]] },
+            { "asama": 1, "taraf": "kirmizi", "tur": "ok", "stil": "diplomasi", "ad": "İsrail heyeti Bakü'deki görüşmeye", "yol": [[35.2, 31.8], [49.85, 40.4]] },
+            { "asama": 2, "taraf": "kirmizi", "tur": "ok", "sistem": "kara", "ad": "İsrail unsurları 1974 hattına doğru çekilir", "yol": [[36.2, 33.35], [35.85, 33.15]] },
+            { "asama": 3, "taraf": "mavi", "tur": "alan", "ad": "Bildirim yapılan hava sahası (yaklaşık)", "merkez": [37.0, 34.6], "yaricap": 120 }
+          ]
+        },
+        "sinirli": {
+          "asamalar": ["İsrail güneyde yerel gruplarla bağını derinleştirir", "Türkiye Şam'ın kurumlarını güçlendirir", "Ülke iki etki alanına ayrılma riski taşır"],
+          "ogeler": [
+            { "asama": 1, "taraf": "kirmizi", "tur": "ok", "sistem": "kara", "ad": "Süveyda'daki yerel gruplara destek", "yol": [[35.6, 32.8], [36.55, 32.75]] },
+            { "asama": 2, "taraf": "mavi", "tur": "ok", "sistem": "kara", "ad": "Eğitim ve kurum desteği Humus ve Şam'a", "yol": [[36.4, 36.3], [36.7, 34.75]] },
+            { "asama": 3, "taraf": "kirmizi", "tur": "alan", "ad": "İsrail etkisindeki güney", "merkez": [36.4, 32.9], "yaricap": 45 },
+            { "asama": 3, "taraf": "mavi", "tur": "alan", "ad": "Türkiye etkisindeki kuzey ve orta bölge", "merkez": [37.2, 35.6], "yaricap": 110 }
+          ]
+        },
+        "tirmanma": {
+          "asamalar": ["İsrail, Türk varlığı iddiaları üzerine kuzeydeki tesisleri vurur", "Türkiye caydırıcılık için varlığını artırır", "ABD tarafları ayırmak için devreye girer"],
+          "ogeler": [
+            { "asama": 1, "taraf": "kirmizi", "tur": "ok", "sistem": "hava", "ad": "İsrail hava saldırıları T4 ve Hama çevresine", "yol": [[35.3, 33.0], [37.4, 34.6]] },
+            { "asama": 2, "taraf": "mavi", "tur": "ok", "sistem": "savunma", "ad": "Hava savunma unsurları kuzeyden T4'e", "yol": [[37.1, 36.3], [37.5, 34.7]] },
+            { "asama": 2, "taraf": "mavi", "tur": "ok", "sistem": "hava", "ad": "Sınır boyunca hava devriyesi", "yol": [[35.4, 37.0], [37.0, 36.6]] },
+            { "asama": 3, "taraf": "risk", "tur": "alan", "ad": "Kaza riskinin en yüksek olduğu bölge", "merkez": [37.0, 34.6], "yaricap": 70 }
+          ]
+        },
+        "surpriz": {
+          "asamalar": ["Türk ve İsrail hava unsurları aynı bölgede karşılaşır", "Sınırda hava savunması alarma geçer", "İki taraf da unsurlarını geri çeker"],
+          "ogeler": [
+            { "asama": 1, "taraf": "kirmizi", "tur": "ok", "sistem": "hava", "ad": "İsrail hava unsurları kuzeye", "yol": [[35.3, 33.0], [36.7, 34.2]] },
+            { "asama": 1, "taraf": "mavi", "tur": "ok", "sistem": "hava", "ad": "Türk hava unsurları Malatya'dan güneye", "yol": [[38.3, 38.4], [37.0, 34.6]] },
+            { "asama": 1, "taraf": "risk", "tur": "alan", "ad": "Karşılaşma bölgesi", "merkez": [36.9, 34.4], "yaricap": 50 },
+            { "asama": 2, "taraf": "mavi", "tur": "alan", "sistem": "savunma", "ad": "Sınırda hava savunma şemsiyesi", "merkez": [37.5, 37.1], "yaricap": 80 },
+            { "asama": 3, "taraf": "kirmizi", "tur": "ok", "sistem": "hava", "ad": "İsrail hava unsurları geri çekilir", "yol": [[36.6, 34.1], [35.3, 33.0]] },
+            { "asama": 3, "taraf": "mavi", "tur": "ok", "sistem": "hava", "ad": "Türk hava unsurları üsse döner", "yol": [[37.1, 34.8], [38.3, 38.3]] }
+          ]
+        }
+      }
+    },
+    "husi": {
+      "taraflar": { "mavi": "Türkiye ve Mekke İttifakı", "kirmizi": "Husiler" },
+      "senaryolar": {
+        "durum": {
+          "asamalar": ["Husiler liman ve enerji tesislerini hedef alır", "Koalisyon Yemen'i vurmayı sürdürür", "Türkiye hava savunma ve eğitimle sınırlı kalır"],
+          "ogeler": [
+            { "asama": 1, "taraf": "kirmizi", "tur": "ok", "sistem": "fuze", "ad": "Husi füze ve İHA'ları Cizan'a", "yol": [[43.7, 16.8], [42.65, 16.95]] },
+            { "asama": 1, "taraf": "kirmizi", "tur": "ok", "sistem": "fuze", "ad": "Hudeyde'den Kızıldeniz kıyısına", "yol": [[42.95, 15.0], [39.3, 21.4]] },
+            { "asama": 2, "taraf": "mavi", "tur": "ok", "sistem": "hava", "ad": "Koalisyon hava saldırıları Hudeyde'ye", "yol": [[42.8, 18.3], [43.0, 15.2]] },
+            { "asama": 3, "taraf": "mavi", "tur": "ok", "sistem": "savunma", "ad": "Türk hava savunma ve eğitim desteği Cidde'ye", "yol": [[35.4, 37.0], [39.3, 21.6]] }
+          ]
+        },
+        "tirmanma": {
+          "asamalar": ["Husiler Kızıldeniz kıyısındaki enerji altyapısını vurur", "Koalisyon kıyı boyunca kara harekâtını genişletir", "Riyad ittifaktan daha görünür destek ister"],
+          "ogeler": [
+            { "asama": 1, "taraf": "kirmizi", "tur": "ok", "sistem": "fuze", "ad": "Yanbu'daki enerji tesislerine saldırı", "yol": [[43.8, 16.9], [38.2, 24.0]] },
+            { "asama": 2, "taraf": "mavi", "tur": "ok", "sistem": "kara", "ad": "Koalisyon kara harekâtı Hudeyde yönüne", "yol": [[42.7, 16.7], [43.0, 15.4]] },
+            { "asama": 3, "taraf": "mavi", "tur": "ok", "sistem": "savunma", "ad": "Ek hava savunma unsurları Yanbu'ya", "yol": [[35.4, 37.0], [38.2, 24.2]] },
+            { "asama": 3, "taraf": "mavi", "tur": "ok", "sistem": "deniz", "ad": "Kızıldeniz'de deniz refakati", "yol": [[32.6, 29.9], [38.6, 21.0]] }
+          ]
+        },
+        "yumusama": {
+          "asamalar": ["Umman aracılığıyla görüşme başlar", "Liman ve yakıt girişi düzenlenir", "Türkiye kuvvetini azaltmadan ara buluculuğu destekler"],
+          "ogeler": [
+            { "asama": 1, "taraf": "kirmizi", "tur": "ok", "stil": "diplomasi", "ad": "Husi heyeti Maskat'a", "yol": [[44.2, 15.35], [58.4, 23.6]] },
+            { "asama": 1, "taraf": "mavi", "tur": "ok", "stil": "diplomasi", "ad": "Türkiye Maskat'taki görüşmeyi destekler", "yol": [[32.85, 39.9], [58.4, 23.6]] },
+            { "asama": 2, "taraf": "risk", "tur": "alan", "ad": "Yardım ve yakıt girişi izlenen liman", "merkez": [42.95, 14.8], "yaricap": 30 },
+            { "asama": 3, "taraf": "mavi", "tur": "alan", "sistem": "savunma", "ad": "Türk hava savunma desteği Cidde'de sürer", "merkez": [39.2, 21.5], "yaricap": 40 }
+          ]
+        },
+        "sinirli": {
+          "asamalar": ["Husiler Kızıldeniz'deki gemileri hedef alır", "Koalisyon Hudeyde'yi denizden kuşatır", "Türkiye ve Mısır deniz güvenliğinde yakınlaşır"],
+          "ogeler": [
+            { "asama": 1, "taraf": "kirmizi", "tur": "ok", "sistem": "deniz", "ad": "Husi saldırıları Kızıldeniz'deki gemilere", "yol": [[42.9, 15.1], [40.0, 17.5]] },
+            { "asama": 1, "taraf": "kirmizi", "tur": "alan", "ad": "Babülmendep tehdit alanı", "merkez": [43.3, 12.8], "yaricap": 70 },
+            { "asama": 2, "taraf": "mavi", "tur": "ok", "sistem": "deniz", "ad": "Koalisyon Hudeyde'yi denizden kuşatır", "yol": [[41.0, 16.5], [42.6, 15.1]] },
+            { "asama": 3, "taraf": "mavi", "tur": "ok", "sistem": "deniz", "ad": "Türk ve Mısır deniz unsurları refakat hattında", "yol": [[32.6, 29.8], [37.5, 22.5]] }
+          ]
+        },
+        "surpriz": {
+          "asamalar": ["Suudi Arabistan'daki bir saldırıda müttefik askerler hayatını kaybeder", "Türkiye ek koruma ve tahliye hazırlığı yapar", "Doğrudan çatışma riski doğar"],
+          "ogeler": [
+            { "asama": 1, "taraf": "kirmizi", "tur": "ok", "sistem": "fuze", "ad": "Füze veya İHA saldırısı müttefik unsurların bölgesine", "yol": [[43.8, 16.9], [39.3, 21.5]] },
+            { "asama": 2, "taraf": "mavi", "tur": "ok", "sistem": "savunma", "ad": "Ek hava savunma ve tahliye hazırlığı", "yol": [[35.4, 37.0], [39.3, 21.6]] },
+            { "asama": 3, "taraf": "risk", "tur": "alan", "ad": "Doğrudan çatışma riski", "merkez": [43.5, 16.5], "yaricap": 120 }
+          ]
+        }
+      }
+    },
+    "hurmuz": {
+      "taraflar": { "mavi": "Türkiye", "kirmizi": "İran ve vekilleri" },
+      "senaryolar": {
+        "durum": {
+          "asamalar": ["İran boğazdaki gemi trafiğine baskıyı sürdürür", "ABD ablukası sürer", "Türk gemileri için risk önlemi alınır"],
+          "ogeler": [
+            { "asama": 1, "taraf": "kirmizi", "tur": "alan", "ad": "İran'ın baskı kurduğu boğaz", "merkez": [56.3, 26.6], "yaricap": 60 },
+            { "asama": 1, "taraf": "kirmizi", "tur": "ok", "sistem": "deniz", "ad": "Hızlı botlar gemilere yaklaşır", "yol": [[56.0, 27.05], [56.5, 26.35]] },
+            { "asama": 2, "taraf": "risk", "tur": "alan", "ad": "ABD'nin abluka uyguladığı bölge", "merkez": [58.8, 24.6], "yaricap": 120 },
+            { "asama": 3, "taraf": "mavi", "tur": "alan", "ad": "Türk gemileri için bekleme ve rota uyarısı alanı", "merkez": [59.8, 22.8], "yaricap": 90 }
+          ]
+        },
+        "tirmanma": {
+          "asamalar": ["ABD ile İran yeniden geniş çapta vuruşur", "İran Körfez'deki ABD varlığını ve enerji tesislerini hedef alır", "Türkiye vatandaş tahliyesine ve erken uyarıya odaklanır"],
+          "ogeler": [
+            { "asama": 1, "taraf": "kirmizi", "tur": "ok", "sistem": "fuze", "ad": "İran füzeleri Körfez'deki üslere", "yol": [[51.0, 29.0], [51.3, 25.4]] },
+            { "asama": 2, "taraf": "kirmizi", "tur": "ok", "sistem": "fuze", "ad": "Enerji tesislerine saldırı riski", "yol": [[54.5, 28.0], [50.2, 26.4]] },
+            { "asama": 3, "taraf": "mavi", "tur": "ok", "sistem": "hava", "ad": "Körfez'den vatandaş tahliyesi için hava köprüsü", "yol": [[51.4, 25.3], [35.4, 37.0]] },
+            { "asama": 3, "taraf": "mavi", "tur": "alan", "sistem": "radar", "ad": "Kürecik'te erken uyarı yüksek alarmda", "merkez": [38.1, 38.4], "yaricap": 40 }
+          ]
+        },
+        "yumusama": {
+          "asamalar": ["İran gemi kısıtlamalarını gevşetir", "ABD abluka bölgesini daraltır", "Türk ticaret gemileri geçişe döner"],
+          "ogeler": [
+            { "asama": 1, "taraf": "kirmizi", "tur": "ok", "sistem": "deniz", "ad": "İran botları kıyıya çekilir", "yol": [[56.3, 26.5], [56.4, 27.1]] },
+            { "asama": 2, "taraf": "risk", "tur": "alan", "ad": "Daralan abluka bölgesi", "merkez": [59.5, 24.2], "yaricap": 70 },
+            { "asama": 3, "taraf": "mavi", "tur": "ok", "sistem": "deniz", "ad": "Türk ticaret gemileri boğazdan geçer", "yol": [[58.8, 23.8], [55.0, 26.2]] }
+          ]
+        },
+        "sinirli": {
+          "asamalar": ["İran baskıyı vekiller üzerinden yayar", "Husiler Kızıldeniz'de baskıyı artırır", "Türkiye petrol boru hattının güvenliğini artırır"],
+          "ogeler": [
+            { "asama": 1, "taraf": "kirmizi", "tur": "ok", "sistem": "fuze", "ad": "Irak'taki gruplardan Körfez'deki ABD varlığına", "yol": [[46.5, 31.0], [47.9, 29.4]] },
+            { "asama": 2, "taraf": "kirmizi", "tur": "ok", "sistem": "fuze", "ad": "Husi saldırıları Kızıldeniz'e", "yol": [[42.9, 15.0], [41.5, 17.0]] },
+            { "asama": 3, "taraf": "mavi", "tur": "alan", "ad": "Irak-Türkiye petrol boru hattında güvenlik önlemi", "merkez": [42.5, 36.6], "yaricap": 70 }
+          ]
+        },
+        "surpriz": {
+          "asamalar": ["İran ve Husiler iki geçidi birlikte kapatır", "Dünya enerji fiyatları sıçrar", "Türkiye enerji tedarikini boru hatlarına kaydırır"],
+          "ogeler": [
+            { "asama": 1, "taraf": "kirmizi", "tur": "alan", "ad": "Hürmüz kapanır", "merkez": [56.3, 26.6], "yaricap": 60 },
+            { "asama": 1, "taraf": "kirmizi", "tur": "alan", "ad": "Babülmendep kapanır", "merkez": [43.3, 12.8], "yaricap": 60 },
+            { "asama": 2, "taraf": "risk", "tur": "alan", "ad": "Körfez'den petrol çıkışı durur", "merkez": [51.5, 27.0], "yaricap": 150 },
+            { "asama": 3, "taraf": "mavi", "tur": "ok", "stil": "lojistik", "ad": "Tedarik Irak-Ceyhan boru hattına kayar", "yol": [[44.4, 35.5], [35.8, 36.9]] }
+          ]
+        }
+      }
+    },
+    "gazze": {
+      "taraflar": { "mavi": "Türkiye", "kirmizi": "İsrail" },
+      "senaryolar": {
+        "durum": {
+          "asamalar": ["İsrail Gazze'deki varlığını korur", "Güney Lübnan'da aralıklı saldırılar sürer", "Türkiye insani yardımı deniz yoluyla sürdürür"],
+          "ogeler": [
+            { "asama": 1, "taraf": "kirmizi", "tur": "alan", "sistem": "kara", "ad": "Gazze'deki İsrail varlığı", "merkez": [34.4, 31.4], "yaricap": 18 },
+            { "asama": 2, "taraf": "kirmizi", "tur": "alan", "sistem": "kara", "ad": "Güney Lübnan'daki İsrail varlığı", "merkez": [35.4, 33.2], "yaricap": 20 },
+            { "asama": 3, "taraf": "mavi", "tur": "ok", "sistem": "deniz", "ad": "İnsani yardım gemileri Mersin'den El Ariş'e", "yol": [[34.6, 36.7], [33.8, 31.2]] }
+          ]
+        },
+        "tirmanma": {
+          "asamalar": ["Silahsızlanma tıkanır", "İsrail Gazze'de ve Lübnan'da geniş kara harekâtına döner", "Türkiye deniz yoluyla tahliye hazırlar"],
+          "ogeler": [
+            { "asama": 2, "taraf": "kirmizi", "tur": "ok", "sistem": "kara", "ad": "Gazze'de kara harekâtı", "yol": [[34.55, 31.6], [34.4, 31.4]] },
+            { "asama": 2, "taraf": "kirmizi", "tur": "ok", "sistem": "kara", "ad": "Lübnan'da kuzeye harekât", "yol": [[35.5, 33.1], [35.5, 33.6]] },
+            { "asama": 1, "taraf": "risk", "tur": "alan", "ad": "Sina'da göç ve güvenlik baskısı", "merkez": [33.9, 30.9], "yaricap": 45 },
+            { "asama": 3, "taraf": "mavi", "tur": "ok", "sistem": "deniz", "ad": "Lübnan'dan deniz yoluyla tahliye", "yol": [[35.45, 33.95], [34.6, 36.7]] }
+          ]
+        },
+        "yumusama": {
+          "asamalar": ["İsrail Güney Lübnan'dan bölge bölge çekilir", "Gazze'ye yeniden imar malzemesi girer", "Türkiye yeniden imar ve garantörlük rolü ister"],
+          "ogeler": [
+            { "asama": 1, "taraf": "kirmizi", "tur": "ok", "sistem": "kara", "ad": "İsrail Güney Lübnan'dan kademeli çekilir", "yol": [[35.45, 33.3], [35.3, 33.05]] },
+            { "asama": 2, "taraf": "mavi", "tur": "ok", "sistem": "deniz", "ad": "Yeniden imar malzemesi Mersin'den", "yol": [[34.6, 36.7], [33.9, 31.25]] },
+            { "asama": 3, "taraf": "mavi", "tur": "alan", "ad": "Türkiye'nin rol istediği yeniden imar bölgesi", "merkez": [34.35, 31.35], "yaricap": 20 }
+          ]
+        },
+        "sinirli": {
+          "asamalar": ["Lübnan'da iç gerilim büyür", "Batı Şeria'da baskınlar artar", "Türkiye insani destekle sınırlı kalır"],
+          "ogeler": [
+            { "asama": 1, "taraf": "risk", "tur": "alan", "ad": "Beyrut'ta sokak gerilimi", "merkez": [35.5, 33.9], "yaricap": 15 },
+            { "asama": 2, "taraf": "kirmizi", "tur": "ok", "sistem": "kara", "ad": "Batı Şeria'nın kuzeyine baskınlar", "yol": [[34.95, 32.4], [35.3, 32.35]] },
+            { "asama": 3, "taraf": "mavi", "tur": "ok", "sistem": "deniz", "ad": "İnsani yardım Beyrut'a", "yol": [[34.6, 36.7], [35.45, 33.95]] }
+          ]
+        },
+        "surpriz": {
+          "asamalar": ["Gazze sınırında kitlesel göç baskısı", "Mısır veya Ürdün barış düzenini askıya alır", "Türkiye Kahire ve Amman ile eş güdüm kurar"],
+          "ogeler": [
+            { "asama": 1, "taraf": "risk", "tur": "alan", "ad": "Gazze-Sina sınırında kitlesel göç baskısı", "merkez": [34.2, 31.2], "yaricap": 25 },
+            { "asama": 2, "taraf": "risk", "tur": "alan", "ad": "Mısır-İsrail barış düzeni sarsılır", "merkez": [33.5, 30.5], "yaricap": 70 },
+            { "asama": 3, "taraf": "mavi", "tur": "ok", "stil": "diplomasi", "ad": "Ankara'dan Kahire'ye eş güdüm", "yol": [[32.85, 39.9], [31.25, 30.05]] },
+            { "asama": 3, "taraf": "mavi", "tur": "ok", "stil": "diplomasi", "ad": "Ankara'dan Amman'a eş güdüm", "yol": [[32.85, 39.9], [35.9, 31.95]] }
+          ]
+        }
+      }
+    },
+    "karadeniz": {
+      "taraflar": { "mavi": "Türkiye", "kirmizi": "Savaşan taraflar (Rusya ve Ukrayna)" },
+      "senaryolar": {
+        "durum": {
+          "asamalar": ["Ateşkes süresi dolar", "İHA ve füze saldırıları eski düzeyine döner", "Türkiye Montrö'yü uygular, mayın görevi sürer"],
+          "ogeler": [
+            { "asama": 2, "taraf": "kirmizi", "tur": "ok", "sistem": "fuze", "ad": "Rus saldırıları Odesa limanlarına", "yol": [[33.5, 44.6], [30.7, 46.45]] },
+            { "asama": 2, "taraf": "kirmizi", "tur": "ok", "sistem": "fuze", "ad": "Ukrayna İHA'ları Novorossiysk'e", "yol": [[31.5, 46.0], [37.7, 44.7]] },
+            { "asama": 3, "taraf": "mavi", "tur": "alan", "sistem": "deniz", "ad": "Mayın karşı tedbir görev grubu (Türkiye, Romanya, Bulgaristan)", "merkez": [28.8, 43.0], "yaricap": 90 },
+            { "asama": 1, "taraf": "mavi", "tur": "alan", "ad": "Boğaz girişinde Montrö denetimi", "merkez": [29.1, 41.25], "yaricap": 20 }
+          ]
+        },
+        "tirmanma": {
+          "asamalar": ["Rusya köprü saldırılarına ağır misilleme yapar", "Ukrayna yanıt verir, ticaret riski artar", "Türkiye gemiler için mayın ve gözetleme önlemini artırır"],
+          "ogeler": [
+            { "asama": 1, "taraf": "kirmizi", "tur": "ok", "sistem": "fuze", "ad": "Rus füzeleri Ukrayna'nın enerji ve liman altyapısına", "yol": [[36.0, 45.3], [30.7, 46.5]] },
+            { "asama": 2, "taraf": "kirmizi", "tur": "ok", "sistem": "fuze", "ad": "Ukrayna saldırıları Kırım ve Kerç'e", "yol": [[32.0, 46.6], [36.4, 45.3]] },
+            { "asama": 2, "taraf": "risk", "tur": "alan", "ad": "Ticaret gemileri için yüksek risk bölgesi", "merkez": [31.5, 45.3], "yaricap": 120 },
+            { "asama": 3, "taraf": "mavi", "tur": "ok", "sistem": "deniz", "ad": "Mayın karşı tedbir unsurları Boğaz'dan kuzeye", "yol": [[29.1, 41.3], [29.5, 42.8]] },
+            { "asama": 3, "taraf": "mavi", "tur": "ok", "sistem": "hava", "ad": "Deniz karakol uçuşları Karadeniz'in batısında", "yol": [[29.9, 40.8], [30.2, 43.0]] }
+          ]
+        },
+        "yumusama": {
+          "asamalar": ["Ateşkes uzar", "Gemilere saldırmama anlaşması yapılır", "Türkiye denetime ev sahipliği yapar"],
+          "ogeler": [
+            { "asama": 1, "taraf": "risk", "tur": "alan", "ad": "Ateşkesin izlendiği kuzey Karadeniz kıyısı", "merkez": [32.5, 46.2], "yaricap": 90 },
+            { "asama": 2, "taraf": "mavi", "tur": "alan", "ad": "Önerilen güvenli deniz koridoru (yaklaşık)", "merkez": [30.5, 44.3], "yaricap": 100 },
+            { "asama": 2, "taraf": "mavi", "tur": "ok", "sistem": "deniz", "ad": "Koridor boyunca güvenli geçiş", "yol": [[29.2, 41.4], [30.7, 46.3]] },
+            { "asama": 3, "taraf": "mavi", "tur": "alan", "ad": "İstanbul'da ortak denetim merkezi", "merkez": [29.0, 41.05], "yaricap": 12 }
+          ]
+        },
+        "sinirli": {
+          "asamalar": ["Baskı ticari gemilere ve limanlara kayar", "Romanya ve Bulgaristan açıklarında olaylar olur", "Türkiye mayın ve deniz altı hattı görevini genişletir"],
+          "ogeler": [
+            { "asama": 1, "taraf": "kirmizi", "tur": "ok", "sistem": "deniz", "ad": "Ticari gemilere ve limanlara baskı", "yol": [[33.3, 44.4], [30.5, 45.0]] },
+            { "asama": 2, "taraf": "risk", "tur": "alan", "ad": "Romanya ve Bulgaristan açıklarındaki olaylar", "merkez": [29.3, 43.6], "yaricap": 70 },
+            { "asama": 3, "taraf": "mavi", "tur": "ok", "sistem": "deniz", "ad": "Mayın karşı tedbir görevi kuzeye genişler", "yol": [[29.1, 41.3], [29.3, 43.8]] },
+            { "asama": 3, "taraf": "mavi", "tur": "alan", "ad": "TürkAkım ve deniz altı hatlarının gözetlenmesi", "merkez": [30.5, 42.6], "yaricap": 100 }
+          ]
+        },
+        "surpriz": {
+          "asamalar": ["Yoldan çıkan bir füze veya İHA NATO ülkesinde can kaybına yol açar", "İttifak 4. madde istişaresine gider", "Türkiye Montrö ile ittifak yükümlülüğünü dengeler"],
+          "ogeler": [
+            { "asama": 1, "taraf": "kirmizi", "tur": "ok", "sistem": "fuze", "ad": "Yoldan çıkan füze veya İHA Romanya'ya", "yol": [[31.5, 45.6], [28.7, 44.4]] },
+            { "asama": 2, "taraf": "risk", "tur": "alan", "ad": "NATO topraklarındaki olay", "merkez": [28.6, 44.3], "yaricap": 30 },
+            { "asama": 3, "taraf": "mavi", "tur": "alan", "ad": "Boğazlarda Montrö'nün sıkı uygulanması", "merkez": [29.1, 41.15], "yaricap": 25 },
+            { "asama": 3, "taraf": "mavi", "tur": "ok", "sistem": "hava", "ad": "Karadeniz'in batısında hava gözetlemesi", "yol": [[29.9, 40.8], [29.0, 43.2]] }
+          ]
+        }
+      }
+    },
+    "kafkasya": {
+      "taraflar": { "mavi": "Türkiye", "kirmizi": "Rusya, İran ve sınır olayları" },
+      "senaryolar": {
+        "durum": {
+          "asamalar": ["Taraflar çatışmaz, Rus üssü yerinde kalır", "Ulaşım hattı hazırlıkları ilerler", "Türkiye-Ermenistan sınırında sınırlı adımlar"],
+          "ogeler": [
+            { "asama": 1, "taraf": "kirmizi", "tur": "alan", "sistem": "kara", "ad": "Rusya'nın Gümrü'deki üssü", "merkez": [43.8, 40.8], "yaricap": 15 },
+            { "asama": 2, "taraf": "mavi", "tur": "ok", "stil": "lojistik", "ad": "Kars-Nahçıvan demir yolu hazırlığı", "yol": [[43.1, 40.6], [45.4, 39.2]] },
+            { "asama": 2, "taraf": "mavi", "tur": "ok", "stil": "lojistik", "ad": "Ulaşım hattı Megri üzerinden Azerbaycan'a", "yol": [[45.4, 39.2], [46.3, 38.95], [47.5, 39.4]] },
+            { "asama": 3, "taraf": "mavi", "tur": "alan", "ad": "Alican sınır kapısı", "merkez": [44.2, 40.0], "yaricap": 10 }
+          ]
+        },
+        "yumusama": {
+          "asamalar": ["İmza takvimi netleşir", "Türkiye sınır kapısını açar", "Orta Asya'ya kara bağlantısı güçlenir"],
+          "ogeler": [
+            { "asama": 1, "taraf": "mavi", "tur": "ok", "stil": "diplomasi", "ad": "Ankara'dan Erivan'a", "yol": [[32.85, 39.9], [44.5, 40.2]] },
+            { "asama": 2, "taraf": "mavi", "tur": "alan", "ad": "Alican-Margara kapısı açılır", "merkez": [44.2, 40.0], "yaricap": 10 },
+            { "asama": 3, "taraf": "mavi", "tur": "ok", "stil": "lojistik", "ad": "Kars-Gümrü demir yolu yeniden açılır", "yol": [[43.1, 40.6], [43.8, 40.8]] },
+            { "asama": 3, "taraf": "mavi", "tur": "ok", "stil": "lojistik", "ad": "Bakü üzerinden Orta Asya'ya hat", "yol": [[46.3, 38.95], [49.85, 40.4]] }
+          ]
+        },
+        "sinirli": {
+          "asamalar": ["Rusya enerji ve ticareti koz olarak kullanır", "İran Aras boyunca baskı kurar", "Ermenistan'da bilgi savaşı ve siber olaylar artar"],
+          "ogeler": [
+            { "asama": 1, "taraf": "kirmizi", "tur": "ok", "stil": "lojistik", "ad": "Rusya'dan enerji ve ticaret baskısı", "yol": [[44.6, 42.8], [44.5, 40.3]] },
+            { "asama": 2, "taraf": "kirmizi", "tur": "alan", "sistem": "kara", "ad": "İran'ın Aras boyunca baskısı", "merkez": [46.6, 38.6], "yaricap": 40 },
+            { "asama": 3, "taraf": "risk", "tur": "alan", "ad": "Erivan'da bilgi savaşı ve siber olaylar", "merkez": [44.5, 40.2], "yaricap": 25 },
+            { "asama": 3, "taraf": "mavi", "tur": "ok", "stil": "lojistik", "ad": "Türkiye ve Azerbaycan ulaşım hattına destek", "yol": [[45.4, 39.2], [46.3, 38.95]] }
+          ]
+        },
+        "tirmanma": {
+          "asamalar": ["Sınırın işaretlenmemiş kesiminde olay çıkar", "Can kaybı süreci dondurur", "ABD ve Türkiye tarafları masaya döndürür"],
+          "ogeler": [
+            { "asama": 1, "taraf": "risk", "tur": "alan", "ad": "Sınır olayı bölgesi", "merkez": [45.9, 39.8], "yaricap": 35 },
+            { "asama": 2, "taraf": "risk", "tur": "alan", "ad": "Erivan'da hükûmetin zayıfladığı siyasi kriz", "merkez": [44.5, 40.2], "yaricap": 20 },
+            { "asama": 2, "taraf": "mavi", "tur": "alan", "ad": "Türkiye-Ermenistan sınırında ihtiyat", "merkez": [43.6, 40.3], "yaricap": 30 },
+            { "asama": 3, "taraf": "mavi", "tur": "ok", "stil": "diplomasi", "ad": "Ankara'dan Bakü'ye", "yol": [[32.85, 39.9], [49.85, 40.4]] },
+            { "asama": 3, "taraf": "mavi", "tur": "ok", "stil": "diplomasi", "ad": "Ankara'dan Erivan'a", "yol": [[32.85, 39.9], [44.5, 40.2]] }
+          ]
+        },
+        "surpriz": {
+          "asamalar": ["Ermenistan Rusya önderliğindeki yapılardan ayrılır", "Rus askerî varlığı tartışmaya açılır", "Türkiye-Ermenistan ilişkisinde yeni dönem"],
+          "ogeler": [
+            { "asama": 1, "taraf": "risk", "tur": "alan", "ad": "Ermenistan'da yön değişikliği tartışması", "merkez": [45.0, 40.3], "yaricap": 45 },
+            { "asama": 2, "taraf": "kirmizi", "tur": "ok", "sistem": "kara", "ad": "Rus unsurlarının Gümrü'den çekilme tartışması", "yol": [[43.8, 40.8], [44.2, 42.3]] },
+            { "asama": 2, "taraf": "kirmizi", "tur": "alan", "sistem": "hava", "ad": "Erebuni'deki Rus varlığı", "merkez": [44.5, 40.1], "yaricap": 12 },
+            { "asama": 3, "taraf": "mavi", "tur": "alan", "ad": "Türkiye-Ermenistan sınırında yeni dönem", "merkez": [43.8, 40.4], "yaricap": 30 }
+          ]
+        }
+      }
+    }
+  }
+}

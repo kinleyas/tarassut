@@ -1,0 +1,228 @@
+{
+ "guncelleme": "2026-12-21",
+ "yazar": "Claude",
+ "nedir": [
+  "Mavi Vatan, Türkiye'nin Karadeniz, Ege ve Akdeniz'de hak iddia ettiği deniz yetki alanlarının bütününe verilen addır: kara suları, kıta sahanlığı ve münhasır ekonomik bölge.",
+  "Türkiye BM Deniz Hukuku Sözleşmesine taraf değildir. Adaların deniz alanının hakkaniyete göre sınırlanması gerektiğini savunur. Yunanistan ve Kıbrıs Rum yönetimi ise her adanın tam deniz alanı doğurduğunu söyler. Anlaşmazlığın özü budur.",
+  "Bu iddiaların çoğu bugün tek bir yasa ile değil; BM'ye gönderilen mektuplar, ikili anlaşmalar, deniz ilanları ve bakanlar kurulu kararlarıyla kayda geçmiş durumda. Hazırlanan deniz yetki alanları yasası bunları ilk kez tek metinde toplayacak."
+ ],
+ "basliklar": [
+  {
+   "id": "yasa",
+   "ad": "Mavi Vatan yasası",
+   "kayit": "A40",
+   "durum": "Meclis'e sunulmadı",
+   "sinif": "izle",
+   "tarih": "2026-10-23",
+   "son": "AK Parti kaynakları teklifin aralıkta Meclis'e gelebileceğini söyledi. Teklif mayıstan beri iki kez ertelendi.",
+   "turkiye": "Taslağa göre kara suları Ege'de 6, Akdeniz ve Karadeniz'de 12 mil; münhasır ekonomik bölgedeki faaliyetler Türkiye'nin iznine bağlı; Montrö'den doğan haklar saklı.",
+   "karsi": "Metin henüz yayımlanmadığı için resmî tepki yok. Atina, deniz parkları ve Libya mutabakatında Türkiye'nin tek taraflı adımlarını geçersiz saydığını açıkça söyledi.",
+   "esik": "Teklifin TBMM Başkanlığına sunulması",
+   "kaynak": [
+    [
+     "Neta Haber, 13 Mayıs 2026",
+     "https://netahaber.com/haber/dehukam-turk-deniz-yetki-alanlari-kanun-taslagini-kamuoyuna-sundu"
+    ],
+    [
+     "Aydınlık, 23 Ekim 2026",
+     "https://www.aydinlik.com.tr/haber/deniz-yetki-alanlari-yasasinda-yil-sonu-hedefi-mavi-vatan-kavrami-korunmali-595810"
+    ]
+   ]
+  },
+  {
+   "id": "kablo",
+   "ad": "Girit-Kıbrıs elektrik kablosu",
+   "kayit": "K12",
+   "durum": "Araştırma Mart 2027'ye kadar sürüyor",
+   "sinif": "sicak",
+   "tarih": "2026-11-16",
+   "son": "Fransız araştırma gemisi Kaşot ve Kerpe'nin güneydoğusundaki bölümü bitirdi. TCG Gökova Türkiye'nin ilanını telsizle yayımladı; fiziksel müdahale olmadı.",
+   "turkiye": "Alanın bir bölümü Türkiye'nin kıta sahanlığında; çalışma Türk makamlarıyla koordine edilmeli. Dayanak, 18 Mart 2020'de BM'ye bildirilen sınırlar ve 1105/26 sayılı karşı ilan.",
+   "karsi": "Yunanistan izni kendi yetki alanında verdiğini söylüyor. Proje yaklaşık 1.200 km uzunluğunda ve AB 657 milyon avro katkı veriyor.",
+   "esik": "Kaşot'un doğusundaki bölümde çalışmanın başlaması. İzin 6 Mart 2027'de bitiyor.",
+   "kaynak": [
+    [
+     "Politis, 6 Kasım 2026",
+     "https://en.politis.com.cy/news/1064745/ankara-disputes-greek-navtex-as-gsi-cable-surveys-set-to-resume"
+    ],
+    [
+     "Sigmalive, 16 Kasım 2026",
+     "https://en.sigmalive.com/great-sea-interconnector-surveys-proceed-without-incident/"
+    ]
+   ]
+  },
+  {
+   "id": "libya",
+   "ad": "Türkiye-Libya mutabakatı",
+   "kayit": "A11",
+   "durum": "Libya'nın iki tarafı da onayladı",
+   "sinif": "sicak",
+   "tarih": "2026-11-23",
+   "son": "Mısır BM'ye nota vererek mutabakatı bütünüyle reddetti ve Libya'yı sınır görüşmesine çağırdı. Mutabakat kasımda Libya meclisinin resmî gazetesinde yayımlanmıştı.",
+   "turkiye": "Mutabakat geçerlidir; iki ülkenin kıyıları arasındaki deniz alanını 36 temel noktayla belirler.",
+   "karsi": "Yunanistan ve Mısır mutabakatı yok hükmünde sayıyor; aradaki Girit'in yok sayıldığını söylüyor.",
+   "esik": "Yunanistan veya Mısır ile Libya arasında sınır görüşmesinin başlaması",
+   "kaynak": [
+    [
+     "Gazete Oksijen, 25 Kasım 2026",
+     "https://gazeteoksijen.com/dunya/turkiye-ile-yapilan-deniz-yetki-anlasmasi-libya-resmi-gazetesinde-297283"
+    ],
+    [
+     "Proto Thema, 23 Kasım 2026",
+     "https://en.protothema.gr/2026/11/23/egypt-rejects-turkey-libya-memorandum-as-greece-seeks-to-advance-maritime-talks/"
+    ]
+   ]
+  },
+  {
+   "id": "yunmisir",
+   "ad": "Yunanistan-Mısır hattının uzatılması",
+   "kayit": "A37",
+   "durum": "Görüşme yeniden başladı",
+   "sinif": "sicak",
+   "tarih": "2026-10-22",
+   "son": "2020 anlaşması 28. boylamda bitiyor. İki ülkenin dışişleri bakanları hattın doğuya uzatılması için görüşmeleri yeniden başlatma kararı aldı.",
+   "turkiye": "Türkiye 2020 anlaşmasını tanımıyor. Hattın doğuya uzaması, Türkiye'nin kıta sahanlığı iddiasıyla çakışan yeni bir alan demek.",
+   "karsi": "Atina ve Kahire, Libya'nın onayına yanıt olarak görüşmeyi hızlandırdı. Kısa sürede yeni bir anlaşma beklenmiyor.",
+   "esik": "Teknik heyetlerin toplanması",
+   "kaynak": [
+    [
+     "Parapolitika, 22 Ekim 2026",
+     "https://en.parapolitika.gr/politics/311289/turkey-libya-maritime-deal-greece-and-egypt-resume-eez-talks/"
+    ],
+    [
+     "Proto Thema, 23 Kasım 2026",
+     "https://en.protothema.gr/2026/11/23/egypt-rejects-turkey-libya-memorandum-as-greece-seeks-to-advance-maritime-talks/"
+    ]
+   ]
+  },
+  {
+   "id": "girit",
+   "ad": "Girit'in güneyindeki enerji aramaları",
+   "kayit": "K14",
+   "durum": "Arama 2027'de",
+   "sinif": "izle",
+   "tarih": "2026-11-20",
+   "son": "Chevron ve Helleniq Energy, Mora'nın güneyinde sismik araştırmaya başladı. Yunan ilanı 7 Ocak 2027'ye kadar geçerli.",
+   "turkiye": "MSB, sözleşmelerin uluslararası hukuka ve iyi komşuluğa aykırı olduğunu, Türkiye'nin kendi yetki alanlarını doğrudan etkilemediğini, Libya'ya destek vermeyi sürdüreceklerini söyledi.",
+   "karsi": "Yunanistan sahaları kendi kıta sahanlığı sayıyor. Libya mutabakatını Girit'i yok saydığı için geçersiz buluyor.",
+   "esik": "Girit'in güneyindeki iki sahada araştırma için ilan yayımlanması",
+   "kaynak": [
+    [
+     "To Vima, 20 Kasım 2026",
+     "https://www.tovima.com/politics/chevron-seismic-surveys-begin-south-of-the-peloponnese"
+    ],
+    [
+     "OilPrice, 19 Şubat 2026",
+     "https://oilprice.com/Latest-Energy-News/World-News/Turkey-Opposes-Greece-Chevron-Exploration-Deal-Offshore-Crete.html"
+    ]
+   ]
+  },
+  {
+   "id": "park",
+   "ad": "Deniz parkları",
+   "kayit": "K11",
+   "durum": "Karşılıklı itiraz",
+   "sinif": "izle",
+   "tarih": "2026-09",
+   "son": "Yunanistan, Türkiye'nin 15 Ağustos'ta ilan ettiği Kuzey Ege ve Fethiye-Kaş deniz millî parklarına karşı Ankara'ya resmî itiraz iletti.",
+   "turkiye": "Yunanistan'ın Temmuz 2025'te ilan ettiği Ege parkı, egemenliği tartışmalı adacıklar dâhil çözülmemiş sorunları etkileyemez. Yarı kapalı denizlerde tek taraflı adımlardan kaçınılmalı.",
+   "karsi": "Türk parklarının kara sularını aşan bölümleri açık denizde ve Yunan kıta sahanlığında kalıyor; hukuki sonucu yoktur.",
+   "esik": "Parklarda denetim veya yönetim planının uygulanmaya başlaması",
+   "kaynak": [
+    [
+     "Bosphorus News, 13 Eylül 2026",
+     "https://www.bosphorusnews.com/article/greece-turkey-marine-parks-aegean-legal-dispute"
+    ]
+   ]
+  },
+  {
+   "id": "ege",
+   "ad": "Ege'de kara suları ve 12 mil",
+   "kayit": "K13",
+   "durum": "İki taraf da 6 mil uyguluyor",
+   "sinif": "sakin",
+   "tarih": "2026-01-26",
+   "son": "Yunan Dışişleri Bakanı Yerapetritis, 12 mile çıkma hakkını koşullar uygun olduğunda kullanacaklarını söyledi.",
+   "turkiye": "TBMM 8 Haziran 1995'te, 6 milin aşılması hâlinde hükûmete gerekli bütün yetkileri veren kararı oy birliğiyle aldı.",
+   "karsi": "Yunanistan 12 mile çıkma hakkını saklı tutuyor.",
+   "esik": "Yunan Meclisine kara sularıyla ilgili bir teklif gelmesi",
+   "kaynak": [
+    [
+     "Yetkin Report, 26 Ocak 2026",
+     "https://yetkinreport.com/en/2026/01/26/casus-belli-ahead-of-mitsotakis-erdogan-talks/"
+    ]
+   ]
+  },
+  {
+   "id": "diyalog",
+   "ad": "Türkiye-Yunanistan diyaloğu",
+   "kayit": "K8",
+   "durum": "Sürüyor",
+   "sinif": "sakin",
+   "tarih": "2026-12-07",
+   "son": "Altıncı siyasi diyalog turu Ankara'da tamamlandı.",
+   "turkiye": "Ankara, Ege'deki sorunların bir bütün olarak ele alınmasını istiyor.",
+   "karsi": "Atina yalnızca kıta sahanlığı ve münhasır ekonomik bölgenin sınırlandırılmasını müzakere konusu sayıyor.",
+   "esik": "Yedinci diyalog turu için tarih verilmesi",
+   "kaynak": [
+    [
+     "Bosphorus News",
+     "https://www.bosphorusnews.com/article/turkey-greece-political-talks-december-6-7-2026"
+    ],
+    [
+     "WSWS (siyasi yayın)",
+     "https://www.wsws.org/en/articles/2026/12/15/ezsi-d15.html"
+    ]
+   ]
+  },
+  {
+   "id": "kibris",
+   "ad": "Kıbrıs çevresinde doğal gaz sondajı",
+   "kayit": "K10",
+   "durum": "Sondaj başladı",
+   "sinif": "sakin",
+   "tarih": "2026-12-21",
+   "son": "ExxonMobil ve QatarEnergy, 10. parseldeki Pegasus-2 kuyusunda değerlendirme sondajına başladı. İkinci kuyu hemen ardından açılacak.",
+   "turkiye": "Haberlerde Türkiye'nin bu sondaja tepkisi yok.",
+   "karsi": "Kıbrıs Rum yönetimi ilk gaz için tarih vermedi; 2027'de yeni sismik çalışma planlanıyor.",
+   "esik": "Türkiye veya KKTC'nin hak iddia ettiği bir parselde sondaj ya da araştırma ilanı",
+   "kaynak": [
+    [
+     "Sigmalive, 21 Aralık 2026",
+     "https://en.sigmalive.com/appraisal-drilling-begins-in-cyprus-block-10-of-the-eez/"
+    ],
+    [
+     "Cyprus Mail, 21 Aralık 2026",
+     "https://cyprus-mail.com/2026/12/21/drilling-begins-in-cyprus-gas-field"
+    ]
+   ]
+  }
+ ],
+ "takvim": [
+  {
+   "tarih": "2026-12",
+   "metin": "Deniz yetki alanları yasasının Meclis'e gelmesi hedeflenen ay",
+   "kesin": false
+  },
+  {
+   "tarih": "2027-01-07",
+   "metin": "Mora'nın güneyindeki sismik araştırma için Yunan ilanının bitişi",
+   "kesin": true
+  },
+  {
+   "tarih": "2027-03-06",
+   "metin": "Girit-Kıbrıs kablosu araştırma izninin bitişi",
+   "kesin": true
+  },
+  {
+   "tarih": "2027-03-21",
+   "metin": "Bu senaryoların 90 günlük süresinin dolması; sonuç Tahmin karnesine işlenir",
+   "kesin": true
+  },
+  {
+   "tarih": "2027",
+   "metin": "Girit'in güneyindeki iki sahada sismik araştırma (Yunan yetkililere göre)",
+   "kesin": false
+  }
+ ]
+}

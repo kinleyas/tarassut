@@ -1,0 +1,16 @@
+[
+  {"id":"yunanistan","ad":"Yunanistan","ulkeler":["Yunanistan"],"dakika":30},
+  {"id":"kibris","ad":"Kıbrıs","ulkeler":["KKTC","Kıbrıs (GKRY)"],"dakika":30},
+  {"id":"bulgaristan","ad":"Bulgaristan","ulkeler":["Bulgaristan"],"dakika":60},
+  {"id":"romanya","ad":"Romanya","ulkeler":["Romanya"],"dakika":60},
+  {"id":"suriye","ad":"Suriye","ulkeler":["Suriye"],"dakika":30},
+  {"id":"lubnan","ad":"Lübnan","ulkeler":["Lübnan"],"dakika":60},
+  {"id":"irak","ad":"Irak","ulkeler":["Irak"],"dakika":30},
+  {"id":"iran","ad":"İran","ulkeler":["İran"],"dakika":30},
+  {"id":"ermenistan","ad":"Ermenistan","ulkeler":["Ermenistan"],"dakika":60},
+  {"id":"azerbaycan","ad":"Azerbaycan","ulkeler":["Azerbaycan"],"dakika":60},
+  {"id":"gurcistan","ad":"Gürcistan","ulkeler":["Gürcistan"],"dakika":60},
+  {"id":"rusya","ad":"Rusya","ulkeler":["Rusya"],"dakika":30},
+  {"id":"ukrayna","ad":"Ukrayna","ulkeler":["Ukrayna"],"dakika":30},
+  {"id":"dunya","ad":"Türkiye ve dünya","ulkeler":null,"dakika":30}
+]

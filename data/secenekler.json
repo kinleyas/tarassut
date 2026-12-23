@@ -1,0 +1,245 @@
+{
+"guncelleme": "2026-12-21",
+"yazar": "Claude",
+"baslik": "En yakın risk Suudi Arabistan'da, en pahalı kaza Suriye'de olabilir",
+"giris": "Aşağıdaki üç karar, hangi senaryo gerçekleşirse gerçekleşsin Türkiye'nin elini güçlendirir.",
+"sira": ["husi","suriye","karadeniz","hurmuz","doguakdeniz","gazze","kafkasya"],
+"kararlar": [
+ {"konu":"husi","baslik":"Suudi Arabistan'daki görevin sınırını yazılı hâle getir","metin":"Mekke İttifakı yardımın kapsamını her ülkeye bırakıyor. Görev savunmayla sınırlıysa bunu bir kayıp yaşanmadan önce müttefiklere ve kamuoyuna anlatmak, baskı altında karar vermekten kolaydır."},
+ {"konu":"suriye","baslik":"İsrail'le kaza önleme kanalını siyasetten ayır","metin":"İki ülkenin istemediği bir çatışma en kolay hava sahasındaki bir yanlış anlamadan çıkar. ABD'nin kurmaya çalıştığı teknik hat, siyasi yakınlaşma anlamına gelmeden işletilebilir."},
+ {"konu":"karadeniz","baslik":"Montrö'yü değiştirmeden Karadeniz görevini büyüt","metin":"Mayın ve deniz altı altyapısı görevi üç kıyıdaş ülkeyle zaten sürüyor. Bu görevi güçlendirmek, kıyıdaş olmayan ülkelerin gemi gönderme isteğine verilecek en iyi yanıttır."}
+],
+"konular": {
+ "hurmuz": {
+  "tehlike": "tirmanma", "kisa": "Hürmüz", "konum": [56.5,26.5], "etki": "yüksek", "etkiNeden": "Enerji fiyatı, Körfez'deki Türk üssü ve İran sınırı aynı anda etkilenir.",
+  "cikar": "Savaşın dışında kalmak, enerji akışını korumak ve İran sınırında istikrarı sürdürmek.",
+  "oneri": "Taraf olmadan ara buluculuğa destek ver, enerji ve sınır hazırlığını şimdiden yap.",
+  "simdi": [
+   ["Petrol ve gaz için kesinti planını güncelle","Enerji Bakanlığı, MSB","İki geçidin birden kapanması düşük olasılıklı ama en pahalı senaryo."],
+   ["Katar'daki personel için korunma ve tahliye planını gözden geçir","MSB, Dışişleri","Savaşta Körfez'deki üsler vuruldu; Türkiye'nin de Katar'da üssü var."],
+   ["Enerji, liman ve savunma ağlarında siber teyakkuzu artır","Siber Güvenlik Başkanlığı, MSB","Baskının siber alana kayması ayrı bir senaryo olarak duruyor."]
+  ],
+  "kacin": ["Ablukaya katılmış görünmek","İran sınırında yanlış anlaşılacak ani bir yığınak"],
+  "senaryolar": {
+   "durum": {"oneri":0,"dayanak":["K2","A23"],"tetik":"Bir Türk gemisi veya mürettebatı zarar görürse", "secenekler": [
+    ["Pakistan ve Katar'ın ara buluculuğunu destekle","Tarafsızlık korunur, masada yer alınır.","Sonuç yavaş gelir, görünürlük düşüktür."],
+    ["Türk gemileri için uyarı ve refakat düzeni kur","Ticaret doğrudan korunur.","Donanma kaynağı bağlanır, İran bunu taraf olmak sayabilir."],
+    ["Yalnızca izle","Maliyeti yoktur.","Olay olduğunda hazırlıksız yakalanılır."]]},
+   "tirmanma": {"oneri":0,"dayanak":["K1","A1"],"tetik":"ABD yeni bir hava harekâtı başlatırsa veya Körfez'deki üsler vurulursa", "secenekler": [
+    ["Topraklarını saldırı için kullandırmayacağını açıkla, hava savunmayı NATO içinde güçlendir","İran'a hedef olma gerekçesi vermez, koruma artar.","Washington'la gerilim doğabilir."],
+    ["ABD'ye sınırlı lojistik destek ver","ABD ile F-35 dâhil dosyalarda iyi niyet sağlar.","İran'ın karşılık verme riski ve sınır güvenliği maliyeti artar."],
+    ["Yalnızca sınır ve göç tedbiri al","Kaynak en gerekli yere gider.","Diplomatik ağırlık kaybedilir."]]},
+   "yumusama": {"oneri":0,"dayanak":["A23","A9"],"tetik":"ABD ve İran yüz yüze görüşme duyurursa", "secenekler": [
+    ["Mayın temizliği ve izleme için uzmanlık öner","Karadeniz'deki deneyim görünür hâle gelir, taraflara eşit mesafe korunur.","Uluslararası dayanak ve yurt dışı görev izni gerekir."],
+    ["Görüşmelere ev sahipliği öner","Siyasi görünürlük yüksektir.","Pakistan ve Katar'la rekabet izlenimi doğabilir."],
+    ["Ticaretin normale dönmesine odaklan","Ekonomik kazanç hızlı gelir.","Güvenlik düzeninin yazımında söz hakkı kalmaz."]]},
+   "sinirli": {"oneri":0,"dayanak":["A39","K1"],"tetik":"Irak'taki gruplar Türk unsurlarını veya hatlarını hedef gösterirse", "secenekler": [
+    ["Bağdat ve Erbil ile ortak uyarı kanalını güçlendir, siber savunmayı yükselt","Tehdit kaynağında ve düşük maliyetle izlenir.","Irak'ın grupları denetleme gücü sınırlıdır."],
+    ["Irak'taki askerî varlığı artır","Caydırıcılık görünür olur.","Yeni hedef yaratır, Bağdat'la gerilim doğurur."],
+    ["Tepkiyi yalnızca diplomatik düzeyde tut","Tırmanma riski düşüktür.","Sahadaki tehdide karşı zayıf görünür."]]},
+   "surpriz": {"oneri":0,"dayanak":["K2","K4"],"tetik":"İki geçitte trafik aynı hafta durursa", "secenekler": [
+    ["Acil enerji planını çalıştır, Irak ve Azerbaycan kara hatlarını öne al","İç piyasadaki şoku yumuşatır, Türkiye'nin geçiş ülkesi değeri artar.","Hat kapasitesi sınırlıdır, fiyat artışı tümüyle önlenemez."],
+    ["BM kararına dayalı ortak deniz güvenliği görevine katıl","Meşru zemin ve ortak yük paylaşımı sağlar.","Karar çıkması güçtür, görev uzayabilir."],
+    ["Tek başına refakat gücü gönder","Hızlıdır.","İki cepheyle birden karşı karşıya kalma riski taşır."]]}
+  }
+ },
+ "karadeniz": {
+  "tehlike": "tirmanma", "kisa": "Karadeniz", "konum": [34,44.4], "etki": "yüksek", "etkiNeden": "Türkiye kıyıdaş, Montrö'nün uygulayıcısı ve iki tarafla da konuşabilen ülke.",
+  "cikar": "Montrö dengesini korumak, ticaret yolunu açık tutmak ve ara bulucu konumunu sürdürmek.",
+  "oneri": "Montrö'yü tartışmaya açmadan mayın ve altyapı görevini büyüt, dar bir deniz anlaşmasına hazırlan.",
+  "simdi": [
+   ["Üçlü görev grubunun deniz altı altyapısı planını hazırla","MSB, Romanya ve Bulgaristan","Görev Temmuz 2026'da genişledi, uygulama düzeni netleşmeli."],
+   ["Dar bir deniz ateşkesi için denetim taslağı yaz","Dışişleri, MSB","Ateşkes uzarsa hazır metni olan ülke masayı kurar."],
+   ["Türk limanlarına gelen ticari gemiler için ortak uyarı düzenini güçlendir","Ulaştırma Bakanlığı, MSB","Ticari gemi saldırıları batı Karadeniz'e kayabilir."]
+  ],
+  "kacin": ["Montrö'nün yorumunu tek bir olay yüzünden değiştirmek","Taraflardan birine deniz erişimi avantajı sağlamış görünmek"],
+  "senaryolar": {
+   "durum": {"oneri":0,"dayanak":["A21","A9","A22"],"tetik":"8 Ocak'tan önce ateşkesin uzatılması konuşulursa", "secenekler": [
+    ["Deniz güvenliği için dar kapsamlı bir metin öner","Tahıl girişimi deneyimi kullanılır, Türkiye'nin konumu güçlenir.","Taraflar hazır değilse girişim sonuçsuz kalır."],
+    ["Esir takası gibi insani konularda ev sahipliğini sürdür","Riski düşüktür, güven biriktirir.","Deniz güvenliğine doğrudan katkısı yoktur."],
+    ["Abu Dabi sürecinin sonucunu bekle","Süreçler çakışmaz.","Girişim başka ülkelere geçer."]]},
+   "tirmanma": {"oneri":0,"dayanak":["A10","A9"],"tetik":"Odesa limanlarında sevkiyat durursa", "secenekler": [
+    ["Ticari gemiler için güvenli geçiş düzeni öner, mayın devriyesini sıklaştır","Ticaret korunur, taraf olunmaz.","İki tarafın da rızası gerekir."],
+    ["Ukrayna'ya savunma desteğini artır","Caydırıcılığa katkı verir, savunma sanayii kazanır.","Rusya ile enerji ve ticaret ilişkisi zarar görebilir."],
+    ["Yalnızca kendi kara sularını koru","Kaynak kullanımı azdır.","Batı Karadeniz'deki boşluğu başkası doldurmak ister."]]},
+   "yumusama": {"oneri":0,"dayanak":["A9","A22","A10"],"tetik":"Taraflar ateşkesi 8 Ocak sonrasına uzatırsa", "secenekler": [
+    ["Deniz bileşeninin denetim görevine öncülük et","Çok uluslu gücün deniz karargâhı zaten İstanbul'da, rol doğal olarak Türkiye'ye düşer.","Rusya'nın çok uluslu güce itirazı sürebilir."],
+    ["İstanbul'da görüşmelere ev sahipliği yap","Siyasi getirisi yüksektir.","Sonuç çıkmazsa itibar maliyeti doğar."],
+    ["Yeniden imar ve ticarete odaklan","Türk şirketleri erken yer alır.","Güvenlik düzeni oturmadan yatırım riski yüksektir."]]},
+   "sinirli": {"oneri":0,"dayanak":["A9","A10","A1"],"tetik":"Bir deniz altı hattında açıklanamayan arıza olursa", "secenekler": [
+    ["Görev grubunu sürekli hâle getir, NATO ile bilgi paylaş","Kıyıdaşların yeterli olduğunu gösterir, Montrö baskısı azalır.","Donanmanın sürekli yükü artar."],
+    ["NATO'dan kıyıdaş olmayan gemi desteği iste","Kapasite hızla artar.","Montrö sınırları zorlanır, Rusya karşılık verebilir."],
+    ["Olayları ikili diplomasiyle çöz","Gerilim düşük kalır.","Fail belirsizken caydırıcı olmaz."]]},
+   "surpriz": {"oneri":0,"dayanak":["A1","A10"],"tetik":"Bir müttefik 4. madde istişaresi isterse", "secenekler": [
+    ["İstişareyi destekle, Montrö'nün aynen uygulanacağını ilk gün açıkla","İttifak dayanışması ile sözleşme birlikte korunur.","Bazı müttefikler daha fazlasını ister."],
+    ["Hava gözetlemesi ve hava savunma katkısı öner","Denizde Montrö tartışması açmadan somut destek sağlar.","Hava savunma kaynağı başka bölgelerden çekilir."],
+    ["Rusya ile kriz hattını tek başına işlet","Hızlı iletişim sağlar.","Müttefikler dışlandığını düşünebilir."]]}
+  }
+ },
+ "husi": {
+  "tehlike": "tirmanma", "kisa": "Suudi Arabistan ve Yemen", "konum": [41.6,18.4], "etki": "yüksek", "etkiNeden": "İttifak kararı uygulanıyor, Türk personel ve sistemler doğrudan risk altında olabilir.",
+  "cikar": "İttifak sözünü tutmak, ama Yemen'de bir kara savaşına girmemek.",
+  "oneri": "Desteği savunmayla sınırla, bu sınırı ve kayıp hâlinde ne yapılacağını şimdiden yazılı hâle getir.",
+  "simdi": [
+   ["Görevin kapsamını, komuta düzenini ve çıkış koşullarını yazılı belirle","MSB, Dışişleri","Anlaşma yardımın kapsamını her ülkeye bırakıyor, ortak komuta yok."],
+   ["Yurt dışı görev izninin kapsamını kontrol et","MSB, TBMM","Anlaşmanın onaylanması tek başına asker gönderme izni değildir. Ekimde gündeme gelen tezkerenin kabul edildiğini gösteren açık kaynak bulunamadı."],
+   ["Personel kaybı için karar ve iletişim planı hazırla","MSB, İletişim Başkanlığı","Düşük olasılıklı ama ittifakı savaşa çekebilecek tek olay bu."]
+  ],
+  "kacin": ["Saldırı görevine kademe kademe kaymak","Mısır ve Umman'ı dışarıda bırakan bir düzen kurmak"],
+  "senaryolar": {
+   "durum": {"oneri":0,"dayanak":["A2","A3","K4"],"tetik":"Türk personelin bulunduğu tesise saldırı girişimi olursa", "secenekler": [
+    ["Hava savunma, eğitim ve erken uyarı desteğiyle sınırlı kal","İttifak sözü tutulur, risk ölçülü kalır.","Riyad daha fazlasını isteyebilir."],
+    ["Desteği yalnızca malzeme ve eğitimle sınırla","Personel riski en aza iner.","İttifakın inandırıcılığı zayıflar."],
+    ["Deniz güvenliğine de katıl","Kızıldeniz ticareti korunur.","Donanma Karadeniz ve Akdeniz'le birlikte üçe bölünür."]]},
+   "tirmanma": {"oneri":0,"dayanak":["A2","A3","K4"],"tetik":"İttifak bakanları olağanüstü toplanırsa", "secenekler": [
+    ["Enerji tesislerinin savunmasını artır, kara harekâtına katılma","Dayanışma görünür olur, savaşa girilmez.","Riyad'la beklenti farkı doğar, hava savunma stoku azalır."],
+    ["Umman ve BM üzerinden ateşkes girişimi başlat","Savaşı kısaltma şansı doğar.","Riyad'ın onayı olmadan yürümez."],
+    ["Sınırlı kara desteği ver","İttifak içindeki ağırlık artar.","Uzun ve kayıplı bir savaşa girme riski yüksektir."]]},
+   "yumusama": {"oneri":0,"dayanak":["K4","A2"],"tetik":"Umman'da heyet görüşmesi başlarsa", "secenekler": [
+    ["Kuvveti hemen azaltmadan görüşmeleri destekle","Ateşkese güvence sağlar, kazanım korunur.","Husiler bunu baskı sayabilir."],
+    ["Liman ve yakıt denetimine uzman öner","Tarafsız ve görünür bir rol verir.","Denetçilerin güvenliği ayrıca sağlanmalıdır."],
+    ["Kuvveti takvime bağlı olarak çek","Maliyet ve risk hızla düşer.","Ateşkes bozulursa yeniden dönmek zorlaşır."]]},
+   "sinirli": {"oneri":0,"dayanak":["A7","K4"],"tetik":"Bir Türk gemisi Kızıldeniz'de hedef alınırsa", "secenekler": [
+    ["Mısır'la Kızıldeniz'de ortak gözetleme düzeni kur","Yük paylaşılır, savunma yol haritası somutlaşır.","Kahire'nin temkinli tutumu süreci yavaşlatabilir."],
+    ["Türk ticaret gemilerine refakat ver","Koruma doğrudandır.","Sürekli gemi ayırmak gerekir."],
+    ["Ticareti Ümit Burnu'na yönlendir","Risk alınmaz.","Süre ve navlun maliyeti artar."]]},
+   "surpriz": {"oneri":0,"dayanak":["A2","A3"],"tetik":"Müttefik personel kaybı doğrulanırsa", "secenekler": [
+    ["Önce olayı doğrula ve müttefiklerle ortak tutum al, karşılığı savunma ve diplomasiyle sınırla","Kararı öfke değil plan yönlendirir.","Kamuoyu yavaş bulabilir."],
+    ["İttifakla birlikte sınırlı ve orantılı karşılık ver","Caydırıcılık korunur.","Tırmanma denetimden çıkabilir, meclis izni ve hukuki dayanak gerekir."],
+    ["Personeli geri çek","Yeni kayıp önlenir.","Husilere başarı, müttefiklere terk edilme izlenimi verir."]]}
+  }
+ },
+ "gazze": {
+  "tehlike": "tirmanma", "kisa": "Gazze ve Lübnan", "konum": [34.7,31.6], "etki": "orta", "etkiNeden": "Türkiye taraf değil, ama garantörlük isteği ve bölgesel istikrar nedeniyle ilgili.",
+  "cikar": "Ateşkesin ayakta kalması, insani yardım ve yeniden imarda söz hakkı.",
+  "oneri": "İnsani ve teknik rolü büyüt, güvenlik görevini ancak açık bir BM yetkisiyle düşün.",
+  "simdi": [
+   ["İnsani yardım, sahra hastanesi ve mayın temizliği paketini hazır tut","AFAD, Sağlık Bakanlığı, MSB","Kapı açıldığında ilk gün gönderilebilecek destek en görünür katkıdır."],
+   ["Lübnan'daki vatandaşlar ve personel için tahliye planını güncelle","Dışişleri, MSB","UNIFIL'in görevi 31 Aralık'ta bitiyor, boşluk doğabilir."],
+   ["Mısır ve Ürdün'le ortak tutum belirle","Dışişleri","İki ülke de göç baskısından en çok etkilenecek taraf."]
+  ],
+  "kacin": ["İsrail'in vetosuna açık bir askerî rolü tek hedef yapmak","Yetkisi ve çıkışı belirsiz bir güce asker sözü vermek"],
+  "senaryolar": {
+   "durum": {"oneri":0,"dayanak":["A27","A28"],"tetik":"İstikrar Gücüne yeni ülkeler davet edilirse", "secenekler": [
+    ["Yardım ve yeniden imar üzerinden yer al","İsrail'in itirazına daha az takılır, sahada kalıcılık sağlar.","Güvenlik kararlarında söz hakkı sınırlıdır."],
+    ["Garantörlük talebini diplomatik olarak sürdür","Siyasi hedef gündemde kalır.","İsrail'in reddi sürdükçe sonuç vermez."],
+    ["Dosyayı ara buluculara bırak","Yük doğurmaz.","Bölgesel etki zayıflar."]]},
+   "tirmanma": {"oneri":0,"dayanak":["A27","K5","A24"],"tetik":"İsrail geniş çaplı yedek çağrısı yaparsa", "secenekler": [
+    ["Mısır ve Katar'la ortak ateşkes baskısı kur, yardımı artır","Ortak ses daha etkilidir, sivillere katkı sağlar.","Sahadaki etkisi sınırlıdır."],
+    ["İsrail'e ekonomik ve diplomatik yaptırımları genişlet","Tutum net olur.","Suriye'deki kaza önleme kanalı zarar görebilir."],
+    ["Yalnızca vatandaş tahliyesine odaklan","Acil sorumluluk yerine getirilir.","Diplomatik etki kaybedilir."]]},
+   "yumusama": {"oneri":0,"dayanak":["A28","A27"],"tetik":"Güney Lübnan'da bir bölge orduya devredilirse", "secenekler": [
+    ["Lübnan ordusuna eğitim ve malzeme desteği ver","Devletin denetimini güçlendirir, riski düşüktür.","Hizbullah ve İsrail'in tepkisi izlenmelidir."],
+    ["Yeniden imar için ortak fon öner","Türk kurumları erken yer alır.","Finansman ve erişim izni gerekir."],
+    ["İstikrar Gücüne asker öner","Doğrudan güvenlik rolü sağlar.","İsrail'in vetosu ve görev belirsizliği yüksek risktir."]]},
+   "sinirli": {"oneri":0,"dayanak":["K5","A28"],"tetik":"Lübnan ordusunda bölünme işareti görülürse", "secenekler": [
+    ["Beyrut'ta bütün taraflarla teması koru, devlet kurumlarını destekle","İç savaşa karşı en geniş zemini korur.","Taraflardan biri yanlı bulabilir."],
+    ["Batı Şeria'yı BM gündeminde tut","Uluslararası dikkati canlı tutar.","Kısa vadede sahayı değiştirmez."],
+    ["Taraflardan uzak dur","Risk alınmaz.","Boşluğu başka aktörler doldurur."]]},
+   "surpriz": {"oneri":0,"dayanak":["A24","A25"],"tetik":"Kahire veya Amman büyükelçisini kalıcı olarak çekerse", "secenekler": [
+    ["Mısır ve Ürdün'le acil istişare kur, gerilimi düşüren tarafta dur","İki komşuyla güven artar, savaş riski azalır.","Kamuoyunun daha sert tutum beklentisi karşılanmaz."],
+    ["Göç ve sınır yardımı sun","Somut ve hızlı destek sağlar.","Mali yükü vardır."],
+    ["Yeni bir bölgesel güvenlik düzeni öner","Uzun vadeli etki getirebilir.","Kriz sırasında erken bulunabilir."]]}
+  }
+ },
+ "suriye": {
+  "tehlike": "surpriz", "kisa": "Suriye", "konum": [37.6,35.2], "etki": "yüksek", "etkiNeden": "Türk askeri sahada ve İsrail'le aynı alanda bulunma riski var.",
+  "cikar": "Sınır güvenliği, Suriye'nin bütünlüğü ve İsrail'le istenmeyen bir çatışmadan kaçınmak.",
+  "oneri": "Şam'a desteği eğitimde tut, yeni sistem yerleştirmeden önce kaza önleme kanalını kur.",
+  "simdi": [
+   ["ABD'nin önerdiği teknik kaza önleme hattını işler hâle getir","MSB, Dışişleri","İki ülke de çatışma istemiyor, eksik olan düzenli bir hat."],
+   ["Suriye'deki askerlerin hukuki statüsünü Şam'la sonuçlandır","MSB, Dışişleri","Statü hâlâ görüşülüyor, belirsizlik her krizde aleyhe kullanılır."],
+   ["Yanlış konuşlanma iddialarına aynı gün yanıt verecek düzen kur","MSB, İletişim Başkanlığı","Ebu Zuhur, yalanlanan bir konuşlanma iddiası üzerine vuruldu."]
+  ],
+  "kacin": ["Hava savunmayı önceden bildirmeden ülke içine yerleştirmek","Kaza önleme hattını siyasi pazarlığa bağlamak"],
+  "senaryolar": {
+   "durum": {"oneri":0,"dayanak":["A8","K7","K6"],"tetik":"İsrail saldırıları güneyin dışına taşarsa", "secenekler": [
+    ["Eğitim desteğini sürdür, teknik hattı kur","Etki korunur, kaza riski düşer.","İsrail'in güneydeki varlığını tek başına değiştirmez."],
+    ["Kınamayı uluslararası hukuk girişimiyle destekle","1974 anlaşması üzerinden meşru zemin sağlar.","Yavaştır, bağlayıcı sonucu belirsizdir."],
+    ["Askerî varlığı görünür biçimde artır","Şam'a güven verir.","İsrail'in saldırı gerekçesini güçlendirebilir."]]},
+   "yumusama": {"oneri":0,"dayanak":["A29","A38"],"tetik":"İsrail ve Suriye heyetleri yeniden buluşursa", "secenekler": [
+    ["1974 hattına dönüşü destekle, paralel teknik hat kur","Suriye'nin bütünlüğü güçlenir, Türkiye'nin kaygısı kayda girer.","Türkiye'nin kuzeydeki varlığı da tartışmaya açılabilir."],
+    ["Metne Türk eğitim görevini koruyan bir madde iste","Mevcut etki güvenceye alınır.","Görüşmeleri uzatabilir."],
+    ["Süreci yalnızca dışarıdan izle","Sorumluluk doğmaz.","Güvenlik düzeni Türkiye olmadan yazılır."]]},
+   "sinirli": {"oneri":0,"dayanak":["A8","A38"],"tetik":"Süveyda'da yeni çatışma başlarsa", "secenekler": [
+    ["Şam'ı kapsayıcı yönetime teşvik et, kurumlara destek ver","Dış müdahale gerekçesini azaltır.","Sonuç Şam'ın tutumuna bağlıdır."],
+    ["Güneydeki yerel gruplarla doğrudan temas kur","Yanlış anlamaları azaltır.","Şam bunu müdahale sayabilir."],
+    ["Yalnızca kuzeyin güvenliğine odaklan","Kaynak yoğunlaşır.","Güney, İsrail'in etki alanı hâline gelir."]]},
+   "tirmanma": {"oneri":0,"dayanak":["K7","A1","A38"],"tetik":"Kuzey veya orta Suriye'de yeni bir hava saldırısı olursa", "secenekler": [
+    ["ABD üzerinden acil teknik temas iste, personelin korunmasını artır","Çatışma büyümeden durdurulabilir.","Sert karşılık bekleyen kamuoyunu tatmin etmez."],
+    ["Hava savunmayı kendi sınırında güçlendir","Caydırıcıdır ama Suriye içinde yeni hedef yaratmaz.","Suriye içindeki birlikleri tam örtmez."],
+    ["Suriye içine hava savunma yerleştir","Şam'a güçlü güvence verir.","İsrail'in vurmak istediği hedef tam da budur, doğrudan çatışma riski en yüksektir."]]},
+   "surpriz": {"oneri":0,"dayanak":["K7","A1","A38"],"tetik":"Hava sahasında radar kilidi, önleme veya kayıp bildirilirse", "secenekler": [
+    ["İlk saatte teknik hattı kullan, uçuşları karşılıklı ayır, sonra siyasi tutumu açıkla","Yanlış hesabı durdurma şansı en yüksek yoldur.","Hat önceden kurulmadıysa işlemez."],
+    ["NATO'yu 4. madde istişaresine çağır","Müttefik desteği görünür olur.","İttifak içinde görüş ayrılığını da ortaya çıkarır."],
+    ["Askerî karşılık ver","Kısa süreli caydırıcılık sağlar.","İki ABD müttefiki arasında savaşa dönüşebilir."]]}
+  }
+ },
+ "doguakdeniz": {
+  "tehlike": "sinirli", "kisa": "Mavi Vatan", "konum": [27.6,35.4], "etki": "yüksek", "etkiNeden": "Deniz yetki alanları, enerji ve kablo hatları Türkiye'nin egemenlik haklarını doğrudan ilgilendiriyor.",
+  "cikar": "Mavi Vatan'daki hakları kayda geçirmek ve sahada korumak; bunu silahlı bir kazaya ve Yunanistan, Mısır ve Kıbrıs Rum yönetiminin kalıcı bir cephe kurmasına yol açmadan yapmak.",
+  "oneri": "Hakları önce hukukla ve kalıcı kayıtla koru: yasayı çıkar, BM'ye bildir, Mısır'la görüş. Sahada ilan ve gözetlemeyle yetin, temas kuralını Atina'yla yazılı hâle getir.",
+  "simdi": [
+   ["Yasanın metnini ve haritasını BM'ye bildirime hazır tut","Dışişleri, MSB, TBMM","Teklif iki kez ertelendi; Yunanistan ve Mısır kendi hatlarını uzatıyor. Kayıt geciktikçe karşı tez yerleşir."],
+   ["Kablo araştırmasının kalan bölümü için yanıt basamaklarını önceden onayla: ilan, telsiz uyarısı, gözetleme","MSB, Dışişleri","İzin Mart 2027'ye kadar geçerli ve kalan en büyük bölüm itiraz edilen alana yakın. Kararı kriz anında değil, şimdi vermek kaza riskini düşürür."],
+   ["Mısır'a 28. boylamın doğusu için teknik deniz görüşmesi öner","Dışişleri","Yunanistan ve Mısır aynı alanı konuşmaya başladı; Türkiye masada olmazsa hat onsuz çizilir."]
+  ],
+  "kacin": ["Tek bir araştırma gemisi için diyalog sürecini kesmek","Yasayı Ege'de 6 mil uygulamasını değiştiriyormuş gibi sunup 12 mil tartışmasını tetiklemek","Libya'da tek tarafa yaslanıp iki taraflı onayı kaybetmek"],
+  "senaryolar": {
+   "durum": {"oneri":0,"dayanak":["K12","K8"],"tetik":"Kablo araştırması Kaşot'un doğusuna geçerse", "secenekler": [
+    ["Karşı ilan ve notayla itiraz et, gemiyi gözetle, temas etme","Hak kayda geçer, kriz çıkmaz.","Sahada bir şey yapılmadı diye eleştirilebilir."],
+    ["Araştırma gemisine yakın refakat ver","Kararlılık gösterir.","Yunan fırkateyniyle yakın temas kaza riski taşır."],
+    ["Aynı alanda kendi araştırma gemini çalıştır","Hak iddiasını sahada gösterir.","Yunanistan, Kıbrıs Rum yönetimi ve AB ile gerilimi birlikte artırır."]]},
+   "sinirli": {"oneri":0,"dayanak":["K12","A11","K14"],"tetik":"Bir Türk savaş gemisi araştırma gemisinin önünü keserse veya Yunanistan refakat gönderirse", "secenekler": [
+    ["Askerî hattı hemen aç, gemiler arasında mesafe öner, itirazı yazılı kayda geçir","Hak korunur, kaza riski düşer.","İçeride geri adım gibi sunulabilir."],
+    ["Çalışma bitene kadar refakati sürdür","Çalışmanın durmasını sağlayabilir.","Kriz haftalarca sürer, AB'de yaptırım tartışması açılır."],
+    ["NATO veya ABD'den ara buluculuk iste","Baskıyı dağıtır.","Konu uluslararasılaşır, Yunan tezi daha çok duyulur."]]},
+   "tirmanma": {"oneri":0,"dayanak":["A40","A37","K13"],"tetik":"Yunanistan ile Mısır 28. boylamın doğusu için yeni hat imzalarsa", "secenekler": [
+    ["Yasayı çıkar, koordinatları BM'ye bildir, Ege'de 6 mil uygulamasını koru","Hukuki kayıt güçlenir, 12 mil tartışması açılmaz.","Yunanistan ve Mısır karşı nota verir, AB'de tepki doğar."],
+    ["Libya ile ortak arama ruhsatı ilan et","Mutabakatı sahada uygular.","Girit'in güneyindeki arama sahalarıyla doğrudan çakışır."],
+    ["Denizde güç gösterisini artır: tatbikat ve refakat","Caydırıcılık sağlar.","Kaza riski ve silahlanma yarışı büyür."]]},
+   "yumusama": {"oneri":0,"dayanak":["A7","A37","A11"],"tetik":"Kahire teknik görüşmeyi kabul ederse", "secenekler": [
+    ["Sınır görüşmesini gemi yapımı ve savunma projeleriyle birlikte yürüt","İki tarafa da somut kazanç verir.","Mısır-Yunanistan anlaşması hukuki engel olarak durur."],
+    ["Libya'da Kahire ile ortak tutum belirle","En büyük anlaşmazlık alanı küçülür.","Trablus'taki ortaklar kaygılanabilir."],
+    ["Yunanistan'ı da çok taraflı bir toplantıya çağır","Kalıcı çözüm zemini açar.","Taraf sayısı arttıkça ilerleme yavaşlar."]]},
+   "surpriz": {"oneri":0,"dayanak":["K13","K8","A1"],"tetik":"Atina 12 mil için Meclise yasa getirirse", "secenekler": [
+    ["Önce diplomatik ve hukuki tepki ver, NATO ve ABD'yi devreye sok","Kriz silahlı çatışmaya varmadan durdurulabilir.","Kararlılık sorgulanabilir."],
+    ["Ege'de deniz ve hava varlığını gösterişli biçimde artır","Caydırıcılığı somutlaştırır.","Silahlı çatışma riski en yüksek seçenek."],
+    ["Doğu Ege adalarının silahlandırılması konusunu da masaya getir","Pazarlıkta karşılık yaratır.","Kriz daha geniş başlıklara yayılır."]]}
+  }
+ },
+ "kafkasya": {
+  "tehlike": "tirmanma", "kisa": "Güney Kafkasya", "konum": [45.6,40.3], "etki": "orta", "etkiNeden": "Kısa vadeli risk düşük, Orta Asya'ya kara bağlantısı kazancı büyük.",
+  "cikar": "Barışın imzalanması, sınırın açılması ve Orta Asya'ya kesintisiz ulaşım.",
+  "oneri": "Bakü ile eş güdümü koruyarak sınır kapısının hazırlığını imzayı beklemeden bitir.",
+  "simdi": [
+   ["Alican-Margara kapısının teknik hazırlığını tamamla","Ticaret Bakanlığı, Ulaştırma Bakanlığı","İmza tarihi belli olunca kapı aynı hafta açılabilir."],
+   ["2029'a kadar sürecek sınır devri için Erivan'la temas noktası belirle","Dışişleri, İçişleri","Rus sınır muhafızlarının görevi Ermenistan'a geçecek."],
+   ["Ulaşım hattının güvenlik düzeninde Türkiye'nin beklentisini yaz","Dışişleri, MSB","Hattın güvenliğini kimin sağlayacağı henüz açıklanmadı."]
+  ],
+  "kacin": ["Bakü'ye haber vermeden Erivan'la adım atmak","Hattı İran'a karşı bir proje gibi sunmak"],
+  "senaryolar": {
+   "durum": {"oneri":0,"dayanak":["A30","A6"],"tetik":"Anayasa oylaması için tarih verilirse", "secenekler": [
+    ["Sınırlı geçiş ve ticaret adımlarını Bakü ile eş güdümle at","Barışın getirisini Ermeni halkına gösterir.","Bakü'nün hassasiyeti gözetilmezse ters teper."],
+    ["İmzaya kadar bekle","Bakü ile tam uyum sağlar.","Erivan'daki barış yanlıları desteksiz kalır."],
+    ["Ulaştırma yatırımını şimdiden başlat","Zaman kazandırır.","İmza gecikirse yatırım atıl kalır."]]},
+   "yumusama": {"oneri":0,"dayanak":["A30","A31","A6"],"tetik":"Referandum tarihi açıklanırsa", "secenekler": [
+    ["Kapıyı aç ve diplomatik ilişki takvimini başlat","Tarihî bir engel kalkar, ticaret ve etki artar.","Bakü ile zamanlama uyumu gerekir."],
+    ["Hat için ortak güvenlik ve gümrük düzeni öner","Türkiye kuralların yazımında yer alır.","ABD ve Ermenistan'ın kabulü gerekir."],
+    ["Açılışı aşamalara böl","Risk denetim altında kalır.","Siyasi etki zayıflar."]]},
+   "sinirli": {"oneri":0,"dayanak":["A31","A19"],"tetik":"Rusya gaz veya ticaret kısıtlaması getirirse", "secenekler": [
+    ["Ermenistan'a ticaret ve enerji geçişi seçeneği sun","Rusya'nın kozunu zayıflatır, Türkiye'nin değeri artar.","Moskova ile başka dosyalarda gerilim doğurabilir."],
+    ["İran'a hattın kendisini hedef almadığını anlat","Tahran'ın itirazını yumuşatır.","Güvensizlik kısa sürede aşılmaz."],
+    ["Tepkiyi AB ve ABD'ye bırak","Rusya ile ilişki korunur.","Bölgesel etki başkasına geçer."]]},
+   "tirmanma": {"oneri":0,"dayanak":["A30","A6"],"tetik":"Sınırda ölümlü bir olay olursa", "secenekler": [
+    ["İki başkentle aynı gün temas kur, ortak inceleme öner","Süreci kurtarma şansı en yüksek yoldur.","Türkiye, Bakü'nün müttefiki olduğu için Erivan temkinli yaklaşabilir."],
+    ["Bakü'ye siyasi destek açıkla, itidal çağrısı yap","Müttefiklik görünür kalır.","Ara bulucu rolünü zayıflatır."],
+    ["ABD'nin girişimini destekle","Hattın sahibi olarak ABD'nin etkisi güçlüdür.","Türkiye ikinci planda kalır."]]},
+   "surpriz": {"oneri":0,"dayanak":["A19","A31"],"tetik":"Erivan güvenlik örgütünden çıkış bildirimi yaparsa", "secenekler": [
+    ["Geçişin sakin olması için Moskova ve Erivan'la ayrı ayrı konuş","Boşluk çatışmaya dönüşmeden yönetilir.","İki taraf da yeterli bulmayabilir."],
+    ["Sınır güvenliği iş birliği öner","Rus varlığının yerini iş birliği alır.","Tarihsel güvensizlik yüksektir."],
+    ["Gelişmeyi yalnızca izle","Rusya ile sürtüşme olmaz.","Yeni düzen Türkiye'siz kurulur."]]}
+  }
+ }
+}
+}

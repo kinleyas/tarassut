@@ -1,0 +1,14 @@
+# Toplanan haberler ve işaretlemeler: her bilgisayarda kendiliğinden oluşur
+data/*.db
+data/*.db-*
+
+# Anahtarlar asla yüklenmez
+*anahtar*.txt
+*token*.txt
+.env*
+
+# Yazdırılan arz çıktıları
+cikti/
+
+node_modules/
+*.log

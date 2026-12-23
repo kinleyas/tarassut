@@ -1,0 +1,255 @@
+{
+  "telegram": [ { "ad": "Kremlin", "kanal": "news_kremlin_eng" }, { "ad": "Rusya Dışişleri Bakanlığı", "kanal": "MFARussia" }, { "ad": "Rusya Dışişleri Bakanlığı (Rusça)", "kanal": "MID_Russia" }, { "ad": "Suriye Dışişleri Bakanlığı", "kanal": "syrianmofaex1" }, { "ad": "SANA (Suriye devlet ajansı)", "kanal": "SANANewsEnglish" }, { "ad": "Ermenistan Dışişleri Bakanlığı", "kanal": "MFAITofArmenia" }, { "ad": "Ermenistan Savunma Bakanlığı", "kanal": "mil_armenia" }, { "ad": "Azerbaycan Savunma Bakanlığı", "kanal": "Azerbaijan_MOD" }, { "ad": "UNIFIL (BM Lübnan Gücü)", "kanal": "UNIFIL_Lebanon" } ],
+  "hesaplar": [
+    {"id":"yt-msb","ad":"T.C. Millî Savunma Bakanlığı","ulke":"Türkiye","tur":"resmi","platform":"youtube","adres":"UCXBZBxOu3ZIb0fjHqPuU9tQ","dil":"tr"},
+    {"id":"yt-disisleri","ad":"T.C. Dışişleri Bakanlığı","ulke":"Türkiye","tur":"resmi","platform":"youtube","adres":"UCTGV_MONOWXKGBGrZdly7Lw","dil":"tr"},
+    {"id":"yt-nato","ad":"NATO","ulke":"NATO","tur":"resmi","platform":"youtube","adres":"UCHlEaKbepQ_S9iIoZPKVQew"},
+    {"id":"yt-abdsavunma","ad":"ABD Savaş Bakanlığı (Pentagon)","ulke":"ABD","tur":"resmi","platform":"youtube","adres":"UCpuofAxlrUAgnu7QEwKQwxw"},
+    {"id":"yt-centcom","ad":"ABD Merkez Kuvvetler Komutanlığı","ulke":"ABD","tur":"resmi","platform":"youtube","adres":"UCNEEHeS9Y2yFVLbWGeHhbYA"},
+    {"id":"yt-abddisisleri","ad":"ABD Dışişleri Bakanlığı","ulke":"ABD","tur":"resmi","platform":"youtube","adres":"UC6ZhpmNnLxlOYipqh8wbM3A"},
+    {"id":"yt-beyazsaray","ad":"Beyaz Saray","ulke":"ABD","tur":"resmi","platform":"youtube","adres":"UCYxRlFDqcWM4y7FfpiAN3KQ"},
+    {"id":"yt-kremlin","ad":"Kremlin","ulke":"Rusya","tur":"resmi","platform":"youtube","adres":"UCZkiUDyOBtkaTWGRfGnKaHw"},
+    {"id":"yt-ukraynacb","ad":"Ukrayna Devlet Başkanlığı","ulke":"Ukrayna","tur":"resmi","platform":"youtube","adres":"UCncq73xfx9sVA3Ht2uVRrCw"},
+    {"id":"yt-ukraynagk","ad":"Ukrayna Genelkurmayı","ulke":"Ukrayna","tur":"resmi","platform":"youtube","adres":"UC10u3bDYe1HMHOQLvufXqjA"},
+    {"id":"yt-israilbb","ad":"İsrail Başbakanlığı","ulke":"İsrail","tur":"resmi","platform":"youtube","adres":"UC4XJnRPZjXhgvVMhXKNSJvQ"},
+    {"id":"yt-israildb","ad":"İsrail Dışişleri Bakanlığı","ulke":"İsrail","tur":"resmi","platform":"youtube","adres":"UC6zZ6ROUfiMqSRrsMQamlhA"},
+    {"id":"yt-israilordu","ad":"İsrail ordusu","ulke":"İsrail","tur":"resmi","platform":"youtube","adres":"UCawNWlihdgaycQpO3zi-jYg"},
+    {"id":"yt-suudisavunma","ad":"Suudi Arabistan Savunma Bakanlığı","ulke":"Suudi Arabistan","tur":"resmi","platform":"youtube","adres":"UCydu6mOGXtQD5kIu7mVH88A"},
+    {"id":"yt-misir","ad":"Mısır Cumhurbaşkanlığı","ulke":"Mısır","tur":"resmi","platform":"youtube","adres":"UCPYussIbK8uihMZcpDIXgwg"},
+    {"id":"yt-azerbaycan","ad":"Azerbaycan Cumhurbaşkanlığı","ulke":"Azerbaycan","tur":"resmi","platform":"youtube","adres":"UCdGvhFfmqL64cGQ45yMdVJw"},
+    {"id":"yt-ingiltere","ad":"İngiltere Başbakanlığı","ulke":"İngiltere","tur":"resmi","platform":"youtube","adres":"UC8o7mIMg3mmO9-dx3e2iFgw"},
+    {"id":"yt-bmbaris","ad":"BM Barış Gücü","ulke":"BM","tur":"resmi","platform":"youtube","adres":"UC2-JalGZ8dEBpe3eL_b3iUw"},
+    {"id":"bs-kallas","ad":"Kaja Kallas (AB Yüksek Temsilcisi)","ulke":"AB","tur":"resmi","platform":"bluesky","adres":"kajakallas.bsky.social"},
+    {"id":"bs-abdis","ad":"AB Dış İlişkiler Servisi","ulke":"AB","tur":"resmi","platform":"bluesky","adres":"eudiplomacy.bsky.social"},
+    {"id":"bs-abkonsey","ad":"AB Konseyi","ulke":"AB","tur":"resmi","platform":"bluesky","adres":"consilium.europa.eu"},
+    {"id":"bs-unrwa","ad":"UNRWA (BM Filistinli mülteciler ajansı)","ulke":"BM","tur":"resmi","platform":"bluesky","adres":"unrwa.org"},
+    {"id":"st-iran","ad":"İran Dinî Liderlik Ofisi","ulke":"İran","tur":"resmi","platform":"site","adres":"https://www.leader.ir/en/rss"},
+    {"id":"st-kremlin","ad":"Kremlin","ulke":"Rusya","tur":"resmi","platform":"site","adres":"http://en.kremlin.ru/events/all/feed"},
+    {"id":"st-rusyadis","ad":"Rusya Dışişleri Bakanlığı","ulke":"Rusya","tur":"resmi","platform":"site","adres":"https://mid.ru/en/rss.php"},
+    {"id":"st-yunanbb","ad":"Yunanistan Başbakanlığı","ulke":"Yunanistan","tur":"resmi","platform":"site","adres":"https://www.primeminister.gr/en/feed"},
+    {"id":"st-yunansavunma","ad":"Yunanistan Savunma Bakanlığı","ulke":"Yunanistan","tur":"resmi","platform":"site","adres":"https://www.mod.mil.gr/en/feed/"},
+    {"id":"st-lubnanordu","ad":"Lübnan ordusu","ulke":"Lübnan","tur":"resmi","platform":"site","adres":"https://www.lebarmy.gov.lb/en/rss.xml"},
+    {"id":"st-sana","ad":"SANA (Suriye devlet ajansı)","ulke":"Suriye","tur":"resmi","ajans":true,"platform":"site","adres":"https://sana.sy/politics/feed/"},
+    {"id":"st-armenpress","ad":"Armenpress (Ermenistan devlet ajansı)","ulke":"Ermenistan","tur":"resmi","ajans":true,"platform":"site","adres":"https://armenpress.am/en/rss/articles"},
+    {"id":"x-trdis","ad":"T.C. Dışişleri Bakanlığı","ulke":"Türkiye","tur":"resmi","platform":"x","adres":"MFATurkiye"},
+    {"id":"x-kktc","ad":"KKTC Dışişleri Bakanlığı","ulke":"Türkiye","tur":"resmi","platform":"x","adres":"mfatrnc"},
+    {"id":"x-yunandis","ad":"Yunanistan Dışişleri Bakanlığı","ulke":"Yunanistan","tur":"resmi","platform":"x","adres":"GreeceMFA"},
+    {"id":"x-yunansavunma","ad":"Yunanistan Savunma Bakanlığı","ulke":"Yunanistan","tur":"resmi","platform":"x","adres":"Hellenic_MOD"},
+    {"id":"x-yunanbb","ad":"Yunanistan Başbakanlığı","ulke":"Yunanistan","tur":"resmi","platform":"x","adres":"PrimeministerGR"},
+    {"id":"x-ermenidis","ad":"Ermenistan Dışişleri Bakanlığı","ulke":"Ermenistan","tur":"resmi","platform":"x","adres":"MFAofArmenia"},
+    {"id":"x-ermenisavunma","ad":"Ermenistan Savunma Bakanlığı","ulke":"Ermenistan","tur":"resmi","platform":"x","adres":"armeniamodteam"},
+    {"id":"x-azerdis","ad":"Azerbaycan Dışişleri Bakanlığı","ulke":"Azerbaycan","tur":"resmi","platform":"x","adres":"AzerbaijanMFA"},
+    {"id":"x-azersavunma","ad":"Azerbaycan Savunma Bakanlığı","ulke":"Azerbaycan","tur":"resmi","platform":"x","adres":"wwwmodgovaz"},
+    {"id":"x-suriyedis","ad":"Suriye Dışişleri Bakanlığı","ulke":"Suriye","tur":"resmi","platform":"x","adres":"syrianmofaex"},
+    {"id":"x-lubnancb","ad":"Lübnan Cumhurbaşkanlığı","ulke":"Lübnan","tur":"resmi","platform":"x","adres":"LBpresidency"},
+    {"id":"x-lubnanordu","ad":"Lübnan ordusu","ulke":"Lübnan","tur":"resmi","platform":"x","adres":"LebarmyOfficial"},
+    {"id":"x-rusyadis","ad":"Rusya Dışişleri Bakanlığı","ulke":"Rusya","tur":"resmi","platform":"x","adres":"MFA_Russia"},
+    {"id":"x-ukraynasavunma","ad":"Ukrayna Savunma Bakanlığı","ulke":"Ukrayna","tur":"resmi","platform":"x","adres":"DefenceU"},
+    {"id":"x-centcom","ad":"ABD Merkez Kuvvetler Komutanlığı","ulke":"ABD","tur":"resmi","platform":"x","adres":"CENTCOM"},
+    {"id":"x-misirdis","ad":"Mısır Dışişleri Bakanlığı","ulke":"Mısır","tur":"resmi","platform":"x","adres":"MfaEgypt"},
+    {"id":"x-unifil","ad":"UNIFIL (BM Lübnan Gücü)","ulke":"BM","tur":"resmi","platform":"x","adres":"UNIFIL_"},
+    {"id":"yt-seta","ad":"SETA","ulke":"Türkiye","tur":"uzman","platform":"youtube","adres":"UCHaBNpdglpggxC73cCveH1g","dil":"tr"},
+    {"id":"yt-iiss","ad":"IISS","ulke":"İngiltere","tur":"uzman","platform":"youtube","adres":"UCYygxNuTTlq2neh6Fu6rP4Q"},
+    {"id":"bs-isw","ad":"ISW (Savaş Araştırmaları Enstitüsü)","ulke":"ABD","tur":"uzman","platform":"bluesky","adres":"thestudyofwar.bsky.social"},
+    {"id":"bs-chatham","ad":"Chatham House","ulke":"İngiltere","tur":"uzman","platform":"bluesky","adres":"chathamhouse.org"},
+    {"id":"bs-csis","ad":"CSIS","ulke":"ABD","tur":"uzman","platform":"bluesky","adres":"csis.org"},
+    {"id":"bs-sipri","ad":"SIPRI","ulke":"İsveç","tur":"uzman","platform":"bluesky","adres":"sipri.org"},
+    {"id":"bs-crisis","ad":"Crisis Group","ulke":"Belçika","tur":"uzman","platform":"bluesky","adres":"crisisgroup.org"},
+    {"id":"bs-carnegie","ad":"Carnegie Vakfı","ulke":"ABD","tur":"uzman","platform":"bluesky","adres":"carnegieendowment.org"},
+    {"id":"bs-brookings","ad":"Brookings","ulke":"ABD","tur":"uzman","platform":"bluesky","adres":"brookings.edu"},
+    {"id":"bs-ecfr","ad":"ECFR (Avrupa Dış İlişkiler Konseyi)","ulke":"AB","tur":"uzman","platform":"bluesky","adres":"ecfr.eu"},
+    {"id":"bs-atlantik","ad":"Atlantic Council","ulke":"ABD","tur":"uzman","platform":"bluesky","adres":"atlanticcouncil.bsky.social"},
+    {"id":"bs-bellingcat","ad":"Bellingcat","ulke":"Hollanda","tur":"uzman","platform":"bluesky","adres":"bellingcat.com"},
+    {"id":"g-ruslantrad","ad":"Ruslan Trad","yayin":"Capital","konu":"Güvenlik, savunma, hibrit savaş ve Suriye","ulke":"Bulgaristan","tur":"gazeteci","platform":"bluesky","adres":"ruslantrad.bsky.social","x":"ruslantrad","dogrulama":"https://dfrlab.org/staff/ruslan-trad/"},
+    {"id":"g-svetoslavtodorov","ad":"Svetoslav Todorov","yayin":"Balkan Insight (BIRN)","konu":"Bulgaristan siyaseti, Rusya ve komşularla ilişkiler","ulke":"Bulgaristan","tur":"gazeteci","platform":"site","adres":"https://balkaninsight.com/author/svetoslav-todorov/feed/","dogrulama":"https://balkaninsight.com/author/svetoslav-todorov/"},
+    {"id":"g-ivoincevivoindzhev","ad":"İvo İncev (Ivo Indzhev)","yayin":"ivo.bg (kişisel blog)","konu":"Bulgaristan-Rusya ilişkileri üzerine yorum","ulke":"Bulgaristan","tur":"gazeteci","platform":"site","adres":"https://ivo.bg/feed/","dogrulama":"https://www.eurotopics.net/en/148440/ivo-indzhev"},
+    {"id":"g-marianchiriac","ad":"Marian Chiriac","yayin":"Balkan Insight (BIRN)","konu":"Romanya siyaseti, savunma ve Karadeniz güvenliği","ulke":"Romanya","tur":"gazeteci","platform":"bluesky","adres":"marianchiriac.bsky.social","dogrulama":"https://balkaninsight.com/author/marian-chiriac/"},
+    {"id":"g-robertlupitu","ad":"Robert Lupițu","yayin":"Calea Europeană","konu":"NATO, AB ve Romanya dış politikası","ulke":"Romanya","tur":"gazeteci","platform":"site","adres":"https://www.caleaeuropeana.ro/author/robert-lupitu/feed/","x":"RobertLupitu","dogrulama":"https://www.caleaeuropeana.ro/author/robert-lupitu/"},
+    {"id":"g-andreeapavel","ad":"Andreea Pavel","yayin":"Info Sud-Est / G4Media","konu":"Köstence ve Karadeniz kıyısından araştırmacı habercilik","ulke":"Romanya","tur":"gazeteci","platform":"site","adres":"https://www.info-sud-est.ro/author/andreea-pavel/feed/","dogrulama":"https://www.info-sud-est.ro/author/andreea-pavel/"},
+    {"id":"g-joelwing","ad":"Joel Wing","yayin":"Musings on Iraq","konu":"Irak siyaseti ve güvenliği üzerine 2008'den beri günlük çözümleme","ulke":"Irak","tur":"gazeteci","platform":"bluesky","adres":"joelwing.bsky.social","dogrulama":"https://musingsoniraq.blogspot.com/"},
+    {"id":"g-lizzieporter","ad":"Lizzie Porter","yayin":"The National","konu":"İstanbul muhabiri; Türkiye, Irak ve bölge diplomasisi","ulke":"Irak","tur":"gazeteci","platform":"bluesky","adres":"lcmporter.bsky.social","x":"lcmporter","dogrulama":"https://www.thenationalnews.com/topics/Author/lizzie-porter/"},
+    {"id":"g-juditneurink","ad":"Judit Neurink","yayin":"The New Arab","konu":"Irak ve Irak Kürdistan Bölgesi üzerine gazetecilik","ulke":"Irak","tur":"gazeteci","platform":"bluesky","adres":"juditneurink.bsky.social","x":"JuditNeurink","dogrulama":"https://www.newarab.com/author/69933/judit-neurink"},
+    {"id":"g-shivanfazil","ad":"Shivan Fazil","yayin":"Amwaj, The New Arab (yazar)","konu":"Irak ve Kürdistan Bölgesi siyaseti, güç paylaşımı","ulke":"Irak","tur":"gazeteci","platform":"bluesky","adres":"shivanfazil.bsky.social","x":"ShivanFazil","dogrulama":"https://shivanfazil.com/"},
+    {"id":"g-aymennjawadaltamimi","ad":"Aymenn Jawad Al-Tamimi","yayin":"Kendi bülteni","konu":"Irak ve Suriye'deki silahlı örgütler, IŞİD belgeleri","ulke":"Irak","tur":"gazeteci","platform":"site","adres":"https://www.aymennaltamimi.com/feed","dogrulama":"https://www.aymennaltamimi.com/about"},
+    {"id":"g-farnazfassihi","ad":"Farnaz Fassihi","yayin":"The New York Times","konu":"İran iç siyaseti, savaş ve BM diplomasisi","ulke":"İran","tur":"gazeteci","platform":"site","adres":"https://www.nytimes.com/svc/collections/v1/publish/www.nytimes.com/by/farnaz-fassihi/rss.xml","dogrulama":"https://www.nytimes.com/by/farnaz-fassihi"},
+    {"id":"g-hollydagres","ad":"Holly Dagres","yayin":"The Iranist (Washington Institute)","konu":"haftalık İran bülteni; toplum ve siyaset","ulke":"İran","tur":"gazeteci","platform":"site","adres":"https://www.theiranist.com/feed","dogrulama":"https://www.theiranist.com/about"},
+    {"id":"g-borzoudaragahi","ad":"Borzou Daragahi","yayin":"badlands (serbest)","konu":"İran, Irak, Türkiye ve Orta Doğu'da savaş ve siyaset","ulke":"İran","tur":"gazeteci","platform":"bluesky","adres":"borzou.bsky.social","x":"borzou","dogrulama":"https://borzou.substack.com/about"},
+    {"id":"g-arashazizi","ad":"Arash Azizi","yayin":"The Atlantic","konu":"İran siyaseti, muhalefet ve dış politika yorumları","ulke":"İran","tur":"gazeteci","platform":"bluesky","adres":"arashtehran.bsky.social","dogrulama":"https://www.aspenideas.org/speakers/arash-azizi"},
+    {"id":"g-laurarozen","ad":"Laura Rozen","yayin":"Diplomatic","konu":"ABD dış politikası ve İran nükleer görüşmeleri","ulke":"İran","tur":"gazeteci","platform":"bluesky","adres":"lkrozen.bsky.social","x":"LRozen","dogrulama":"https://diplomatic.substack.com/about"},
+    {"id":"g-arminarefi","ad":"Armin Arefi","yayin":"Le Point","konu":"İran siyaseti, toplumu ve hak ihlalleri","ulke":"İran","tur":"gazeteci","platform":"bluesky","adres":"arminarefi.bsky.social","x":"arminarefi","dogrulama":"https://www.iris-france.org/132049-un-printemps-a-teheran-3-questions-a-armin-arefi/"},
+    {"id":"g-nahaltoosi","ad":"Nahal Toosi","yayin":"POLITICO","konu":"ABD dış politikası; İran dahil diplomasi köşesi","ulke":"İran","tur":"gazeteci","platform":"bluesky","adres":"nahaltoosi.bsky.social","dogrulama":"https://www.lawfaremedia.org/contributors/ntoosi"},
+    {"id":"g-negarmortazavi","ad":"Negar Mortazavi","yayin":"The Iran Podcast","konu":"İran siyaseti ve ABD-İran ilişkileri üzerine söyleşiler","ulke":"İran","tur":"gazeteci","platform":"site","adres":"https://anchor.fm/s/3145eda0/podcast/rss","dogrulama":"https://podcasts.apple.com/us/podcast/the-iran-podcast/id1515542917"},
+    {"id":"g-sevincosmanqizi","ad":"Sevinc Osmanqızı","yayin":"Osmanqızı TV (sürgün)","konu":"Azerbaycan iç ve dış siyaseti, muhalif bakış","ulke":"Azerbaycan","tur":"gazeteci","platform":"youtube","adres":"UCimrdP8d-lSMM-ztla9pbRg","x":"Osmanqizi","dogrulama":"https://cpj.org/2026/01/azerbaijan-sentences-exiled-journalists-to-lengthy-prison-terms-in-absentia/"},
+    {"id":"g-genimetzahid","ad":"Genimet Zahid","yayin":"Azərbaycan Saatı (sürgün)","konu":"Azerbaycan gündemi ve yorum, muhalif bakış","ulke":"Azerbaycan","tur":"gazeteci","platform":"youtube","adres":"UCNtv5wXWMrVGqDVysypjfZg","dogrulama":"https://cpj.org/2026/01/azerbaijan-sentences-exiled-journalists-to-lengthy-prison-terms-in-absentia/"},
+    {"id":"g-arzugeybulla","ad":"Arzu Geybulla","yayin":"Access Now, eski Global Voices editörü","konu":"Azerbaycan'da basın özgürlüğü ve dijital haklar","ulke":"Azerbaycan","tur":"gazeteci","platform":"bluesky","adres":"arzugeybulla.bsky.social","dogrulama":"https://www.accessnow.org/profile/arzu-geybulla/"},
+    {"id":"g-laurencebroers","ad":"Laurence Broers","yayin":"Chatham House, Caucasus Survey","konu":"Ermenistan-Azerbaycan çatışması ve barış süreci","ulke":"Azerbaycan","tur":"gazeteci","platform":"bluesky","adres":"laurencebroers.bsky.social","dogrulama":"https://c-r.org/node/210"},
+    {"id":"g-hansgutbrod","ad":"Hans Gutbrod","yayin":"Ilia Devlet Üniversitesi, Foreign Policy yazarı","konu":"Gürcistan ve Kafkasya siyaseti","ulke":"Gürcistan","tur":"gazeteci","platform":"bluesky","adres":"hansgutbrod.bsky.social","x":"HansGutbrod","dogrulama":"https://foreignpolicy.com/author/hans-gutbrod/"},
+    {"id":"g-etobuziashvili","ad":"Eto Buziashvili","yayin":"Atlantic Council DFRLab","konu":"Rus bilgi operasyonları ve Gürcistan güvenliği","ulke":"Gürcistan","tur":"gazeteci","platform":"bluesky","adres":"buziashvili.bsky.social","x":"EtoBuziashvili","dogrulama":"https://dfrlab.org/staff/eto-buziashvili/"},
+    {"id":"g-hovhannesnazaretyan","ad":"Hovhannes Nazaretyan","yayin":"EVN Report","konu":"Ermenistan dış politikası, savunma ve güvenlik","ulke":"Ermenistan","tur":"gazeteci","platform":"site","adres":"https://evnreport.com/author/hovhannes-nazaretyan/feed/","dogrulama":"https://evnreport.com/author/hovhannes-nazaretyan/"},
+    {"id":"g-sossitatikyan","ad":"Sossi Tatikyan","yayin":"EVN Report","konu":"Ermenistan dış politikası, AB ve NATO ilişkileri","ulke":"Ermenistan","tur":"gazeteci","platform":"site","adres":"https://evnreport.com/author/sossi-tatikyan/feed/","dogrulama":"https://evnreport.com/author/sossi-tatikyan/"},
+    {"id":"g-surensargsyan","ad":"Suren Sargsyan","yayin":"Armenian Mirror-Spectator","konu":"ABD'nin Güney Kafkasya politikası ve Ermenistan'ın güvenliği","ulke":"Ermenistan","tur":"gazeteci","platform":"site","adres":"https://mirrorspectator.com/author/surenpolitical/feed/","dogrulama":"https://mirrorspectator.com/2022/10/20/two-distinguished-columnists-from-yerevan-join-the-mirror-spectator/"},
+    {"id":"g-harutsassounian","ad":"Harut Sassounian","yayin":"Armenian Weekly, California Courier","konu":"Türkiye ve Azerbaycan karşıtı diaspora yorumu (taraflı)","ulke":"Ermenistan","tur":"gazeteci","platform":"site","adres":"https://armenianweekly.com/author/harut-sassounian/feed/","dogrulama":"https://armenianweekly.com/author/harut-sassounian/"},
+    {"id":"g-christophermiller","ad":"Christopher Miller","yayin":"Financial Times","konu":"FT Ukrayna baş muhabiri; savaş ve Kiev siyaseti","ulke":"Ukrayna","tur":"gazeteci","platform":"bluesky","adres":"christopherjm.ft.com","dogrulama":"https://bsky.app/profile/christopherjm.ft.com"},
+    {"id":"g-lukeharding","ad":"Luke Harding","yayin":"The Guardian","konu":"Guardian kıdemli uluslararası muhabiri; Ukrayna savaşı ve Rusya","ulke":"Ukrayna","tur":"gazeteci","platform":"bluesky","adres":"lukeharding1968.bsky.social","dogrulama":"https://www.theguardian.com/profile/lukeharding"},
+    {"id":"g-peterbeaumont","ad":"Peter Beaumont","yayin":"The Guardian","konu":"Guardian kıdemli uluslararası muhabiri; Ukrayna ve çatışma bölgeleri","ulke":"Ukrayna","tur":"gazeteci","platform":"bluesky","adres":"petersbeaumont1.bsky.social","dogrulama":"https://www.theguardian.com/profile/peterbeaumont"},
+    {"id":"g-jimmyrushton","ad":"Jimmy Rushton","yayin":"Kyiv Independent","konu":"Güvenlik ve dış politika; Kırım ve Rusya-Ukrayna savaşı","ulke":"Ukrayna","tur":"gazeteci","platform":"bluesky","adres":"jimmyrushton.bsky.social","dogrulama":"https://kyivindependent.com/author/james-rushton/"},
+    {"id":"g-vitalyportnikov","ad":"Vitaly Portnikov","yayin":"Espreso TV","konu":"Ukraynalı yorumcu; Rusya-Ukrayna savaşı ve diplomasi","ulke":"Ukrayna","tur":"gazeteci","platform":"bluesky","adres":"portnikov.bsky.social","dogrulama":"https://www.rferl.org/author/vitaliy-portnikov/_bbpi"},
+    {"id":"g-andrewekramer","ad":"Andrew E. Kramer","yayin":"New York Times","konu":"Ukrayna savaşı, Kırım köprüsü saldırıları ve görüşmeler","ulke":"Ukrayna","tur":"gazeteci","platform":"site","adres":"https://www.nytimes.com/svc/collections/v1/publish/www.nytimes.com/by/andrew-e-kramer/rss.xml","dogrulama":"https://www.nytimes.com/svc/collections/v1/publish/www.nytimes.com/by/andrew-e-kramer/rss.xml"},
+    {"id":"g-constantmeheut","ad":"Constant Méheut","yayin":"New York Times","konu":"Ukrayna savaşı ve Karadeniz deniz taşımacılığı","ulke":"Ukrayna","tur":"gazeteci","platform":"site","adres":"https://www.nytimes.com/svc/collections/v1/publish/www.nytimes.com/by/constant-meheut/rss.xml","dogrulama":"https://www.nytimes.com/svc/collections/v1/publish/www.nytimes.com/by/constant-meheut/rss.xml"},
+    {"id":"g-timmak","ad":"Tim Mak","yayin":"The Counteroffensive","konu":"Kiev'den savaş haberciliği bülteni (ekip yazıları da var)","ulke":"Ukrayna","tur":"gazeteci","platform":"site","adres":"https://www.counteroffensive.news/feed","dogrulama":"https://www.counteroffensive.news/about"},
+    {"id":"g-kevinrothrock","ad":"Kevin Rothrock","yayin":"Meduza","konu":"Meduza İngilizce yayın yönetmeni; Rus siyaseti ve savaş","ulke":"Rusya","tur":"gazeteci","platform":"bluesky","adres":"kevinrothrock.me","dogrulama":"https://meduza.io/en/pages/about"},
+    {"id":"g-andreisoldatov","ad":"Andrei Soldatov","yayin":"Agentura.ru","konu":"Rus istihbarat ve güvenlik servisleri","ulke":"Rusya","tur":"gazeteci","platform":"bluesky","adres":"andreisoldatov.bsky.social","x":"AndreiSoldatov","dogrulama":"https://cepa.org/author/andrei-soldatov/"},
+    {"id":"g-mikeeckel","ad":"Mike Eckel","yayin":"RFE/RL","konu":"RFE/RL kıdemli muhabiri; Rusya, Ukrayna ve eski Sovyet alanı","ulke":"Rusya","tur":"gazeteci","platform":"bluesky","adres":"mikeeckel.bsky.social","dogrulama":"https://rferl.org/author/96267.html"},
+    {"id":"g-paulsonne","ad":"Paul Sonne","yayin":"New York Times","konu":"Rus dış politikası, Kremlin ve savaş","ulke":"Rusya","tur":"gazeteci","platform":"site","adres":"https://www.nytimes.com/svc/collections/v1/publish/www.nytimes.com/by/paul-sonne/rss.xml","dogrulama":"https://www.nytimes.com/svc/collections/v1/publish/www.nytimes.com/by/paul-sonne/rss.xml"},
+    {"id":"g-faridarustamova","ad":"Farida Rustamova","yayin":"Vlast","konu":"Kremlin ve Rus iktidar çevreleri bülteni","ulke":"Rusya","tur":"gazeteci","platform":"site","adres":"https://www.vlast.is/feed","dogrulama":"https://www.vlast.is/about"},
+    {"id":"g-justinsalhani","ad":"Justin Salhani","yayin":"Al Jazeera English","konu":"Beyrut'tan Lübnan siyaseti, Hizbullah ve savaş haberleri","ulke":"Lübnan","tur":"gazeteci","platform":"bluesky","adres":"justinsalhani.bsky.social","dogrulama":"https://muckrack.com/justin-salhani"},
+    {"id":"g-sallyhayden","ad":"Sally Hayden","yayin":"The Irish Times","konu":"Beyrut ve Şam'dan Lübnan ve Suriye haberleri","ulke":"Lübnan","tur":"gazeteci","platform":"bluesky","adres":"sallyhayd.bsky.social","x":"sallyhayd","dogrulama":"https://www.irishtimes.com/author/sally-hayden/"},
+    {"id":"g-samheller","ad":"Sam Heller","yayin":"Abu al-Jamajem (kendi sitesi)","konu":"Lübnan ve Suriye siyaseti ile güvenliği üzerine analiz","ulke":"Lübnan","tur":"gazeteci","platform":"bluesky","adres":"abujamajem.com","x":"AbuJamajem","dogrulama":"https://www.abujamajem.com/"},
+    {"id":"g-abbysewell","ad":"Abby Sewell","yayin":"Associated Press","konu":"AP'nin Lübnan, Suriye, Irak ve Türkiye haber müdürü","ulke":"Suriye","tur":"gazeteci","platform":"bluesky","adres":"sewella.bsky.social","dogrulama":"https://bsky.app/profile/sewella.bsky.social"},
+    {"id":"g-aronlund","ad":"Aron Lund","yayin":"İsveç Savunma Araştırma Ajansı (FOI)","konu":"Suriye siyaseti ve Doğu Akdeniz güvenliği","ulke":"Suriye","tur":"gazeteci","platform":"bluesky","adres":"aronlund.bsky.social","x":"aronlund","dogrulama":"https://al-monitor.com/authors/aron-lund"},
+    {"id":"g-charleslister","ad":"Charles Lister","yayin":"Syria Weekly","konu":"Haftalık Suriye güvenlik ve siyaset bülteni","ulke":"Suriye","tur":"gazeteci","platform":"site","adres":"https://www.syriaweekly.com/feed","dogrulama":"https://www.syriaweekly.com/about"},
+    {"id":"g-aaronyzelin","ad":"Aaron Y. Zelin","yayin":"Washington Institute","konu":"Suriye'de yönetim, HTŞ ve cihatçı hareketler","ulke":"Suriye","tur":"gazeteci","platform":"bluesky","adres":"azelin.bsky.social","dogrulama":"https://bsky.app/profile/azelin.bsky.social"},
+    {"id":"g-nektariastamouli","ad":"Nektaria Stamouli","yayin":"Politico Europe / Kathimerini English","konu":"Yunanistan ve Doğu Akdeniz siyaseti","ulke":"Yunanistan","tur":"gazeteci","platform":"bluesky","adres":"nstamouli.bsky.social","x":"nstamouli","dogrulama":"https://www.athensdemocracyforum.com/speakers-moderators/nektaria-stamouli/"},
+    {"id":"g-johntpsaropoulos","ad":"John T. Psaropoulos","yayin":"Al Jazeera / Hellenica","konu":"Yunanistan, Doğu Akdeniz ve Ukrayna savaşı","ulke":"Yunanistan","tur":"gazeteci","platform":"bluesky","adres":"johntpsaropoulos.bsky.social","dogrulama":"https://johntpsaropoulos.substack.com/about"},
+    {"id":"g-yannispalaiologos","ad":"Yannis Palaiologos","yayin":"Kathimerini / Inside Story","konu":"Yunan siyaseti ve Avrupa dış politikası","ulke":"Yunanistan","tur":"gazeteci","platform":"bluesky","adres":"yanpal.bsky.social","dogrulama":"https://bsky.app/profile/yanpal.bsky.social"},
+    {"id":"g-lambroskalarrytis","ad":"Lambros Kalarrytis","yayin":"Parapolitika 90.1 (Emeis oi Ellines)","konu":"Diplomasi, savunma ve jeopolitik söyleşileri","ulke":"Yunanistan","tur":"gazeteci","platform":"youtube","adres":"UCodlvunx27GgHVFXfi4eCVA","dogrulama":"https://www.parapolitika.gr/media/article/1492639/labros-kalarrutis-sta-parapolitika-o-akroatis-sto-telos-endiaferetai-na-ginei-sofoteros/"},
+    {"id":"g-stavroslygeros","ad":"Stavros Lygeros","yayin":"SLpress","konu":"Jeopolitik ve Türkiye yorumları (SLpress kanalı)","ulke":"Yunanistan","tur":"gazeteci","platform":"youtube","adres":"UCm_hLzz_bvWKdVFvIlCHbtQ","dogrulama":"https://www.protothema.gr/blogs/stayros-lygeros/"},
+    {"id":"g-savvaskalenteridis","ad":"Savvas Kalenteridis","yayin":"Geopolitico.gr","konu":"Türkiye ve Doğu Akdeniz yorumları (milliyetçi çizgi)","ulke":"Yunanistan","tur":"gazeteci","platform":"youtube","adres":"UCnT_wIQOzNIoRyjLfHg76HQ","x":"KalenteridisSav","dogrulama":"https://geopolitico.gr/"},
+    {"id":"g-yusufkanli","ad":"Yusuf Kanlı","yayin":"Yetkin Report","konu":"Kıbrıs sorunu ve KKTC siyaseti","ulke":"KKTC","tur":"gazeteci","platform":"site","adres":"https://yetkinreport.com/author/yusufkanli/feed/","dogrulama":"https://yetkinreport.com/author/yusufkanli/"}
+  ],
+  "konular": {
+    "hurmuz": {
+      "etiketler": [
+        "iran",
+        "hormuz",
+        "straitofhormuz"
+      ],
+      "taraflar": [
+        {
+          "ad": "İran",
+          "ulke": "İran",
+          "kalip": "İran|Tahran|Devrim Muhafız"
+        },
+        {
+          "ad": "ABD",
+          "ulke": "ABD",
+          "kalip": "ABD|Trump|Pentagon|CENTCOM|Beyaz Saray|Hegseth|Rubio"
+        }
+      ]
+    },
+    "karadeniz": {
+      "etiketler": [
+        "ukraine",
+        "crimea",
+        "blacksea"
+      ],
+      "taraflar": [
+        {
+          "ad": "Ukrayna",
+          "ulke": "Ukrayna",
+          "kalip": "Ukrayna|Zelenski|Kiev|Sybiha"
+        },
+        {
+          "ad": "Rusya",
+          "ulke": "Rusya",
+          "kalip": "Rus |Rusya|Kremlin|Putin|Peskov|Lavrov|Moskova|Rosatom"
+        }
+      ]
+    },
+    "husi": {
+      "etiketler": [
+        "yemen",
+        "houthi",
+        "houthis",
+        "saudiarabia"
+      ],
+      "taraflar": [
+        {
+          "ad": "Suudi Arabistan ve koalisyon",
+          "ulke": "Suudi Arabistan",
+          "kalip": "Suudi|Arap Koalisyonu|Koalisyon|Turki al-Maliki|Riyad"
+        },
+        {
+          "ad": "Husiler",
+          "ulke": null,
+          "kalip": "Husi|Husiler|Yahya Seri|Yahya Saree|Ensarullah"
+        }
+      ]
+    },
+    "gazze": {
+      "etiketler": [
+        "gaza",
+        "lebanon",
+        "hezbollah"
+      ],
+      "taraflar": [
+        {
+          "ad": "İsrail",
+          "ulke": "İsrail",
+          "kalip": "İsrail|Eisenkot|Liberman|Lapid|Herzog"
+        },
+        {
+          "ad": "Hamas, Hizbullah ve Lübnan",
+          "ulke": "Lübnan",
+          "kalip": "Hamas|Hizbullah|Filistin|Lübnan|Nawaf Salam|Joseph Aoun"
+        }
+      ]
+    },
+    "suriye": {
+      "etiketler": [
+        "syria",
+        "damascus"
+      ],
+      "taraflar": [
+        {
+          "ad": "Türkiye",
+          "ulke": "Türkiye",
+          "kalip": "Türkiye|Türk |MSB|Millî Savunma|Erdoğan|Hakan Fidan|Yaşar Güler"
+        },
+        {
+          "ad": "İsrail",
+          "ulke": "İsrail",
+          "kalip": "İsrail|Eisenkot|Liberman|Lapid|Herzog"
+        }
+      ]
+    },
+    "doguakdeniz": {
+      "etiketler": [
+        "cyprus",
+        "greece",
+        "libya",
+        "turkey"
+      ],
+      "taraflar": [
+        {
+          "ad": "Türkiye ve KKTC",
+          "ulke": "Türkiye",
+          "kalip": "Türkiye|Türk |MSB|KKTC|Millî Savunma|Erdoğan|Hakan Fidan|Yaşar Güler"
+        },
+        {
+          "ad": "Yunanistan ve GKRY",
+          "ulke": "Yunanistan",
+          "kalip": "Yunan|Yunanistan|Miçotakis|Mitsotakis|Dendias|Atina|Rum|GKRY|Lefkoşa"
+        }
+      ]
+    },
+    "kafkasya": {
+      "etiketler": [
+        "armenia",
+        "azerbaijan"
+      ],
+      "taraflar": [
+        {
+          "ad": "Azerbaycan",
+          "ulke": "Azerbaycan",
+          "kalip": "Azerbaycan|Aliyev|Bakü|Hasanov|Huseynzada"
+        },
+        {
+          "ad": "Ermenistan",
+          "ulke": "Ermenistan",
+          "kalip": "Ermeni|Ermenistan|Paşinyan|Erivan|Mirzoyan"
+        }
+      ]
+    }
+  }
+}

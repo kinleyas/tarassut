@@ -1,0 +1,875 @@
+[
+ {
+  "no": 1,
+  "baslik": "İşgalci İsrail ordusu, Batı Şeria ve Doğu Kudüs'te 76 Filistinliyi gözaltına aldı",
+  "askeri": true,
+  "tur": "catisma",
+  "ozet": "İsrail ordusu, Batı Şeria ve Doğu Kudüs'te 76 Filistinliyi gözaltına aldı",
+  "ceviri": false,
+  "ulkeler": [
+   "İsrail",
+   "Filistin"
+  ],
+  "yer": "Batı Şeria, Doğu Kudüs",
+  "silahlar": [],
+  "kesinlik": "dogrudan",
+  "konusan": "",
+  "soz": "İşgalci İsrail ordusu, işgal altındaki Batı Şeria ile Doğu Kudüs'e düzenlediği baskınlarda 76 Filistinliyi gözaltına aldı."
+ },
+ {
+  "no": 2,
+  "baslik": "Uluslararası Stratejik Araştırmalar Enstitüsü raporunda Türkiye'nin arabuluculuk faaliyetlerine vurgu",
+  "askeri": true,
+  "tur": "diger",
+  "ozet": "Uluslararası Stratejik Araştırmalar Enstitüsü raporunda Türkiye'nin arabuluculuk faaliyetlerine vurgu",
+  "ceviri": false,
+  "ulkeler": [
+   "Türkiye",
+   "Libya",
+   "Somali",
+   "Suriye"
+  ],
+  "yer": "",
+  "silahlar": [],
+  "kesinlik": "iddia",
+  "konusan": "",
+  "soz": "Uluslararası Stratejik Araştırmalar Enstitüsünün (IISS) yayımladığı \"Silahlı Çatışma Araştırması 2026\" raporunda, Türkiye'nin başta Libya, Somali ve Suriye olmak üzere çatışmalardan etkilenen ülkelerde üstlendiği proaktif rol ve arabuluculuk faaliyetleri öne çıkarıldı."
+ },
+ {
+  "no": 3,
+  "baslik": "Beyrut Limanı patlaması soruşturmasında eski Ordu Komutanı dahil 10 kişi hakkında tutuklama kararı",
+  "askeri": false,
+  "tur": "diger",
+  "ozet": "Beyrut Limanı patlaması soruşturmasında eski Ordu Komutanı dahil 10 kişi hakkında tutuklama kararı",
+  "ceviri": false,
+  "ulkeler": [
+   "Lübnan"
+  ],
+  "yer": "Beyrut",
+  "silahlar": [],
+  "kesinlik": "dogrudan",
+  "konusan": "",
+  "soz": "Lübnan'da 2020'de Beyrut Limanı'nda meydana gelen patlamaya ilişkin soruşturmayı yürüten Yargıç Tarık Bitar, eski Ordu Komutanı General Jean Kahveci ile eski üst düzey askeri ve güvenlik yetkililerin de aralarında bulunduğu 10 kişi hakkında tutuklama emri verdi."
+ },
+ {
+  "no": 4,
+  "baslik": "İran: Hürmüz Boğazı'nın doğusunda iki petrol tankerinde patlama meydana geldi",
+  "askeri": true,
+  "tur": "demec",
+  "ozet": "İran: Hürmüz Boğazı'nın doğusunda iki petrol tankerinde patlama meydana geldi",
+  "ceviri": false,
+  "ulkeler": [
+   "İran"
+  ],
+  "yer": "Hürmüz Boğazı'nın doğusu",
+  "silahlar": [],
+  "kesinlik": "dogrudan",
+  "konusan": "İran Devrim Muhafızları Ordusu",
+  "soz": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nın doğusunda petrol transferi yapan 2 petrol tankerinde patlama meydana geldiğini duyurdu."
+ },
+ {
+  "no": 5,
+  "baslik": "İsrail yine ateşkesi tanımadı: Gazze'de 3 kişi hayatını kaybetti",
+  "askeri": true,
+  "tur": "saldiri",
+  "ozet": "İsrail yine ateşkesi tanımadı: Gazze'de 3 kişi hayatını kaybetti",
+  "ceviri": false,
+  "ulkeler": [
+   "İsrail",
+   "Filistin"
+  ],
+  "yer": "Gazze",
+  "silahlar": [
+   "hava saldırısı"
+  ],
+  "kesinlik": "dogrudan",
+  "konusan": "",
+  "soz": "İsrail ordusunun ateşkese rağmen Gazze kentinin Zeytun Mahallesi'ne düzenlediği hava saldırısında 3 Filistinli hayatını kaybetti, çok sayıda kişi yaralandı."
+ },
+ {
+  "no": 6,
+  "baslik": "Soykırımcı İsrail'de çatışma çıktı",
+  "askeri": false,
+  "tur": "diger",
+  "ozet": "İsrail'de çatışma çıktı",
+  "ceviri": false,
+  "ulkeler": [
+   "İsrail"
+  ],
+  "yer": "",
+  "silahlar": [],
+  "kesinlik": "dogrudan",
+  "konusan": "",
+  "soz": "Soykırımcı İsrail'de eski Başbakan katil Binyamin Netanyahu'nun çağrısıyla dün gece düzenlenen hükümet karşıtı protestolarda 45 aşırı sağcı gösterici gözaltına alındı, 43 polis yaralandı."
+ },
+ {
+  "no": 7,
+  "baslik": "Hürmüz Boğazı'nda mayına çarpan 2 petrol tankeri ve 1 gemi infilak etti",
+  "askeri": true,
+  "tur": "saldiri",
+  "ozet": "Hürmüz Boğazı'nda mayına çarpan 2 petrol tankeri ve 1 gemi infilak etti",
+  "ceviri": false,
+  "ulkeler": [
+   "İran"
+  ],
+  "yer": "Hürmüz Boğazı",
+  "silahlar": [
+   "deniz mayını"
+  ],
+  "kesinlik": "iddia",
+  "konusan": "",
+  "soz": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nda izin verilmeyen güzergahlardan geçtiği öne sürülen 2 petrol tankerinin deniz mayınlarına çarparak patladığını ve alev aldığını duyurdu. Öte yandan İran ordusu, Hürmüz Boğazı'nda deniz mayınına çarpan bir geminin alev aldığını duyurdu."
+ },
+ {
+  "no": 8,
+  "baslik": "Haydut İsrail bir haftada 230'dan fazla Filistinliyi gözaltına aldı",
+  "askeri": true,
+  "tur": "catisma",
+  "ozet": "İsrail bir haftada 230'dan fazla Filistinliyi gözaltına aldı",
+  "ceviri": false,
+  "ulkeler": [
+   "İsrail",
+   "Filistin"
+  ],
+  "yer": "Batı Şeria",
+  "silahlar": [],
+  "kesinlik": "dogrudan",
+  "konusan": "",
+  "soz": "Haydut İsrail ordusu, işgal altındaki Batı Şeria'da yürüttüğü geniş çaplı baskınlarda bir haftada 230'dan fazla Filistinliyi gözaltına aldığını ve 1000'den fazla kişiyi sorguladığını duyurdu."
+ },
+ {
+  "no": 9,
+  "baslik": "UKMTO: Hürmüz Boğazı'nda bir tanker belirlenemeyen bir mühimmatla vuruldu",
+  "askeri": true,
+  "tur": "saldiri",
+  "ozet": "UKMTO: Hürmüz Boğazı'nda bir tanker belirlenemeyen bir mühimmatla vuruldu",
+  "ceviri": false,
+  "ulkeler": [
+   "İngiltere"
+  ],
+  "yer": "Hürmüz Boğazı",
+  "silahlar": [],
+  "kesinlik": "iddia",
+  "konusan": "",
+  "soz": "İngiltere Deniz Ticareti Operasyonları (UKMTO), Hürmüz Boğazı'nda seyreden bir tankerin belirlenemeyen bir mühimmatla vurulduğunu bildirdi."
+ },
+ {
+  "no": 10,
+  "baslik": "Katil İsrail'in ateşkese rağmen Gazze'ye düzenlediği saldırılarda son 24 saatte 3 Filistinli hayatını kaybetti",
+  "askeri": true,
+  "tur": "saldiri",
+  "ozet": "İsrail'in ateşkese rağmen Gazze'ye düzenlediği saldırılarda son 24 saatte 3 Filistinli hayatını kaybetti",
+  "ceviri": false,
+  "ulkeler": [
+   "İsrail",
+   "Filistin"
+  ],
+  "yer": "Gazze Şeridi",
+  "silahlar": [],
+  "kesinlik": "dogrudan",
+  "konusan": "",
+  "soz": "Soykırımcı İsrail ordusunun ateşkese rağmen Gazze Şeridi'ne düzenlediği saldırılarda son 24 saatte 3 kişi yaşamını yitirdi, 26 kişi yaralandı."
+ },
+ {
+  "no": 11,
+  "baslik": "Yunanistan’da Pilot Krizi: 12 Pilot Hava Kuvvetlerinden Ayrıldı",
+  "askeri": true,
+  "tur": "diger",
+  "ozet": "Yunanistan’da Pilot Krizi: 12 Pilot Hava Kuvvetlerinden Ayrıldı",
+  "ceviri": false,
+  "ulkeler": [
+   "Yunanistan"
+  ],
+  "yer": "",
+  "silahlar": [],
+  "kesinlik": "dogrudan",
+  "konusan": "",
+  "soz": "Yunanistan Hava Kuvvetleri, deneyimli ve genç pilotları kaybediyor. Ekim 2026’nın başından itibaren en az 12 pilotun istifası kayıtlara geçti. Hava Kuvvetleri personelinin 2027-2029 döneminde toplam yüzde 8,5 azalmasını öngören bir senaryo da analiz çalışmalarına eklendi. İstifa edenler arasında hem"
+ },
+ {
+  "no": 12,
+  "baslik": "Katil İsrail, Gazze'de bir çocuğu daha öldürdü",
+  "askeri": true,
+  "tur": "saldiri",
+  "ozet": "İsrail, Gazze'de bir çocuğu daha öldürdü",
+  "ceviri": false,
+  "ulkeler": [
+   "İsrail",
+   "Filistin"
+  ],
+  "yer": "Gazze",
+  "silahlar": [],
+  "kesinlik": "iddia",
+  "konusan": "",
+  "soz": "Soykırımcı İsrail ordusunun, ateşkese rağmen Gazze kentinde yerinden edilen Filistinlilerin sığındığı Birleşmiş Milletler Yakın Doğu'daki Filistinli Mültecilere Yardım ve Bayındırlık Ajansına (UNRWA) ait binayı hedef alması sonucu biri çocuk, biri kadın 3 Filistinli hayatını kaybetti."
+ },
+ {
+  "no": 13,
+  "baslik": "Hürmüz Boğazı'nda mayına çarpan bir gemi alev aldı",
+  "askeri": true,
+  "tur": "saldiri",
+  "ozet": "Hürmüz Boğazı'nda mayına çarpan bir gemi alev aldı",
+  "ceviri": false,
+  "ulkeler": [
+   "İran"
+  ],
+  "yer": "Hürmüz Boğazı",
+  "silahlar": [
+   "deniz mayını"
+  ],
+  "kesinlik": "iddia",
+  "konusan": "",
+  "soz": "İran ordusu, Hürmüz Boğazı'nda deniz mayınına çarpan bir geminin alev aldığını duyurdu."
+ },
+ {
+  "no": 14,
+  "baslik": "Gazze'de bu yıl 4 bebek aşırı soğuk nedeniyle hayatını kaybetti",
+  "askeri": false,
+  "tur": "diger",
+  "ozet": "Gazze'de bu yıl 4 bebek aşırı soğuk nedeniyle hayatını kaybetti",
+  "ceviri": false,
+  "ulkeler": [
+   "İsrail",
+   "Filistin"
+  ],
+  "yer": "Gazze Şeridi",
+  "silahlar": [],
+  "kesinlik": "soylenti",
+  "konusan": "",
+  "soz": "Katil İsrail'in saldırıları ve ablukası altındaki Gazze Şeridi'nde ağır kış koşulları can almaya devam ediyor. Soğuk hava nedeniyle bir bebeğin daha hayatını kaybetmesiyle kış mevsiminde yaşamını yitiren bebeklerin sayısı 4'e yükseldi."
+ },
+ {
+  "no": 15,
+  "baslik": "ABD'de Kongre üyeleri, katil İsrail'e 7 milyar dolarlık saldırı silahları satış planına karşı çıkıyor",
+  "askeri": true,
+  "tur": "tedarik",
+  "ozet": "ABD'de Kongre üyeleri, İsrail'e 7 milyar dolarlık saldırı silahları satış planına karşı çıkıyor",
+  "ceviri": false,
+  "ulkeler": [
+   "ABD"
+  ],
+  "yer": "",
+  "silahlar": [],
+  "kesinlik": "iddia",
+  "konusan": "Katherine Clark (Demokrat Temsilci), Bernie Sanders (bağımsız Senatör)",
+  "soz": "ABD'de Demokrat Temsilciler Meclisi üyesi Katherine Clark ve bağımsız Senatör Bernie Sanders, Donald Trump yönetiminin İsrail'e yönelik planladığı yaklaşık 7 milyar dolarlık silah satışına karşı çıktı."
+ },
+ {
+  "no": 16,
+  "baslik": "Katil İsrail'in Gazze'ye düzenlediği saldırılarda 11 Filistinli daha hayatını kaybetti",
+  "askeri": true,
+  "tur": "saldiri",
+  "ozet": "İsrail'in Gazze'ye düzenlediği saldırılarda 11 Filistinli daha hayatını kaybetti",
+  "ceviri": false,
+  "ulkeler": [
+   "İsrail",
+   "Filistin"
+  ],
+  "yer": "Gazze Şeridi",
+  "silahlar": [],
+  "kesinlik": "dogrudan",
+  "konusan": "",
+  "soz": "Katil İsrail ordusunun ateşkese rağmen Gazze Şeridi'ne düzenlediği saldırılarda son 24 saatte 11 kişi yaşamını yitirdi, 14 kişi yaralandı."
+ },
+ {
+  "no": 17,
+  "baslik": "İşgalci İsrailliler bir aileyi 77 gündür evine hapsetti",
+  "askeri": true,
+  "tur": "diger",
+  "ozet": "İsrailliler bir aileyi 77 gündür evine hapsetti",
+  "ceviri": false,
+  "ulkeler": [
+   "İsrail",
+   "Filistin"
+  ],
+  "yer": "El Halil",
+  "silahlar": [],
+  "kesinlik": "soylenti",
+  "konusan": "",
+  "soz": "Filistinlilerin topraklarını gasbeden İsraillilerin, işgal altındaki Batı Şeria'nın güneyindeki El Halil kentinde Filistinli bir ailenin evini 77 gündür aralıksız abluka altında tuttuğu ve ev sakinlerinin içeri girip çıkmak için İsrail tarafıyla koordinasyona başvurmak zorunda kaldığı belirtildi."
+ },
+ {
+  "no": 18,
+  "baslik": "ABD istihbaratı: Sırbistan'daki patlamanın arkasında Rusya var",
+  "askeri": true,
+  "tur": "saldiri",
+  "ozet": "ABD istihbaratı: Sırbistan'daki patlamanın arkasında Rusya var",
+  "ceviri": false,
+  "ulkeler": [
+   "ABD",
+   "Sırbistan",
+   "Rusya"
+  ],
+  "yer": "Sırbistan",
+  "silahlar": [],
+  "kesinlik": "iddia",
+  "konusan": "",
+  "soz": "New York Times, ABD istihbaratının Sırbistan'da en az 16 kişinin öldüğü fabrika patlamasından Rus askeri istihbaratını sorumlu tuttuğunu bildirdi. Belgrad, soruşturma için uluslararası destek arayışında."
+ },
+ {
+  "no": 19,
+  "baslik": "Sırbistan'da fabrika patlaması: 'Rusya' iddiasının ardından soruşturmaya uluslararası destek",
+  "askeri": false,
+  "tur": "diger",
+  "ozet": "Sırbistan'da fabrika patlaması: 'Rusya' iddiasının ardından soruşturmaya uluslararası destek",
+  "ceviri": false,
+  "ulkeler": [
+   "Sırbistan",
+   "ABD"
+  ],
+  "yer": "Belgrad",
+  "silahlar": [],
+  "kesinlik": "iddia",
+  "konusan": "",
+  "soz": "Sırbistan hükümeti, bir hafta önce Belgrad yakınlarındaki bir fabrikada meydana gelen büyük patlamayla ilgili yürütülen soruşturma için uluslararası destek alacak. ABD'de The New York Times gazetesi, Amerikan istihbaratının, patlamanın arkasında Rusya'nın olduğuna inandığını yazdı."
+ },
+ {
+  "no": 20,
+  "baslik": "ABD istihbaratı: Sırbistan'daki patlayıcı fabrikası patlamasının arkasında Rusya var",
+  "askeri": true,
+  "tur": "saldiri",
+  "ozet": "ABD istihbaratı: Sırbistan'daki patlayıcı fabrikası patlamasının arkasında Rusya var",
+  "ceviri": false,
+  "ulkeler": [
+   "ABD",
+   "Sırbistan",
+   "Rusya"
+  ],
+  "yer": "Sırbistan",
+  "silahlar": [],
+  "kesinlik": "iddia",
+  "konusan": "",
+  "soz": "New York Times'ın haberine göre ABD istihbaratı, 12 Aralık'ta Sırbistan'da en az 16 kişinin hayatını kaybettiği patlamanın arkasında Rus askeri istihbarat teşkilatının bulunduğunu düşünüyor. Sırp yetkililer patlamanın nedenine ilişkin soruşturmayı henüz tamamlamadı."
+ },
+ {
+  "no": 21,
+  "baslik": "Monday afternoon recap",
+  "askeri": true,
+  "tur": "saldiri",
+  "ozet": "İsrail hava saldırılarında Gazze'de 8 kişi öldü, 2 gemi Hürmüz Boğazı'nda silahla vurularak yangına tutuldu.",
+  "ceviri": true,
+  "ulkeler": [
+   "Suudi Arabistan",
+   "İsrail",
+   "İngiltere"
+  ],
+  "yer": "Cizan limanı, Hürmüz Boğazı",
+  "silahlar": [
+   "hava saldırısı",
+   "silah"
+  ],
+  "kesinlik": "iddia",
+  "konusan": "",
+  "soz": ""
+ },
+ {
+  "no": 22,
+  "baslik": "Russian drone debris damages homes and cars in Poltava region",
+  "askeri": true,
+  "tur": "diger",
+  "ozet": "Rus İHA'sı Poltava bölgesinde çarptı ve evleri ve bir binayı zarar verdi.",
+  "ceviri": true,
+  "ulkeler": [
+   "Rusya",
+   "Ukrayna"
+  ],
+  "yer": "Poltava",
+  "silahlar": [
+   "İHA"
+  ],
+  "kesinlik": "dogrudan",
+  "konusan": "",
+  "soz": ""
+ },
+ {
+  "no": 23,
+  "baslik": "Eisenkot agrees to Lebanon withdrawal in tandem with Hezbollah disarmament",
+  "askeri": true,
+  "tur": "anlasma",
+  "ozet": "İsrail başbakanı Eisenkot, Hizbullah'ın silahsızlandırılmasıyla birlikte güney Lübnan'dan askerleri çekmeyi kabul etti.",
+  "ceviri": true,
+  "ulkeler": [
+   "İsrail",
+   "Lübnan"
+  ],
+  "yer": "",
+  "silahlar": [],
+  "kesinlik": "iddia",
+  "konusan": "",
+  "soz": ""
+ },
+ {
+  "no": 24,
+  "baslik": "Over 140 people injured in Russian attacks are in Zaporizhzhia hospitals, including 13 children",
+  "askeri": true,
+  "tur": "saldiri",
+  "ozet": "Rus saldırısında 142 kişi, 13'sü çocuk olmak üzere Zaporijya'da hastanelere kaldırıldı.",
+  "ceviri": true,
+  "ulkeler": [
+   "Rusya",
+   "Ukrayna"
+  ],
+  "yer": "Zaporijya",
+  "silahlar": [],
+  "kesinlik": "iddia",
+  "konusan": "Mykhailo Semikin, Zaporizhzhia Oblast Military Administration Başkanı",
+  "soz": "5.210 Rus saldırısının ardından 142 kişi, 13'sü çocuk olmak üzere hastanelere kaldırıldı."
+ },
+ {
+  "no": 25,
+  "baslik": "Russian diplomat assesses risk of war in Europe now higher than during Cold War",
+  "askeri": false,
+  "tur": "diplomasi",
+  "ozet": "Rus diplomat, Avrupa'da savaş riskinin Soğuk Savaş'tan daha yüksek olduğunu belirtti.",
+  "ceviri": true,
+  "ulkeler": [
+   "Rusya",
+   "AB"
+  ],
+  "yer": "",
+  "silahlar": [],
+  "kesinlik": "iddia",
+  "konusan": "Rus diplomat",
+  "soz": "Avrupa'da savaş riskinin Soğuk Savaş'tan daha yüksek olduğunu ifade etti."
+ },
+ {
+  "no": 26,
+  "baslik": "Kevin Barrett: Iran is reshaping regional balance of power",
+  "askeri": false,
+  "tur": "demec",
+  "ozet": "Tahran Times, Kevin Barrett'ın Batı Asya'da güç dengesinin değiştiğini eleştirdiğini duyurdu.",
+  "ceviri": true,
+  "ulkeler": [
+   "İran",
+   "ABD"
+  ],
+  "yer": "Tahran",
+  "silahlar": [],
+  "kesinlik": "iddia",
+  "konusan": "Kevin Barrett",
+  "soz": "İran'ın bölgesel güç dengesini yeniden şekillendirdiğini belirtti."
+ },
+ {
+  "no": 27,
+  "baslik": "Israeli tanks advance into area of Deir al-Balah containing displaced Palestinians",
+  "askeri": true,
+  "tur": "catisma",
+  "ozet": "İsrail tanksı, Deyr el-Belah'daki yerel sığınakları içeren bölgede ilerledi.",
+  "ceviri": true,
+  "ulkeler": [
+   "İsrail",
+   "Filistin"
+  ],
+  "yer": "Deyr el-Belah",
+  "silahlar": [
+   "tank",
+   "İHA"
+  ],
+  "kesinlik": "iddia",
+  "konusan": "",
+  "soz": ""
+ },
+ {
+  "no": 28,
+  "baslik": "Battlegroup Center artillery strikes Ukrainian UAV control post in Dnepropetrovsk area",
+  "askeri": true,
+  "tur": "saldiri",
+  "ozet": "Battlegroup Center'in Dnipropetrovsk bölgesi bir Ukrayna İHA kontrol noktasına uzaktan 20 km mesafeden Krasnopol-M2 yüksek doğruluklu mühimmatla ateş etti.",
+  "ceviri": true,
+  "ulkeler": [
+   "Rusya",
+   "Ukrayna"
+  ],
+  "yer": "Dnipropetrovsk",
+  "silahlar": [
+   "Krasnopol-M2"
+  ],
+  "kesinlik": "dogrudan",
+  "konusan": "",
+  "soz": ""
+ },
+ {
+  "no": 29,
+  "baslik": "Three weeks of Lebanese protests; Hezbollah chief set to speak Sunday",
+  "askeri": false,
+  "tur": "diger",
+  "ozet": "Hizbullah lideri, Lübnan hükümetinin direniş ve silah monopolü politikalarına karşı gösteriye katılmaya hazırlanıyor.",
+  "ceviri": true,
+  "ulkeler": [
+   "Lübnan",
+   "İran"
+  ],
+  "yer": "Beyrut",
+  "silahlar": [],
+  "kesinlik": "iddia",
+  "konusan": "",
+  "soz": ""
+ },
+ {
+  "no": 30,
+  "baslik": "UK invests in sovereign AI infrastructure to accelerate military innovation with Ukraine",
+  "askeri": true,
+  "tur": "tedarik",
+  "ozet": "İngiltere Savunma Bakanlığı, Valarian şirketiyle silahsızlandırma verilerini güvenli şekilde depolamak ve paylaşmak için sistem geliştirmektedir.",
+  "ceviri": true,
+  "ulkeler": [
+   "İngiltere"
+  ],
+  "yer": "",
+  "silahlar": [],
+  "kesinlik": "dogrudan",
+  "konusan": "",
+  "soz": ""
+ },
+ {
+  "no": 31,
+  "baslik": "Two oil tankers burning in Strait of Hormuz after hitting mines, says Iran's IRGC",
+  "askeri": true,
+  "tur": "saldiri",
+  "ozet": "İran Devrim Muhafızları, Hürmüz Boğazında mayınlar nedeniyle iki petrol tankerinin patladığını duyurdu.",
+  "ceviri": true,
+  "ulkeler": [
+   "İran"
+  ],
+  "yer": "Hürmüz Boğazı",
+  "silahlar": [
+   "deniz mayını"
+  ],
+  "kesinlik": "iddia",
+  "konusan": "",
+  "soz": ""
+ },
+ {
+  "no": 32,
+  "baslik": "Iran must turn from a transit corridor into a value-creating logistics hub of region",
+  "askeri": false,
+  "tur": "demec",
+  "ozet": "Dış ticarette değer yaratmak için İran'ın geçiş yolu yerine değer yaratıcı lojistik merkez olmasına ihtiyaç vardır.",
+  "ceviri": true,
+  "ulkeler": [
+   "İran"
+  ],
+  "yer": "",
+  "silahlar": [],
+  "kesinlik": "iddia",
+  "konusan": "Akbar Khodaei, Dışişleri Bakanlığı Multilateral Ticaret, Finans, Enerji ve Taşımacılık İşbirliği Genel Müdürü",
+  "soz": "İran'ın uluslararası taşımacılık ve ticaret eşitliklerindeki konumunu tekrar tanımlamak için jeopolitik konumunu kullanmak mümkündür."
+ },
+ {
+  "no": 33,
+  "baslik": "Thousands rally, one killed: Hezbollah protests in Lebanon raise alarm",
+  "askeri": false,
+  "tur": "diger",
+  "ozet": "Habibullah, göstericilerin arasında bir kişinin öldüğünü duyurdu.",
+  "ceviri": true,
+  "ulkeler": [
+   "Lübnan"
+  ],
+  "yer": "",
+  "silahlar": [],
+  "kesinlik": "soylenti",
+  "konusan": "",
+  "soz": ""
+ },
+ {
+  "no": 34,
+  "baslik": "Violating tanker catches fire east of Strait of Hormuz: Iranian Army",
+  "askeri": true,
+  "tur": "saldiri",
+  "ozet": "İran donanması, Hürmüz Boğazının doğusunda bir deniz mayınına çarpan tankerin yangıldığını duyurdu.",
+  "ceviri": true,
+  "ulkeler": [
+   "İran"
+  ],
+  "yer": "Hürmüz Boğazı'nın doğusunda",
+  "silahlar": [
+   "deniz mayını"
+  ],
+  "kesinlik": "iddia",
+  "konusan": "",
+  "soz": ""
+ },
+ {
+  "no": 35,
+  "baslik": "Sisi congratulates Eisenkot on forming gov't, PM calls for Hamas disarmament, Gaza demilitarization",
+  "askeri": true,
+  "tur": "diplomasi",
+  "ozet": "İsrail başbakanı Hamas'ın silahsızlandırılması ve Gazze'nin silahsızlanması çağrısında bulundu.",
+  "ceviri": true,
+  "ulkeler": [
+   "İsrail",
+   "Mısır"
+  ],
+  "yer": "",
+  "silahlar": [],
+  "kesinlik": "iddia",
+  "konusan": "İsrail başbakanı",
+  "soz": "Hamas'ın silahsızlandırılması ve Gazze'nin silahsızlanması çağrısı yapıldı."
+ },
+ {
+  "no": 36,
+  "baslik": "Libya’s parliament votes to appoint Saddam Haftar as army chief in country’s east: Reports",
+  "askeri": true,
+  "tur": "diger",
+  "ozet": "Libya parlamentosu, Saddam Haftar'ı devletin doğusunda ordunun başına getirilmesini onayladı.",
+  "ceviri": true,
+  "ulkeler": [
+   "Libya"
+  ],
+  "yer": "",
+  "silahlar": [],
+  "kesinlik": "dogrudan",
+  "konusan": "",
+  "soz": ""
+ },
+ {
+  "no": 37,
+  "baslik": "Maliki: Houthis attacked Khazeen energy company facility in Jeddah",
+  "askeri": true,
+  "tur": "saldiri",
+  "ozet": "Husiler, Cidde'daki Khazeen gaz şirketi tesisine İHA saldırısı düzenledi.",
+  "ceviri": true,
+  "ulkeler": [
+   "Yemen",
+   "Suudi Arabistan"
+  ],
+  "yer": "Cidde",
+  "silahlar": [
+   "İHA"
+  ],
+  "kesinlik": "iddia",
+  "konusan": "Turki Al-Maliki, Yemen'in Ortadurulabilirlik İçin Destek Birliği sözcüsü",
+  "soz": "Husiler, Cidde'daki Khazeen gaz şirketi tesisine İHA saldırısı düzenledi."
+ },
+ {
+  "no": 38,
+  "baslik": "The erosion of US naval power in a war with no clear end",
+  "askeri": true,
+  "tur": "diger",
+  "ozet": "Amerika Birleşik Devletleri'nin deniz gücü, açık sonlu bir savaştaki operasyonel hazırlık ve farklı bölgelerdeki krizleri yönetme kapasitesine bağlıdır.",
+  "ceviri": true,
+  "ulkeler": [
+   "ABD",
+   "İran"
+  ],
+  "yer": "",
+  "silahlar": [],
+  "kesinlik": "iddia",
+  "konusan": "",
+  "soz": ""
+ },
+ {
+  "no": 39,
+  "baslik": "IN BRIEF: Russian strikes hit Zaporozhye’s Vantovy Bridge, Chernomorsk port facilities",
+  "askeri": true,
+  "tur": "saldiri",
+  "ozet": "Rusya, Zaporojye'nin Vantovy Köprüsü ve Chernomorsk liman tesislerine bombalı saldırı düzenledi.",
+  "ceviri": true,
+  "ulkeler": [
+   "Rusya",
+   "Ukrayna"
+  ],
+  "yer": "Zaporijya",
+  "silahlar": [
+   "bombalar"
+  ],
+  "kesinlik": "dogrudan",
+  "konusan": "",
+  "soz": ""
+ },
+ {
+  "no": 40,
+  "baslik": "Eisenkot says Israel won't leave Gaza for 'foreseeable future'",
+  "askeri": true,
+  "tur": "diplomasi",
+  "ozet": "Hamas, Eisenkot'un Gazze'de ateşkesi ihlal ettiğini iddia etti.",
+  "ceviri": true,
+  "ulkeler": [
+   "İsrail",
+   "Filistin"
+  ],
+  "yer": "",
+  "silahlar": [],
+  "kesinlik": "iddia",
+  "konusan": "",
+  "soz": ""
+ },
+ {
+  "no": 41,
+  "baslik": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+  "askeri": true,
+  "tur": "tedarik",
+  "ozet": "Amerikan Dışişleri Bakanlığı, dört müttefikine 7.8 milyar dolarlık silah ihracatı yapacağını açıkladı.",
+  "ceviri": true,
+  "ulkeler": [
+   "ABD",
+   "İsrail"
+  ],
+  "yer": "",
+  "silahlar": [],
+  "kesinlik": "dogrudan",
+  "konusan": "",
+  "soz": ""
+ },
+ {
+  "no": 42,
+  "baslik": "Ukraine's air defences down 101 out of 126 Russian drones, with strikes recorded at 10 locations",
+  "askeri": true,
+  "tur": "saldiri",
+  "ozet": "Ukrayna hava savunması, 126 Rus İHA'dan 101'ini düşürdü ve 10 yerde saldırılar kaydedildi.",
+  "ceviri": true,
+  "ulkeler": [
+   "Ukrayna",
+   "Rusya"
+  ],
+  "yer": "",
+  "silahlar": [
+   "İHA"
+  ],
+  "kesinlik": "dogrudan",
+  "konusan": "",
+  "soz": ""
+ },
+ {
+  "no": 43,
+  "baslik": "Colombian rebels learning how to operate drones in Ukrainian army — newspaper",
+  "askeri": true,
+  "tur": "diger",
+  "ozet": "Bir gazete, 7 bin Kolumbiyalı paralı askerin Ukrayna'da çatışmalarda bulunmakta olduğunu bildirdi.",
+  "ceviri": true,
+  "ulkeler": [
+   "Kolumbiya",
+   "Ukrayna"
+  ],
+  "yer": "",
+  "silahlar": [],
+  "kesinlik": "iddia",
+  "konusan": "",
+  "soz": ""
+ },
+ {
+  "no": 44,
+  "baslik": "In Gaza, French foreign minister makes an outrageous claim about Netanyahu’s government",
+  "askeri": true,
+  "tur": "catisma",
+  "ozet": "Fransız dışişleri bakanı, Netanyahu hükümetinin Gazze'ye uyguladığı kuşatmanın sona erdiğini açıkladı.",
+  "ceviri": true,
+  "ulkeler": [
+   "Fransa",
+   "İsrail"
+  ],
+  "yer": "Gazze",
+  "silahlar": [],
+  "kesinlik": "iddia",
+  "konusan": "Fransız Dışişleri Bakanı",
+  "soz": "Netanyahu hükümetinin Gazze'ye uyguladığı kuşatmanın sona erdiğini iddia etti."
+ },
+ {
+  "no": 45,
+  "baslik": "Houthis attack pier in port of Saudi city of Jazan",
+  "askeri": true,
+  "tur": "saldiri",
+  "ozet": "Husiler, Suudi Arabistan'ın Cizan kentindeki limanın iskelesine saldırı düzenledi.",
+  "ceviri": true,
+  "ulkeler": [
+   "Suudi Arabistan",
+   "Hüsraniyye"
+  ],
+  "yer": "Cizan",
+  "silahlar": [],
+  "kesinlik": "soylenti",
+  "konusan": "",
+  "soz": ""
+ },
+ {
+  "no": 46,
+  "baslik": "Russia to Ferry Passengers to Crimea by Boat After Ukrainian Strikes",
+  "askeri": true,
+  "tur": "diger",
+  "ozet": "Rusya, Ukrayna saldırısı sonrası Kırım'a yolcuları gemiyle taşıyacağını açıkladı.",
+  "ceviri": true,
+  "ulkeler": [
+   "Rusya",
+   "Ukrayna"
+  ],
+  "yer": "Kırım",
+  "silahlar": [],
+  "kesinlik": "dogrudan",
+  "konusan": "",
+  "soz": ""
+ },
+ {
+  "no": 47,
+  "baslik": "Crimea Bridge Hit Again As Russia Strikes Ukrainian Regions",
+  "askeri": true,
+  "tur": "saldiri",
+  "ozet": "Rusya, Ukrayna bölgelerine füze ve İHA saldırılarında 4 kişi öldü ve 65 kişi yaralandı.",
+  "ceviri": true,
+  "ulkeler": [
+   "Rusya",
+   "Ukrayna"
+  ],
+  "yer": "Kırım Köprüsü, Ukrayna",
+  "silahlar": [
+   "füze",
+   "İHA"
+  ],
+  "kesinlik": "iddia",
+  "konusan": "",
+  "soz": ""
+ },
+ {
+  "no": 48,
+  "baslik": "Russia’s Battlegroup West shoots down Ukrainian HIMARS rocket, 134 UAVs",
+  "askeri": true,
+  "tur": "catisma",
+  "ozet": "Rusya'nın Battlegroup West, 134 Ukrayna UÇAK'ını vurdu ve 42 kontrol merkezi, dört dört tekerlekli araba ve 40 robot sistemi yok etti.",
+  "ceviri": true,
+  "ulkeler": [
+   "Rusya",
+   "Ukrayna"
+  ],
+  "yer": "",
+  "silahlar": [
+   "UÇAK",
+   "robotik sistem"
+  ],
+  "kesinlik": "dogrudan",
+  "konusan": "Battlegroup West sözcüsü Ivan Bigma",
+  "soz": "Rusya'nın Battlegroup West, 134 Ukrayna UÇAK'ını vurdu ve 42 kontrol merkezi, dört dört tekerlekli araba ve 40 robot sistemi yok etti."
+ },
+ {
+  "no": 49,
+  "baslik": "Lebanon issues arrest warrants for former security, military chiefs over 2020 Beirut port blast",
+  "askeri": false,
+  "tur": "diger",
+  "ozet": "Lübnan, 2020 Belediye Limanı patlamasına karışan eski güvenlik ve askeri komutanlar hakkında tutuklama emri çıkardı.",
+  "ceviri": true,
+  "ulkeler": [
+   "Lübnan"
+  ],
+  "yer": "Beyrut",
+  "silahlar": [],
+  "kesinlik": "dogrudan",
+  "konusan": "",
+  "soz": ""
+ },
+ {
+  "no": 50,
+  "baslik": "Hundreds of thousands of Hezbollah supporters rally in Beirut",
+  "askeri": false,
+  "tur": "diger",
+  "ozet": "Lübnan'ın başkenti Beyrut'ta yüz binlerce Hizbullah destekçisi gösteri düzenledi.",
+  "ceviri": true,
+  "ulkeler": [
+   "Lübnan",
+   "ABD",
+   "İsrail"
+  ],
+  "yer": "Beyrut",
+  "silahlar": [],
+  "kesinlik": "dogrudan",
+  "konusan": "",
+  "soz": ""
+ }
+]

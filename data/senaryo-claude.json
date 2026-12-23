@@ -1,0 +1,1378 @@
+{
+ "yazar": "Claude",
+ "dosyalar": {
+  "hurmuz": {
+   "ozet": "İki taraf da karşısındakinin önce yorulacağını düşünüyor. ABD ablukayla İran'ın gelirini kesiyor, İran da gemi trafiğini pahalı hâle getiriyor. Trump, anlaşma olmazsa saldırıları yılbaşından sonra yeniden başlatmaya eğilimli olduğunu söyledi; bu yüzden ocak ayı belirleyici.",
+   "senaryolar": [
+    {
+     "sablon": "durum",
+     "olasilik": 42,
+     "baslik": "Abluka ve yıpratma aynı düzeyde sürer",
+     "anlatim": "ABD ablukayı kaldırmaz, İran boğazı bütünüyle kapatmadan gemilere baskı yapmayı sürdürür. İki taraf da büyük savaşa dönmenin maliyetinden kaçınır. Görüşmeler aracılarla konuşulur ama imzaya varmaz.",
+     "destek": [
+      {
+       "ref": "K2",
+       "neden": "İran geçişi tümden kapatmak yerine kimin, hangi koşulla geçeceğini belirlemeye çalışıyor."
+      },
+      {
+       "ref": "K1",
+       "neden": "Görüşmeler tıkalı, ama iki taraf da temmuzdan beri geniş hava savaşına dönmedi."
+      },
+      {
+       "ref": "H3",
+       "neden": "Tanker olayları neredeyse her gün yineleniyor, ama savaş genişlemedi."
+      }
+     ],
+     "karsi": [
+      {
+       "ref": "K2",
+       "neden": "Bir haftadan kısa sürede en az 15 geminin vurulması ve saldırıların Füceyre'ye yayılması dengenin bozulduğunu gösteriyor."
+      },
+      {
+       "ref": "H116",
+       "neden": "Devrim Muhafızları ablukayı yakında kıracağını söylüyor."
+      },
+      {
+       "ref": "K1",
+       "neden": "Trump, anlaşma olmazsa saldırıları yılbaşından sonra yeniden başlatmaya eğilimli olduğunu söyledi."
+      }
+     ],
+     "itiraz": "Bu senaryo iki tarafın da zamanı olduğunu varsayıyor. İran'ın petrol geliri gerçekten yıl sonunda tükenirse bekleme seçeneği ortadan kalkar.",
+     "benzer": "A23",
+     "benzerNeden": "Nisan-haziran döneminde de abluka ve ateşkes ihlalleri bir arada sürmüştü.",
+     "gosterge": [
+      "Günlük vurulan gemi sayısının bugünkü düzeyde kalması",
+      "Abluka süresi için ABD'den yeni takvim verilmemesi",
+      "Pakistan ve Katar'ın aracı ziyaretlerinin sonuçsuz sürmesi"
+     ],
+     "gerekce": "Geniş hava savaşı temmuzdan beri geri dönmedi; bu, beş ayı aşan bir süreklilik demek. Buna karşın Trump saldırı için yılbaşından sonrasını işaret etti. Bu yüzden oran yarının altında tutuldu.",
+     "kosul": [
+      "ABD'nin ablukayı yeterli baskı sayması",
+      "Çok sayıda can kaybına yol açan bir gemi olayı yaşanmaması",
+      "İran'ın gemilere baskıyı tam kapatmaya çevirmemesi"
+     ]
+    },
+    {
+     "sablon": "tirmanma",
+     "olasilik": 30,
+     "baslik": "ABD ile İran yeniden geniş çaplı vuruşmaya döner",
+     "anlatim": "Görüşmeler yılbaşına kadar sonuç vermezse ya da bir ABD gemisi ağır hasar alırsa Washington hava saldırılarına döner. İran, Körfez ülkelerindeki ABD varlığına ve enerji tesislerine karşılık verir. İsrail harekâta katılabilir.",
+     "destek": [
+      {
+       "ref": "K1",
+       "neden": "Trump, anlaşma olmazsa saldırıları yılbaşından sonra yeniden başlatmaya eğilimli olduğunu söyledi."
+      },
+      {
+       "ref": "H136",
+       "neden": "İran'ın bir ABD insansız hava aracını düşürdüğünü duyurması, doğrudan karşılaşma riskini artırıyor."
+      },
+      {
+       "ref": "A34",
+       "neden": "ABD-İsrail iş birliği, İsrail'in harekâta katılmasını kolaylaştırır."
+      },
+      {
+       "ref": "H116",
+       "neden": "Ablukayı kırma sözü, ABD gemileriyle doğrudan karşılaşma riskini artırıyor."
+      }
+     ],
+     "karsi": [
+      {
+       "ref": "A17",
+       "neden": "Rusya ortaklığı İran'a karşılıklı savunma güvencesi vermiyor; bu, Tahran'ı temkinli davranmaya iter."
+      },
+      {
+       "ref": "K1",
+       "neden": "Savaşın enerji fiyatlarına etkisi ABD'yi de yeni bir harekâttan caydırıyor."
+      }
+     ],
+     "itiraz": "Aylardır süren çok sayıda olay geniş savaşı geri getirmedi. Tek bir olayın bunu yapacağını varsaymak, iki tarafın gösterdiği kontrolü küçümsemek olabilir.",
+     "benzer": "A23",
+     "benzerNeden": "8 Temmuz'daki çöküş de ardışık küçük ihlallerin birikmesiyle oldu.",
+     "gosterge": [
+      "ABD'nin görüşmeler için son tarih açıklaması",
+      "ABD'nin bölgeye ek uçak gemisi veya bombardıman uçağı gönderdiğini açıklaması",
+      "Körfez ülkelerinde diplomat ailelerinin tahliyesi",
+      "İran'ın ABD savaş gemileri için yeni angajman kuralını uygulaması"
+     ],
+     "gerekce": "ABD Başkanı açık bir zaman işaret etti ve bu zaman önümüzdeki 30 günün içinde. Geniş savaşın aylardır geri dönmemesi ve enerji fiyatlarının Washington'u da zorlaması, oranı üçte birin altında tutuyor.",
+     "kosul": [
+      "Görüşmelerin ocak ayına sonuçsuz girmesi",
+      "ABD'nin bölgede harekâta yetecek kuvvet bulundurması",
+      "Bir ABD gemisinin veya üssünün ağır hasar alması ya da Washington'un beklemekten vazgeçmesi"
+     ]
+    },
+    {
+     "sablon": "yumusama",
+     "olasilik": 13,
+     "baslik": "Abluka ile boğaz kısıtlaması birlikte gevşer",
+     "anlatim": "Pakistan'ın aracılığıyla İslamabad Mutabakatı'na benzer bir düzene dönülür. ABD ablukayı, İran da gemi kısıtlamalarını aynı takvimle azaltır. Nükleer dosya sonraya bırakılır.",
+     "destek": [
+      {
+       "ref": "A23",
+       "neden": "Hazır bir metin var; İran, ABD ona uyarsa boğazın kısa sürede açılabileceğini söylüyor."
+      },
+      {
+       "ref": "K2",
+       "neden": "İran'ın gelirinin azalması uzlaşma ihtiyacını artırıyor."
+      }
+     ],
+     "karsi": [
+      {
+       "ref": "K1",
+       "neden": "Görüşmeler tıkalı; başlıca anlaşmazlık boğazı kimin denetleyeceği."
+      },
+      {
+       "ref": "A23",
+       "neden": "Aynı metin bir kez imzalanıp üç hafta içinde çöktü."
+      },
+      {
+       "ref": "H116",
+       "neden": "Tahran'ın açıklamaları şu an uzlaşmadan çok meydan okuma yönünde."
+      }
+     ],
+     "itiraz": "İki tarafın da eş zamanlı adım atması gerekiyor. Aralarındaki güven, sırayı kimin başlatacağını konuşmaya bile yetmeyebilir.",
+     "benzer": "A23",
+     "benzerNeden": "Haziran mutabakatı aynı takas mantığına dayanıyordu.",
+     "gosterge": [
+      "Pakistan'da veya Katar'da yüz yüze görüşme duyurusu",
+      "ABD'nin belirli gemilere geçiş izni vermesi",
+      "Sigorta primlerinin düşmesi ve tanker trafiğinin artması"
+     ],
+     "gerekce": "Aracıların çabası tıkanan görüşmeleri canlandırmaya yetmedi, ABD Dışişleri Bakanı Rubio da çözüme yaklaşılmadığını söyledi. Hazır bir metin bulunduğu için oran daha aşağı çekilmedi.",
+     "kosul": [
+      "İki tarafın ilk adımı aynı anda atmayı kabul etmesi",
+      "Boğazın denetimi konusunda İran'ın geri adım atması"
+     ]
+    },
+    {
+     "sablon": "sinirli",
+     "olasilik": 12,
+     "baslik": "Baskı vekiller ve siber alan üzerinden genişler",
+     "anlatim": "İran doğrudan ABD ile çarpışmak yerine Irak'taki gruplar, Husiler ve siber saldırılar üzerinden maliyeti yayar. Hedef, sorumluluğu belirsiz bırakarak ablukayı siyaseten sürdürülemez hâle getirmektir.",
+     "destek": [
+      {
+       "ref": "A39",
+       "neden": "Husiler ve Irak'taki gruplar İran'a doğrudan savaş dışında araç sağlıyor."
+      },
+      {
+       "ref": "K4",
+       "neden": "Husiler zaten Kızıldeniz limanlarını hedef alıyor."
+      }
+     ],
+     "karsi": [
+      {
+       "ref": "A39",
+       "neden": "Ağ, Suriye'nin kopması ve Hizbullah'ın yıpranmasıyla zayıfladı."
+      }
+     ],
+     "itiraz": "Bu yöntemler zaten kullanılıyor. Ayrı bir senaryo saymak için ağırlığın gerçekten vekillere kaydığını görmek gerekir.",
+     "benzer": "K4",
+     "benzerNeden": "Husi saldırıları, İran'ın doğrudan taraf olmadan baskı kurabildiğini gösterdi.",
+     "gosterge": [
+      "Irak'taki gruplardan üstlenme açıklamaları",
+      "Körfez'de liman veya enerji şirketlerine siber saldırı bildirimleri",
+      "Boğazdaki saldırılar azalırken başka cephelerde artış"
+     ],
+     "gerekce": "Vekiller üzerinden baskı zaten sürüyor. Ağırlığın tümüyle oraya kayması için boğazdaki olayların azalması gerekir; son günlerin haberleri bunun tersini gösteriyor.",
+     "kosul": [
+      "İran'ın boğazda doğrudan temastan kaçınması",
+      "Irak'taki grupların veya Husilerin saldırıları üstlenmesi"
+     ]
+    },
+    {
+     "sablon": "surpriz",
+     "olasilik": 3,
+     "baslik": "Hürmüz ile Babülmendep aynı anda kapanır",
+     "anlatim": "İran ve Husiler iki geçidi birlikte işlemez hâle getirir. Suudi Arabistan'ın Kızıldeniz üzerinden petrol satma seçeneği de daralır. Sonuç bütün dünyada enerji ve fiyat krizidir; Türkiye de enerji faturasıyla etkilenir.",
+     "destek": [
+      {
+       "ref": "K4",
+       "neden": "Husiler Suudi Kızıldeniz limanlarını vuruyor."
+      },
+      {
+       "ref": "K2",
+       "neden": "Hürmüz'deki kısıtlama sürüyor ve genişliyor."
+      }
+     ],
+     "karsi": [
+      {
+       "ref": "A3",
+       "neden": "Suudi destekli güçler Babülmendep çevresinde denetim sağladıklarını açıklamıştı ve Mekke İttifakı devrede."
+      },
+      {
+       "ref": "H3",
+       "neden": "Son olaylar tam kapatmaya değil, tek tek gemilere yönelik baskıya işaret ediyor."
+      }
+     ],
+     "itiraz": "İran'ın kendi petrol satışı da bu geçitlere bağlı. Bütünüyle kapatmak ona da zarar verir.",
+     "benzer": "",
+     "gosterge": [
+      "İki geçitte aynı hafta içinde trafiğin durması",
+      "Petrol fiyatında ani sıçrama",
+      "Büyük taşımacılık şirketlerinin iki rotayı birden askıya alması"
+     ],
+     "gerekce": "Elimizdeki kayıtlarda iki geçidin aynı anda bütünüyle kapandığı bir dönem yok. İran'ın kendi petrol satışı da bu yola bağlı.",
+     "kosul": [
+      "İran'ın kendi petrol satışından vazgeçmeyi göze alması",
+      "Husilerin Babülmendep'te trafiği durduracak gücü göstermesi"
+     ]
+    }
+   ]
+  },
+  "karadeniz": {
+   "ozet": "Üç kısa ateşkes, savaşın bittiğini göstermiyor. Kiev sürenin uzatılmasını istiyor, Kremlin ise yalnızca üç ara öngördüğünü söylüyor. Asıl sınav 8 Ocak'tan sonra. Türkiye için en doğrudan konu Karadeniz'deki ticaret güvenliği.",
+   "senaryolar": [
+    {
+     "sablon": "durum",
+     "olasilik": 55,
+     "baslik": "Ateşkesler kısa kalır, savaş aynı hızda sürer",
+     "anlatim": "48 saatlik aralar ihlal suçlamalarıyla ama büyük ölçüde uygulanır. Süre dolunca insansız hava aracı ve füze saldırıları eski düzeyine döner. Abu Dabi görüşmeleri esir takası gibi dar konularda ilerler.",
+     "destek": [
+      {
+       "ref": "A21",
+       "neden": "Kremlin 21 Aralık'ta yalnızca üç ara öngördüğünü söyledi."
+      },
+      {
+       "ref": "K3",
+       "neden": "İki taraf da ateşkesten önceki günlerde derin saldırılarını sürdürdü."
+      },
+      {
+       "ref": "H85",
+       "neden": "Rus saldırıları 21 Aralık'ta da sürdü."
+      }
+     ],
+     "karsi": [
+      {
+       "ref": "A21",
+       "neden": "Kiev, sürenin 8 Ocak'tan sonra uzatılmasını önerdi ve bunu Trump'la konuştu."
+      }
+     ],
+     "itiraz": "Bu, son yılların alışkanlığına dayanan bir tahmin. ABD'nin iki tarafa birden baskı kurduğu bir dönemde geçmiş örnekler yanıltabilir.",
+     "benzer": "A22",
+     "benzerNeden": "Tahıl girişimi de savaş sürerken dar bir alanda işlemiş, sonra bitmişti.",
+     "gosterge": [
+      "26 Aralık'ta saldırıların saatler içinde yeniden başlaması",
+      "Esir takasının ateşkes günlerinde yapılması",
+      "Abu Dabi için tarih verilmemesi"
+     ],
+     "gerekce": "Moskova yalnızca üç ara öngördüğünü söylüyor ve saldırılar ateşkes günlerine kadar hız kesmedi. Otuz günlük sürenin yaklaşık yarısı ateşkeslerden sonraya kalıyor; en güçlü beklenti eski düzene dönülmesi.",
+     "kosul": [
+      "Üç aranın da büyük bir ihlal olmadan geçmesi",
+      "Moskova'nın uzatma önerisini kabul etmemesi"
+     ]
+    },
+    {
+     "sablon": "tirmanma",
+     "olasilik": 20,
+     "baslik": "Köprü misillemesi ateşkes takvimini bozar",
+     "anlatim": "Rusya, Kırım Köprüsü saldırılarına enerji ve liman altyapısına yönelik ağır bir karşılık verir. Kiev de buna yanıt verir ve kararlaştırılan aralar anlamını yitirir. Karadeniz ticaretinin riski ve sigorta maliyeti artar.",
+     "destek": [
+      {
+       "ref": "K3",
+       "neden": "Putin daha önce çok daha ağır bir karşılık vereceklerini söylemişti."
+      },
+      {
+       "ref": "H21",
+       "neden": "Kırım Köprüsü birkaç gün içinde yeniden vuruldu."
+      },
+      {
+       "ref": "H36",
+       "neden": "Ukrayna demir yolu kısmının kullanılamaz hâle geldiğini söylüyor; Moskova'nın karşılık verme baskısı artıyor."
+      }
+     ],
+     "karsi": [
+      {
+       "ref": "A21",
+       "neden": "Her iki taraf da köprü saldırısından sonra ateşkesten çekildiğini açıklamadı."
+      }
+     ],
+     "itiraz": "Rusya'nın ağır misillemesi, ateşkes başlamadan önce de gelebilir ve takvimi bozmayabilir. Şiddet ile diplomasi bu savaşta sık sık birlikte yürüdü.",
+     "benzer": "A22",
+     "benzerNeden": "Rusya, deniz hedeflerine saldırının ardından tahıl girişimine katılımını bir süre askıya almıştı.",
+     "gosterge": [
+      "24 Aralık öncesinde Ukrayna enerji altyapısına çok büyük saldırı",
+      "Kremlin'in ateşkesi koşula bağlaması",
+      "Odesa limanlarında sevkiyatın durması"
+     ],
+     "gerekce": "Köprünün birkaç gün içinde yeniden vurulması misilleme baskısını artırıyor. İki taraf da ateşkes takviminden çekildiğini açıklamadığı için oran beşte birde tutuldu.",
+     "kosul": [
+      "Rusya'nın enerji veya liman altyapısına olağanüstü büyüklükte saldırı düzenlemesi",
+      "Taraflardan birinin ateşkesi askıya aldığını duyurması"
+     ]
+    },
+    {
+     "sablon": "yumusama",
+     "olasilik": 13,
+     "baslik": "Ateşkes uzar, sınırlı bir deniz veya enerji anlaşması çıkar",
+     "anlatim": "Aralar sakin geçerse Washington süreyi uzatmaya çalışır. Tam barış yerine Karadeniz'de gemilere veya enerji tesislerine saldırmama gibi dar bir anlaşma denenir. Türkiye denetim ve ev sahipliği için doğal adaylardan biri olur.",
+     "destek": [
+      {
+       "ref": "A21",
+       "neden": "Kremlin ateşkesin Karadeniz'i de kapsadığını söyledi, Kiev genişletmek istiyor."
+      },
+      {
+       "ref": "A22",
+       "neden": "2022'de Türkiye ve BM aracılığıyla böyle dar bir anlaşma yapılabildi."
+      }
+     ],
+     "karsi": [
+      {
+       "ref": "A21",
+       "neden": "Kremlin, Kiev'in uzatma isteğinden haberi olmadığını söyledi."
+      },
+      {
+       "ref": "K3",
+       "neden": "Moskova Karadeniz ve enerji için ayrı bir saldırmazlığı daha önce reddetti."
+      },
+      {
+       "ref": "A20",
+       "neden": "Budapeşte örneği nedeniyle Kiev yaptırımsız bir kâğıda güvenmiyor."
+      },
+      {
+       "ref": "H21",
+       "neden": "Ateşkesten üç gün önce yapılan köprü saldırısı güven ortamını zayıflatıyor."
+      }
+     ],
+     "itiraz": "Uzatma isteği şimdilik Kiev'den geliyor. Moskova'nın sahada baskı kurarken süreyi uzatması için açık bir nedeni görünmüyor.",
+     "benzer": "A22",
+     "benzerNeden": "Dar kapsamlı deniz anlaşmasının en yakın örneği.",
+     "gosterge": [
+      "8 Ocak'tan önce uzatma açıklaması",
+      "Abu Dabi toplantısına askerî heyetlerin de gitmesi",
+      "Türkiye'nin deniz güvenliği için yeni bir toplantı duyurması"
+     ],
+     "gerekce": "Kremlin uzatma isteğinden haberi olmadığını söyledi. Üçlü görüşmelerin yılbaşından sonra sürmesini umduğunu açıklaması kapıyı açık bırakıyor, ama ateşkes süresi için söz vermiyor.",
+     "kosul": [
+      "ABD'nin uzatma için Moskova'ya somut bir karşılık sunması",
+      "Üç aranın da büyük bir ihlal olmadan geçmesi"
+     ]
+    },
+    {
+     "sablon": "sinirli",
+     "olasilik": 9,
+     "baslik": "Baskı batı Karadeniz'deki ticarete ve altyapıya kayar",
+     "anlatim": "Kara cephesinde değişim olmazken ticari gemiler, limanlar ve deniz altı hatları üzerindeki baskı artar. Romanya ve Bulgaristan açıklarındaki olaylar NATO'yu savaşa girmeden önlem almaya zorlar. Türkiye, Montrö'yü koruyarak mayın ve altyapı görevini genişletir.",
+     "destek": [
+      {
+       "ref": "A9",
+       "neden": "Üç ülke görev grubuna deniz altı altyapısını korumayı ekledi; bu tehdidi ciddiye aldıklarını gösteriyor."
+      },
+      {
+       "ref": "A1",
+       "neden": "Ankara Zirvesi Rusya'yı uzun vadeli tehdit saydı."
+      }
+     ],
+     "karsi": [
+      {
+       "ref": "A10",
+       "neden": "Montrö, Karadeniz'e dışarıdan savaş gemisi girişini sınırlayarak tırmanmayı frenliyor."
+      }
+     ],
+     "itiraz": "Denizdeki olayların bir bölümü sürüklenen mayın veya kaza olabilir. Hepsini bilinçli baskı saymak yanıltır.",
+     "benzer": "A9",
+     "benzerNeden": "Görev grubu da savaşın yan etkisi olan sürüklenen mayınlar yüzünden kuruldu.",
+     "gosterge": [
+      "Romanya veya Bulgaristan kara sularında yeni gemi olayları",
+      "Görev grubunun olağan takvim dışında toplanması",
+      "Deniz altı kablo veya boru hattında açıklanamayan arıza"
+     ],
+     "gerekce": "Görev grubuna altyapı koruması eklendi, yani tehdit biliniyor. Ancak son haberler denizdeki ticaretten çok köprü ve cephe saldırılarıyla ilgili.",
+     "kosul": [
+      "Karada cephenin durgunlaşması",
+      "Romanya veya Bulgaristan açıklarında art arda olay yaşanması"
+     ]
+    },
+    {
+     "sablon": "surpriz",
+     "olasilik": 3,
+     "baslik": "NATO üyesi bir ülkede can kaybı doğrudan krize dönüşür",
+     "anlatim": "Yoldan çıkan bir füze, insansız araç veya mayın bir NATO ülkesinde can kaybına yol açar. İttifak 4. madde istişaresine gider, Karadeniz'de askerî varlık tartışması açılır. Türkiye, Montrö ile ittifak yükümlülüğü arasında zor bir denge kurmak zorunda kalır.",
+     "destek": [
+      {
+       "ref": "A1",
+       "neden": "Bir üyeye saldırı bütün ittifakı ilgilendirir."
+      }
+     ],
+     "karsi": [
+      {
+       "ref": "A9",
+       "neden": "Kıyıdaş üyeler şimdiye kadar olayları ittifakı savaşa sokmadan yönetti."
+      },
+      {
+       "ref": "A10",
+       "neden": "Türkiye tarafsızlık düzenini savaş boyunca korudu."
+      }
+     ],
+     "itiraz": "Benzer olaylar daha önce de yaşandı ve büyümedi. Taraflar kazayı kaza olarak kabul etme eğiliminde.",
+     "benzer": "",
+     "gosterge": [
+      "Bir üyenin 4. madde istişaresi istemesi",
+      "Karadeniz üzerinde hava sahası kapatılması",
+      "Montrö'nün uygulanışına dair açık talepler"
+     ],
+     "gerekce": "Savaş beşinci yılında ve benzer olaylar şimdiye kadar ittifakı savaşa sokmadan yönetildi.",
+     "kosul": [
+      "Bir NATO ülkesinde can kaybı olması",
+      "Olayın kaza değil saldırı olarak görülmesi"
+     ]
+    }
+   ]
+  },
+  "husi": {
+   "ozet": "Türkiye için en doğrudan dosya bu, çünkü Mekke İttifakı ekimde işletildi ve kuvvet gönderme kararı alındı. Anlaşma her ülkeye desteğinin kapsamını seçme hakkı veriyor. Asıl soru, Türkiye'nin içinde olup olmadığı değil, ne kadar görünür olacağı. BM temsilcisi iki tarafla da görüşüyor, ama açıklanmış bir sonuç yok.",
+   "senaryolar": [
+    {
+     "sablon": "durum",
+     "olasilik": 50,
+     "baslik": "Karşılıklı vuruşlar sürer, Türkiye savunma desteğiyle sınırlı kalır",
+     "anlatim": "Husiler liman ve enerji tesislerini hedef almayı, koalisyon da Yemen'i vurmayı sürdürür. Türkiye ve Pakistan hava savunma, eğitim ve istihbarat gibi savunma ağırlıklı katkı verir. Hiçbir taraf kesin sonuç alamaz.",
+     "destek": [
+      {
+       "ref": "A2",
+       "neden": "Anlaşma desteğin kapsamını her ülkenin kararına bırakıyor."
+      },
+      {
+       "ref": "K4",
+       "neden": "Temmuzdan beri iki taraf da saldırıları kesin sonuç almadan sürdürüyor."
+      },
+      {
+       "ref": "H52",
+       "neden": "Koalisyon da Yemen'i vurmayı sürdürüyor."
+      }
+     ],
+     "karsi": [
+      {
+       "ref": "K4",
+       "neden": "Hedefler limanlardan enerji hattına doğru genişliyor; bu düzeyin sabit kalacağı kesin değil."
+      }
+     ],
+     "itiraz": "Türkiye'nin sahadaki katkısının gerçek boyutu açık kaynaklarda yok. Sınırlı kaldığı bilgisi bir varsayım.",
+     "benzer": "A5",
+     "benzerNeden": "Suudi-Pakistan anlaşması da yıllarca danışman ve eğitim ağırlıklı iş birliğine dayandı.",
+     "gosterge": [
+      "MSB açıklamalarında yalnızca savunma ve eğitim vurgusu",
+      "Saldırıların haftalık sıklığının değişmemesi",
+      "İttifak komitesinin olağan aralıklarla toplanması"
+     ],
+     "gerekce": "Karşılıklı vuruşlar temmuzdan beri sürüyor ve hiçbir tarafa kesin sonuç getirmedi. Otuz gün gibi kısa bir sürede en güçlü beklenti bu düzenin devamıdır.",
+     "kosul": [
+      "Suudi petrol ihracatının ciddi biçimde aksamaması",
+      "Müttefik personelin can kaybı yaşamaması"
+     ]
+    },
+    {
+     "sablon": "tirmanma",
+     "olasilik": 26,
+     "baslik": "Enerji altyapısı vurulur, koalisyon kara harekâtını genişletir",
+     "anlatim": "Suudi petrol ihracatını ciddi biçimde aksatan bir saldırı, Riyad'ı Kızıldeniz kıyısında daha geniş bir harekâta götürür. Riyad ittifaktan daha görünür destek ister. Ankara ittifak dayanışması ile yeni bir savaşa girmeme arasında kalır.",
+     "destek": [
+      {
+       "ref": "K4",
+       "neden": "Aralıkta Riyad, Cidde ve Cizan vuruldu; Husiler Ras İsa'ya karşılık limanları hedef alacaklarını duyurdu."
+      },
+      {
+       "ref": "A3",
+       "neden": "Kuvvet gönderme kararı daha geniş desteğin hukuki ve siyasi zeminini hazırladı."
+      },
+      {
+       "ref": "H51",
+       "neden": "Cizan limanı vuruldu; hedefler deniz ticaretine kayıyor."
+      },
+      {
+       "ref": "H15",
+       "neden": "Cidde'de bir gaz tesisi vuruldu."
+      }
+     ],
+     "karsi": [
+      {
+       "ref": "A35",
+       "neden": "ABD anlaşması savunma güvencesi vermiyor; Riyad tek başına büyük bir kara savaşından kaçınabilir."
+      }
+     ],
+     "itiraz": "Suudi Arabistan önceki Yemen savaşından ağır maliyetle çıktı. Aynı yola girmek yerine hava savunmasını güçlendirmeyi seçebilir.",
+     "benzer": "",
+     "gosterge": [
+      "Doğu-Batı petrol hattında uzun süreli kesinti",
+      "İttifak bakanlarının olağanüstü toplanması",
+      "TBMM gündemine yeni bir yurt dışı görev tezkeresi gelmesi"
+     ],
+     "gerekce": "Cizan limanında bir işçi öldü ve koalisyon karşılık vereceğini açıkladı. Hedeflerin liman ve enerji tesislerine kayması riski artırıyor. Kara harekâtının maliyeti ise oranı dörtte bir dolayında tutuyor.",
+     "kosul": [
+      "Petrol ihracatını günlerce durduran bir saldırı olması",
+      "Riyad'ın kara harekâtının maliyetini göze alması"
+     ]
+    },
+    {
+     "sablon": "yumusama",
+     "olasilik": 9,
+     "baslik": "Umman veya BM aracılığıyla yeni bir ateşkes kurulur",
+     "anlatim": "Limanların karşılıklı işlemez hâle gelmesi iki tarafı da zorlar. 2022 ateşkesine benzer, liman ve yakıt girişini düzenleyen bir ara çözüm bulunur. Türkiye kuvvetini azaltmadan ara buluculuğa destek verir.",
+     "destek": [
+      {
+       "ref": "K4",
+       "neden": "Taraflar daha önce dört yıl süren bir ateşkesi koruyabilmişti; BM temsilcisi iki tarafla da temas hâlinde."
+      }
+     ],
+     "karsi": [
+      {
+       "ref": "K1",
+       "neden": "İran savaşı sürerken Husilerin tek başına geri adım atması zor."
+      },
+      {
+       "ref": "K9",
+       "neden": "Husiler saldırılarını bölgesel savaşa bağlıyor."
+      },
+      {
+       "ref": "H51",
+       "neden": "Saldırılar azalmıyor; son hedef bir liman iskelesi oldu."
+      }
+     ],
+     "itiraz": "BM'nin temasları var, ama Riyad ile Husiler arasında açıklanmış bir görüşme yok. Bu senaryo şu an kanıttan çok ihtiyaca dayanıyor.",
+     "benzer": "A23",
+     "benzerNeden": "İslamabad süreci de limanlar ve abluka üzerinden kurulmuş, sonra çökmüştü.",
+     "gosterge": [
+      "Umman'da heyet görüşmesi haberi",
+      "Hudeyde veya Ras İsa'ya yakıt girişine izin verilmesi",
+      "Bir hafta boyunca sınır ötesi saldırı olmaması"
+     ],
+     "gerekce": "BM temsilcisi Riyad ve Maskat'ta Yemen hükûmeti ve Husilerle görüştü, ancak bir sonuç açıklanmadı. Saldırılar sürerken bir ay içinde ateşkes zayıf bir ihtimal.",
+     "kosul": [
+      "Limanlara saldırıların karşılıklı durması",
+      "Umman'ın iki tarafı aynı masaya getirmesi"
+     ]
+    },
+    {
+     "sablon": "sinirli",
+     "olasilik": 12,
+     "baslik": "Çatışma denizde karşılıklı abluka savaşına dönüşür",
+     "anlatim": "İki taraf kara hedefleri yerine birbirinin deniz ticaretini boğmaya yönelir. Kızıldeniz taşımacılığı pahalılaşır, Süveyş gelirleri düşer. Mısır ve Türkiye deniz güvenliği için daha yakın çalışmaya itilir.",
+     "destek": [
+      {
+       "ref": "K4",
+       "neden": "Koalisyon Ras İsa'yı, Husiler Suudi limanlarını hedef alıyor; ağırlık denize kayıyor."
+      },
+      {
+       "ref": "A7",
+       "neden": "Türkiye-Mısır yol haritası deniz iş birliğine siyasi zemin sağlıyor."
+      },
+      {
+       "ref": "H51",
+       "neden": "Son saldırının hedefi bir liman iskelesi."
+      }
+     ],
+     "karsi": [
+      {
+       "ref": "K4",
+       "neden": "Riyad gibi iç bölgeler de vuruluyor; çatışma yalnızca denizle sınırlı değil."
+      }
+     ],
+     "itiraz": "Kara ve hava saldırıları sürerken bunun ayrı bir aşama olduğunu söylemek zor.",
+     "benzer": "K2",
+     "benzerNeden": "Hürmüz'de de tam kapatma yerine geçişi pahalı kılma yöntemi izleniyor.",
+     "gosterge": [
+      "Kızıldeniz için yeni denizcilik uyarıları",
+      "Süveyş geçişlerinde belirgin düşüş",
+      "Türkiye ile Mısır'ın ortak deniz devriyesi veya tatbikatı"
+     ],
+     "gerekce": "Son günlerde iki taraf da birbirinin limanlarını vurdu. Kara hedeflerine saldırılar sürdüğü için ağırlığın bütünüyle denize kaydığı söylenemez.",
+     "kosul": [
+      "İki tarafın da şehirler yerine limanları ve gemileri hedef alması",
+      "Büyük taşımacılık şirketlerinin rotalarını değiştirmesi"
+     ]
+    },
+    {
+     "sablon": "surpriz",
+     "olasilik": 3,
+     "baslik": "Türk veya Pakistan personelinin kaybı ittifakı savaşa çeker",
+     "anlatim": "Suudi Arabistan'daki bir saldırıda müttefik askerler hayatını kaybeder. Kamuoyu baskısı savunma desteğini doğrudan karşılığa dönüştürebilir. İttifak ilk kez gerçek bir savaş sınavı verir.",
+     "destek": [
+      {
+       "ref": "A3",
+       "neden": "Müttefik kuvvetlerin ülkede bulunması bu riski doğuruyor."
+      }
+     ],
+     "karsi": [
+      {
+       "ref": "A2",
+       "neden": "Anlaşma otomatik savaş yükümlülüğü getirmiyor, her ülke kendi karar veriyor."
+      }
+     ],
+     "itiraz": "Türkiye geçmişte benzer kayıplarda sınırlı ve zamanı seçilmiş karşılık verdi. Savaşa sürüklenme tek olasılık değil.",
+     "benzer": "",
+     "gosterge": [
+      "Müttefik personelin bulunduğu tesislere saldırı haberi",
+      "Ankara veya İslamabad'da olağanüstü güvenlik toplantısı"
+     ],
+     "gerekce": "Müttefik kuvvetlerin ülkede bulunması riski gerçek kılıyor. Taradığımız kaynaklarda şimdiye kadar müttefik kaybı bildirilmedi.",
+     "kosul": [
+      "Müttefik personelin bulunduğu bir tesisin vurulması",
+      "Ankara veya İslamabad'ın doğrudan karşılık kararı alması"
+     ]
+    }
+   ]
+  },
+  "gazze": {
+   "ozet": "Ateşkes metinleri yürürlükte görünüyor, ama iki cephede de saldırılar sürüyor. Eisenkot hükûmeti çekilmeyi Hamas ve Hizbullah'ın silah bırakmasına bağlıyor. Savunma Bakanı Hamas'a üç ay süre verdi, basına göre hükûmetin planı dört aylık. İki süre de bu 60 günden sonra doluyor; asıl kırılma mart ve nisanda gelebilir.",
+   "senaryolar": [
+    {
+     "sablon": "durum",
+     "olasilik": 57,
+     "baslik": "Kâğıtta ateşkes, sahada düşük yoğunluklu savaş",
+     "anlatim": "İsrail Gazze ve Güney Lübnan'daki varlığını korur, aralıklı saldırılar sürer. Ara bulucular metni ayakta tutar ama silahsızlanma ve çekilme maddeleri ilerlemez.",
+     "destek": [
+      {
+       "ref": "A27",
+       "neden": "Saldırılar hiç durmadı; Hamas'a verilen üç aylık süre dolana kadar büyük harekât beklemede kalabilir."
+      },
+      {
+       "ref": "A28",
+       "neden": "Ateşkes birkaç kez uzatıldı ama Hizbullah yenilenen metni reddetti."
+      },
+      {
+       "ref": "H66",
+       "neden": "Ateşkese rağmen can kayıpları sürüyor."
+      }
+     ],
+     "karsi": [
+      {
+       "ref": "A34",
+       "neden": "İsrail'in ABD yardımına bağımlılığı, Washington isterse ona sonuç alıcı baskı imkânı veriyor."
+      }
+     ],
+     "itiraz": "Yeni hükûmet henüz iki haftalık. Politikasının eskisinin devamı olduğunu söylemek için erken olabilir.",
+     "benzer": "A29",
+     "benzerNeden": "İsrail-Suriye ayırma düzeni de kalıcı barış olmadan onlarca yıl sürdü.",
+     "gosterge": [
+      "Haftalık can kaybının aynı düzeyde kalması",
+      "İstikrar Gücüne yeni ülke katılmaması",
+      "Çekilme takvimi açıklanmaması"
+     ],
+     "gerekce": "Hamas'a tanınan süre bu 60 günden sonra doluyor, yani İsrail'in beklemesi için neden var. Saldırılar ateşkes boyunca hiç kesilmedi; bu da bugünkü düzenin devamına işaret ediyor.",
+     "kosul": [
+      "Ara bulucuların ateşkes metnini ayakta tutması",
+      "İsrail'in tanıdığı süreyi öne çekmemesi"
+     ]
+    },
+    {
+     "sablon": "tirmanma",
+     "olasilik": 20,
+     "baslik": "Silahsızlanma tıkanır, İsrail geniş harekâta döner",
+     "anlatim": "Hamas veya Hizbullah'ın silah bırakmayı reddetmesi, İsrail'in yeniden geniş bir kara harekâtına gerekçe olur. İran cephesindeki gerilim Lübnan'ı da içine çekebilir. Mısır ve Ürdün üzerindeki göç ve güvenlik baskısı artar.",
+     "destek": [
+      {
+       "ref": "K5",
+       "neden": "2026 savaşı da 2024 ateşkesinin aşınmasıyla başladı."
+      },
+      {
+       "ref": "K1",
+       "neden": "İran savaşı sürdükçe Hizbullah'ın yeniden devreye girme riski var."
+      },
+      {
+       "ref": "H96",
+       "neden": "Savunma Bakanı Liberman yeniden imarı Hamas'ın silahsızlandırılmasına bağladı."
+      },
+      {
+       "ref": "A27",
+       "neden": "Savunma Bakanı üç ay içinde silah bırakılmazsa tek taraflı harekete geçeceklerini söyledi."
+      }
+     ],
+     "karsi": [
+      {
+       "ref": "A24",
+       "neden": "Mısır'la barışı korumak, Gazze'de göçe yol açacak bir harekâtı sınırlayan etken."
+      }
+     ],
+     "itiraz": "İsrail ordusu uzun savaşın ardından asker sıkıntısı yaşıyor. Yeni hükûmetin ilk işi geniş harekât olmayabilir.",
+     "benzer": "K5",
+     "benzerNeden": "Mart 2026'da ateşkes ihlalleri birkaç gün içinde kara harekâtına dönüştü.",
+     "gosterge": [
+      "İsrail'de geniş çaplı yedek çağrısı",
+      "Sivillere yeni boşaltma uyarıları",
+      "Ara bulucuların görüşmeleri askıya aldığını açıklaması"
+     ],
+     "gerekce": "Yeni hükûmet Bekaa Vadisi'ni vurdu ve Hamas'a süre verdi. Geniş harekâtın süre dolmadan başlaması daha az olası. İran cephesindeki bir tırmanma bunu öne çekebilir.",
+     "kosul": [
+      "Silah bırakma görüşmelerinin açıkça çökmesi",
+      "ABD'nin geniş harekâta karşı çıkmaması"
+     ]
+    },
+    {
+     "sablon": "yumusama",
+     "olasilik": 10,
+     "baslik": "Lübnan'da kademeli çekilme, Gazze'de sınırlı ilerleme",
+     "anlatim": "Önce Lübnan'da, silahsızlanma adımlarına karşılık bölge bölge çekilme denenir. Olumlu sonuç Gazze'de insani yardım ve İstikrar Gücü konusunda ilerleme sağlar. Türkiye yeniden imar ve garantörlük için rol ister.",
+     "destek": [
+      {
+       "ref": "A28",
+       "neden": "Haziranda imzalanan çerçeve, pilot bölgelerde güvenliğin Lübnan ordusuna geçmesini öngörüyor."
+      },
+      {
+       "ref": "A27",
+       "neden": "Güvenlik Konseyi kararı İstikrar Gücü için hukuki zemin sağlıyor."
+      },
+      {
+       "ref": "H114",
+       "neden": "Fransız bakanın Gazze'ye girişi, dış ülkelerin yeniden devreye girebildiğini gösteriyor."
+      }
+     ],
+     "karsi": [
+      {
+       "ref": "A28",
+       "neden": "Hizbullah çerçeveyi reddetti, uygulama tıkandı; BM Barış Gücü de 2027'de çekiliyor."
+      },
+      {
+       "ref": "H96",
+       "neden": "İsrail hükûmetinin koşulu değişmedi."
+      }
+     ],
+     "itiraz": "Lübnan devletinin Hizbullah'ı silahsızlandıracak gücü olduğu varsayılıyor; bu henüz gösterilmedi.",
+     "benzer": "A25",
+     "benzerNeden": "İsrail'in komşularıyla kalıcı düzenleri hep devletler arasında, adım adım kuruldu.",
+     "gosterge": [
+      "Güney Lübnan'da bir bölgenin orduya devredilmesi",
+      "İstikrar Gücüne asker gönderecek ülkelerin açıklanması",
+      "Gazze'ye giren yardım miktarının artması"
+     ],
+     "gerekce": "Lübnan için imzalı bir çerçeve var, ama Hizbullah bunu reddediyor. BM Barış Gücünün 2027'de çekilecek olması, güneyde güvenliğin devrini zorlaştırıyor.",
+     "kosul": [
+      "Lübnan ordusunun güneyde bir bölgeyi fiilen devralması",
+      "İsrail'in silahsızlanmayla eş zamanlı çekilmeyi kabul etmesi"
+     ]
+    },
+    {
+     "sablon": "sinirli",
+     "olasilik": 10,
+     "baslik": "Ağırlık Lübnan'ın iç gerilimine ve Batı Şeria'ya kayar",
+     "anlatim": "Cephelerde büyük harekât olmazken Lübnan'da Hizbullah ile hükûmet arasında sokak gerilimi büyür. Batı Şeria'da baskınlar ve gözaltılar artar. Kriz ülkeler arası savaştan iç istikrarsızlığa dönüşür.",
+     "destek": [
+      {
+       "ref": "K5",
+       "neden": "Beyrut'un Hizbullah'ın askerî faaliyetini yasaklamaya yönelmesi iç gerilimi artırıyor."
+      },
+      {
+       "ref": "H17",
+       "neden": "Batı Şeria ve Doğu Kudüs'te toplu gözaltılar var."
+      },
+      {
+       "ref": "H19",
+       "neden": "Beyrut'taki Hizbullah gösterisinde ateş açıldı ve bir kişi öldü."
+      }
+     ],
+     "karsi": [
+      {
+       "ref": "A39",
+       "neden": "Hizbullah'ın zayıflaması, içeride açık bir çatışmayı göze almasını zorlaştırıyor."
+      }
+     ],
+     "itiraz": "Lübnan'da taraflar iç savaş anısı nedeniyle eşiği aşmamaya özen gösterir. Gösteriler çatışmaya dönüşmeyebilir.",
+     "benzer": "",
+     "gosterge": [
+      "Beyrut'ta silahlı olayların tekrarı",
+      "Lübnan ordusunda bölünme haberleri",
+      "Batı Şeria'da haftalık gözaltı sayısının artması"
+     ],
+     "gerekce": "Beyrut'taki gösteri ve Batı Şeria'daki toplu gözaltılar bu yönü gösteriyor. Ancak İsrail saldırıları sürdüğü için ağırlık hâlâ cephelerde.",
+     "kosul": [
+      "Cephelerde saldırıların belirgin biçimde azalması",
+      "Lübnan'da hükûmetle Hizbullah arasında silahlı olay çıkması"
+     ]
+    },
+    {
+     "sablon": "surpriz",
+     "olasilik": 3,
+     "baslik": "Bir Arap ülkesi İsrail'le anlaşmasını askıya alır",
+     "anlatim": "Gazze'de kitlesel göç ya da kutsal mekânlarda büyük bir olay, Mısır veya Ürdün'ü barış düzenini askıya almaya iter. 1979'dan beri bölgenin temel dengesi olan yapı sarsılır.",
+     "destek": [
+      {
+       "ref": "A24",
+       "neden": "Bölgesel dengenin en kritik parçası bu antlaşma; Gazze sınırındaki gelişmelere doğrudan duyarlı."
+      }
+     ],
+     "karsi": [
+      {
+       "ref": "A25",
+       "neden": "Ürdün ve Mısır antlaşmaları önceki savaşlarda da korundu."
+      },
+      {
+       "ref": "A26",
+       "neden": "Normalleşme anlaşmaları Gazze savaşına rağmen iptal edilmedi."
+      }
+     ],
+     "itiraz": "Bu antlaşmalar en ağır dönemlerde bile ayakta kaldı. Askıya alma söylemi genellikle baskı aracıdır.",
+     "benzer": "",
+     "gosterge": [
+      "Büyükelçilerin kalıcı olarak çekilmesi",
+      "Refah sınırında askerî hareketlilik açıklaması"
+     ],
+     "gerekce": "Bu antlaşmalar Gazze savaşının en ağır dönemlerinde bile askıya alınmadı.",
+     "kosul": [
+      "Gazze'den Sina'ya kitlesel göç başlaması",
+      "Kahire veya Amman'ın ABD desteğini kaybetmeyi göze alması"
+     ]
+    }
+   ]
+  },
+  "suriye": {
+   "ozet": "Türkiye Şam'ın ordusunu eğitiyor, İsrail ise güneyde toprak tutuyor ve Türk varlığından kaygı duyuyor. ABD iki müttefikinin çarpışmasını istemiyor. Yeni İsrail hükûmeti, tıkanan görüşmeler için bir fırsat açtı, ancak yeni görüşme için tarih yok.",
+   "senaryolar": [
+    {
+     "sablon": "durum",
+     "olasilik": 55,
+     "baslik": "Soğuk rekabet sürer, doğrudan çatışma olmaz",
+     "anlatim": "İsrail güneydeki varlığını ve aralıklı saldırılarını korur. Türkiye eğitim ve ekonomik etkisini artırır, sert açıklamalar yapar ama askerî karşılıktan kaçınır. Çatışmasızlık hattı resmî bir anlaşma olmadan işler.",
+     "destek": [
+      {
+       "ref": "K7",
+       "neden": "Türkiye ihlalleri kınadı, ancak askerî adım açıklamadı."
+      },
+      {
+       "ref": "A8",
+       "neden": "Türk desteği şimdilik eğitim ve danışmanlıkla sınırlı."
+      }
+     ],
+     "karsi": [
+      {
+       "ref": "K6",
+       "neden": "İsrail'in Türkiye sınırına yakın bir üssü vurması bu dengenin ne kadar kırılgan olduğunu gösterdi."
+      }
+     ],
+     "itiraz": "Bir sonraki saldırıda Türk personeli bölgede olabilir. Bugünkü sakinlik biraz da şansa bağlı.",
+     "benzer": "A29",
+     "benzerNeden": "1974 düzeni de tarafların birbirine güvenmeden çatışmayı donduran bir düzendi.",
+     "gosterge": [
+      "Karşılıklı kınamaların sürmesi ama temasların kesilmemesi",
+      "İsrail saldırılarının güneyle sınırlı kalması"
+     ],
+     "gerekce": "Ankara ile İsrail, ağustostaki Ebu Zuhur saldırısından sonra da gerilimi çatışmaya çevirmedi. Yeni bir görüşme tarihi olmadığından 60 gün içinde bugünkü düzenin sürmesi en güçlü ihtimal.",
+     "kosul": [
+      "İsrail saldırılarının güneyle sınırlı kalması",
+      "Türk personelin bulunduğu bir yerin vurulmaması"
+     ]
+    },
+    {
+     "sablon": "yumusama",
+     "olasilik": 20,
+     "baslik": "ABD aracılığıyla sınırlı bir güvenlik düzeni kurulur",
+     "anlatim": "Washington, İsrail ile Suriye arasında 1974 hattına dayanan dar bir metin üretir. Buna paralel olarak Türkiye ile İsrail arasında kaza önleme kanalı kurulur. Barış değil, risk azaltma anlaşması olur.",
+     "destek": [
+      {
+       "ref": "A38",
+       "neden": "ABD hükûmet değişikliğini fırsat görüyor; Şara yeni hükûmetle anlaşma umduğunu söyledi."
+      },
+      {
+       "ref": "A29",
+       "neden": "Şam 1974 anlaşmasına bağlı olduğunu söylüyor; ortak bir başvuru metni var."
+      }
+     ],
+     "karsi": [
+      {
+       "ref": "A38",
+       "neden": "Görüşmeler henüz başlamadı; Hermon Dağı, Dürzilerin güvenliği ve Türk varlığı konularında anlaşmazlık sürüyor."
+      }
+     ],
+     "itiraz": "ABD aynı girişimi bir yıldır deniyor. Hükûmetin değişmesi İsrail'in güvenlik anlayışını değiştirmeyebilir.",
+     "benzer": "A29",
+     "benzerNeden": "1974'te de sonuç, ABD'nin yoğun aracılığıyla ve barış anlaşması olmadan alındı.",
+     "gosterge": [
+      "İsrail ve Suriye heyetlerinin yeniden buluşması",
+      "İsrail'in tampon bölgede bir noktadan çekilmesi",
+      "Ankara'nın teknik askerî temas olduğunu doğrulaması"
+     ],
+     "gerekce": "ABD yeni hükûmeti fırsat olarak görüyor, Şam da anlaşma umduğunu söylüyor. Buna karşın görüşmeler başlamadı ve Eisenkot Hermon Dağı'ndan vazgeçmeyeceğini söylüyor; 60 gün kısa bir süre.",
+     "kosul": [
+      "İsrail'in güneydeki baskınları azaltması",
+      "Şam'ın Hermon Dağı konusunu sonraya bırakması"
+     ]
+    },
+    {
+     "sablon": "sinirli",
+     "olasilik": 15,
+     "baslik": "Rekabet yerel gruplar ve altyapı üzerinden yürür",
+     "anlatim": "İsrail güneyde Dürzi gruplarla bağını, Türkiye ise Şam'ın kurumlarıyla bağını derinleştirir. İki ülke doğrudan karşılaşmadan Suriye'nin yönetim biçimi üzerinde yarışır. Şam'ın bütün ülkede denetim kurması gecikir.",
+     "destek": [
+      {
+       "ref": "A38",
+       "neden": "Dürzilere güvence konusu görüşmeleri tıkayan başlıklardan biri."
+      },
+      {
+       "ref": "A8",
+       "neden": "Türkiye'nin Suriye ordusunun kuruluşundaki rolü ona kalıcı bir etki veriyor."
+      }
+     ],
+     "karsi": [
+      {
+       "ref": "A34",
+       "neden": "ABD hem İsrail'in hem Şam'ın yanında durduğu için böyle bir yarışı frenlemeye çalışır."
+      }
+     ],
+     "itiraz": "Yerel gruplar dış güçlerin aracı gibi sunuluyor. Oysa kendi çıkarlarıyla hareket ediyorlar.",
+     "benzer": "A39",
+     "benzerNeden": "İran da bölgede etkisini yıllarca yerel gruplarla kurdu.",
+     "gosterge": [
+      "Süveyda'da özerklik talepleri veya yeni çatışma",
+      "Türkiye-Suriye arasında yeni savunma anlaşması",
+      "İsrail'in güneydeki gruplara açık destek açıklaması"
+     ],
+     "gerekce": "Süveyda ve Güney Suriye üzerindeki rekabet zaten var. Ayrı bir aşamaya geçmesi için yerel çatışmanın yeniden başlaması gerekir.",
+     "kosul": [
+      "Süveyda'da yeni çatışma çıkması",
+      "İsrail'in yerel gruplara açık destek vermesi"
+     ]
+    },
+    {
+     "sablon": "tirmanma",
+     "olasilik": 7,
+     "baslik": "İsrail, Türk etkisini hedef alan saldırıları kuzeye yayar",
+     "anlatim": "Türkiye'nin Suriye'de hava savunma veya üs kurduğu iddiaları üzerine İsrail kuzeydeki tesisleri vurur. Ankara caydırıcılığını göstermek için askerî varlığını artırır. ABD iki tarafı ayırmak için devreye girer.",
+     "destek": [
+      {
+       "ref": "K6",
+       "neden": "Ağustosta kuzeybatıdaki Ebu Zuhur üssü Türkiye'ye haber verilmeden vuruldu."
+      }
+     ],
+     "karsi": [
+      {
+       "ref": "A1",
+       "neden": "Türkiye'nin NATO üyeliği İsrail için doğrudan çatışmanın maliyetini çok artırıyor."
+      },
+      {
+       "ref": "A8",
+       "neden": "Mevcut mutabakat Türk üssü kurulmasını içermiyor."
+      }
+     ],
+     "itiraz": "Ağustos saldırısı seçim öncesine denk gelmişti. Yeni hükûmetin aynı riski alacağını varsaymak için kanıt az.",
+     "benzer": "K6",
+     "benzerNeden": "Ağustos 2026 saldırısı bu yolun mümkün olduğunu gösterdi.",
+     "gosterge": [
+      "Kuzey veya orta Suriye'de yeni hava saldırısı",
+      "Türkiye'nin hava savunma gönderdiği haberleri",
+      "ABD'nin iki başkentle aynı gün görüşmesi"
+     ],
+     "gerekce": "Ağustostaki Ebu Zuhur saldırısı bu yolun mümkün olduğunu gösterdi, ama o günden beri kayıtlarımızda kuzeye yönelik benzer bir saldırı yok.",
+     "kosul": [
+      "İsrail'in Türk üssü veya hava savunması kurulduğuna inanması",
+      "ABD'nin saldırıyı önceden engelleyememesi"
+     ]
+    },
+    {
+     "sablon": "surpriz",
+     "olasilik": 3,
+     "baslik": "Türk ve İsrail unsurları kazayla karşı karşıya gelir",
+     "anlatim": "Bir hava karşılaşması ya da saldırı sırasında can kaybı olur. İki ülke ilişkilerinde en ağır kriz yaşanır, NATO ve ABD acil ara buluculuğa girer. İki tarafın da istemediği bir çatışma riski doğar.",
+     "destek": [
+      {
+       "ref": "K7",
+       "neden": "Üçlü çatışmasızlık mekanizması hâlâ tamamlanmış görünmüyor."
+      }
+     ],
+     "karsi": [
+      {
+       "ref": "A38",
+       "neden": "İletişim hattı ve ABD'nin yakın takibi kaza riskini azaltıyor."
+      }
+     ],
+     "itiraz": "Rusya da yıllarca aynı hava sahasında İsrail'le kaza önleme kanalıyla çalıştı. Risk yönetilebilir.",
+     "benzer": "",
+     "gosterge": [
+      "Hava sahasında radar kilidi veya önleme iddiası",
+      "Askerî temas hattının askıya alınması"
+     ],
+     "gerekce": "ABD iki tarafı da yakından izliyor. Kaza önleme düzeni resmen doğrulanmadığı için risk küçük ama gerçek.",
+     "kosul": [
+      "Türk ve İsrail unsurlarının aynı anda aynı bölgede bulunması",
+      "Uyarı hattının zamanında işlememesi"
+     ]
+    }
+   ]
+  },
+  "doguakdeniz": {
+   "ozet": "Mavi Vatan'daki çekişme şimdilik sahada değil, hukukta ve ilanlarda yürüyor. Libya'nın iki tarafı da mutabakatı onayladı; Yunanistan ve Mısır buna kendi hatlarını uzatma görüşmesiyle yanıt veriyor. Kablo araştırması ve Girit'in güneyindeki enerji aramaları önümüzdeki aylarda sahayı yeniden ısıtabilir. Türkiye'nin deniz yetki alanları yasası ise hâlâ Meclis'e sunulmadı.",
+   "senaryolar": [
+    {
+     "sablon": "durum",
+     "olasilik": 57,
+     "baslik": "İlanlar ve notalar sürer, gemiler karşı karşıya gelmez",
+     "anlatim": "Türkiye kablo ve enerji araştırmalarına karşı ilan ve notayla itiraz eder, gemileri gözetler ama çalışmayı zorla durdurmaz. Yunanistan izinli çalışmaları sürdürür, iki başkent diyaloğu kesmez. Yasa Meclis'e gelse bile Ege'de 6 mil uygulaması değişmediği için kriz çıkmaz.",
+     "destek": [
+      {
+       "ref": "K12",
+       "neden": "Kasımdaki kablo araştırması, bölgede Türk fırkateyni varken fiziksel müdahale olmadan bitti."
+      },
+      {
+       "ref": "K8",
+       "neden": "Altıncı diyalog turu, karşılıklı ilanlara rağmen aralık başında yapıldı."
+      }
+     ],
+     "karsi": [
+      {
+       "ref": "K12",
+       "neden": "Kalan en büyük bölüm Kaşot'un doğusunda, Türkiye'nin kendi kıta sahanlığı dediği alana yakın."
+      },
+      {
+       "ref": "K14",
+       "neden": "Girit'in güneyindeki aramalar 2027'de yeni bir sürtüşme alanı açacak."
+      }
+     ],
+     "itiraz": "Sahadaki sakinlik, Türkiye haklarını yalnızca kâğıt üzerinde savunuyor izlenimi verebilir. Bu baskı, bir sonraki araştırmada daha sert bir yanıtı içeride zorunlu hâle getirebilir.",
+     "benzer": "",
+     "gosterge": [
+      "Kablo araştırmasının Kaşot'un doğusuna geçmesi ve Türkiye'nin yalnızca ilan ve telsizle yanıt vermesi",
+      "Yedinci diyalog turu için tarih verilmesi",
+      "Yasanın Ege'de 6 mil uygulamasını koruyan bir metinle Meclis'e gelmesi"
+     ],
+     "gerekce": "Kasımdaki kablo araştırması, Türk fırkateyni bölgedeyken olaysız bitti ve siyasi diyalog aralıkta sürdü. Önümüzdeki 90 gün için en güçlü gösterge bu örnek.",
+     "kosul": [
+      "Ankara'nın itirazını ilan, nota ve gözetlemeyle sınırlı tutması",
+      "Araştırma gemilerine savaş gemisi refakati verilmemesi"
+     ]
+    },
+    {
+     "sablon": "sinirli",
+     "olasilik": 18,
+     "baslik": "Bir araştırma gemisinin önü kesilir, kısa bir deniz krizi çıkar",
+     "anlatim": "Kaşot'un doğusundaki kablo çalışması ya da Girit'in güneyindeki sismik araştırma, Türkiye'nin itiraz ettiği alana girer. Türk savaş gemileri çalışmayı durdurur, Yunanistan refakat gönderir. Birkaç hafta süren gerilim telefon diplomasisi ve müttefik baskısıyla yatışır.",
+     "destek": [
+      {
+       "ref": "K12",
+       "neden": "Çalışma izni Mart 2027'ye kadar sürüyor ve kalan bölüm itiraz edilen alanda."
+      },
+      {
+       "ref": "A11",
+       "neden": "Libya'nın iki tarafının da onayı, Türkiye'nin Girit'in güneyindeki itirazına yeni dayanak verdi."
+      },
+      {
+       "ref": "K14",
+       "neden": "Girit'in güneyindeki iki arama sahası mutabakat alanıyla çakışıyor."
+      }
+     ],
+     "karsi": [
+      {
+       "ref": "K12",
+       "neden": "Türkiye kasımdaki bölümde müdahale etmedi."
+      },
+      {
+       "ref": "K8",
+       "neden": "İki başkent bugüne kadarki ilan gerilimini diyaloğu kesmeden yönetti."
+      }
+     ],
+     "itiraz": "Kablo projesinin Kıbrıs'a doğru sonraki aşamasının tarihi belli değil. Çalışma ertelenirse kriz için zemin de oluşmaz.",
+     "benzer": "K12",
+     "benzerNeden": "Aynı kablo çalışması 2024'te Kaşot'un güneyinde yarıda kalmıştı.",
+     "gosterge": [
+      "Araştırma gemisine savaş gemisi refakati verilmesi",
+      "Aynı alan için çakışan yeni ilanlar",
+      "Yunanistan veya Kıbrıs Rum yönetiminin AB toplantısında Türkiye için yaptırım istemesi"
+     ],
+     "gerekce": "Kabaca hesap: Araştırmanın izin bitmeden Kaşot'un doğusuna geçme ihtimali yarıdan biraz fazla, geçerse fiilen durdurulma ihtimali üçte bir dolayında. Çalışma 2024'te yarıda kalmış, kasımda ise olaysız bitmişti.",
+     "kosul": [
+      "Kablo gemisinin izin süresi dolmadan Kaşot'un doğusuna geçmesi",
+      "Ankara'nın gözetlemeyle yetinmeyip çalışmayı durdurma kararı alması"
+     ]
+    },
+    {
+     "sablon": "tirmanma",
+     "olasilik": 11,
+     "baslik": "Hatlar resmîleşir, iki taraf da denizde güç gösterir",
+     "anlatim": "Türkiye deniz yetki alanları yasasını çıkarır ve haritasını BM'ye bildirir. Yunanistan ve Mısır hatlarını 28. boylamın doğusuna uzatan bir anlaşma imzalar. İki taraf da yeni hatlarını gemi ve uçakla göstermeye başlar; Ege'de 12 mil tartışması yeniden açılır ve kaza riski artar.",
+     "destek": [
+      {
+       "ref": "A40",
+       "neden": "Taslağın teknik hazırlığı tamamlandı; teklifin yıl sonunda Meclis'e gelmesi hedefleniyor."
+      },
+      {
+       "ref": "A37",
+       "neden": "Yunanistan ve Mısır, hattı 28. boylamın doğusuna uzatma görüşmesini ekimde yeniden başlattı."
+      },
+      {
+       "ref": "K13",
+       "neden": "Yunanistan 12 mil hakkını koşullar uygun olduğunda kullanacağını söylüyor."
+      }
+     ],
+     "karsi": [
+      {
+       "ref": "A40",
+       "neden": "Teklif mayıstan beri iki kez ertelendi."
+      },
+      {
+       "ref": "A37",
+       "neden": "Görüşmenin kısa sürede yeni bir anlaşma doğurmayacağı bildirildi."
+      },
+      {
+       "ref": "A1",
+       "neden": "NATO üyeliği iki tarafı da krizi sınırlamaya zorluyor."
+      }
+     ],
+     "itiraz": "Yasa ve hatlar kâğıt üzerinde kalabilir. Hukuki adımlar çoğu zaman gemi göndermenin yerine geçer, tetikleyicisi olmaz.",
+     "benzer": "A37",
+     "benzerNeden": "2020'de Yunanistan-Mısır anlaşması, Türkiye-Libya mutabakatından aylar sonra yanıt olarak imzalanmıştı.",
+     "gosterge": [
+      "Yasa teklifinin TBMM Başkanlığına sunulması",
+      "Yunanistan ile Mısır arasında yeni hattın imzalanması",
+      "Yunan Meclisine kara sularıyla ilgili bir teklif gelmesi"
+     ],
+     "gerekce": "Yasa iki kez ertelendi, Yunanistan ile Mısır görüşmeleri de yeni başlıyor. İkisinin birden 90 günde sonuçlanıp denizde güç gösterisine dönüşmesi düşük ihtimal.",
+     "kosul": [
+      "Yasanın Meclis'ten geçmesi",
+      "Yunanistan ile Mısır'ın yeni hatta anlaşması"
+     ]
+    },
+    {
+     "sablon": "yumusama",
+     "olasilik": 11,
+     "baslik": "Mısır deniz görüşmesine açılır, ilan gerilimi azalır",
+     "anlatim": "Türkiye ile Mısır arasındaki savunma yol haritası deniz sınırı konusunda teknik bir görüşmeye uzanır. Kahire, Yunanistan'la hattı uzatmayı yavaşlatır; Libya'da iki ülke ortak bir tutuma yaklaşır. Atina da dışarıda kalmamak için daha esnek davranır.",
+     "destek": [
+      {
+       "ref": "A7",
+       "neden": "15 Aralık'ta imzalanan savunma yol haritası iki ülke arasındaki ilişkiyi kurumsallaştırıyor."
+      }
+     ],
+     "karsi": [
+      {
+       "ref": "A37",
+       "neden": "Mısır, Yunanistan'la hattı uzatma görüşmesini ekimde yeniden başlattı."
+      },
+      {
+       "ref": "A11",
+       "neden": "Mısır BM'ye nota verip Türkiye-Libya mutabakatını bütünüyle reddetti."
+      }
+     ],
+     "itiraz": "Mısır iki tarafla da iyi geçinmekten yararlanıyor. Kasımdaki BM notası, Kahire'nin şimdilik Atina'ya yakın durduğunu gösteriyor.",
+     "benzer": "",
+     "gosterge": [
+      "Türkiye ile Mısır arasında teknik deniz görüşmesi duyurusu",
+      "Kahire'nin Yunanistan'la yeni hattın imzasını ertelemesi",
+      "Libya konusunda Ankara ile Kahire'nin ortak açıklaması"
+     ],
+     "gerekce": "Savunma yol haritası imzalandı, ama deniz yetki alanı anlaşmazlığı sürüyor. Mısır'ın mutabakata karşı BM'ye verdiği nota da bu yönü zayıflatıyor.",
+     "kosul": [
+      "Kahire'nin teknik deniz görüşmesini kabul etmesi",
+      "Mısır'ın Yunanistan'la hattı uzatma görüşmesini yavaşlatması"
+     ]
+    },
+    {
+     "sablon": "surpriz",
+     "olasilik": 3,
+     "baslik": "Yunanistan Ege'nin bir bölümünde kara sularını 12 mile çıkarır",
+     "anlatim": "Türkiye'nin yasası veya bir deniz krizi, Atina'da 12 mil adımını hızlandırır. Yunanistan önce Girit'in güneyi gibi Türkiye'ye uzak bir kıyıda kara sularını genişletir. Ankara bunu 1995 kararı çerçevesinde değerlendirmek zorunda kalır ve ilişkiler en ağır kriz noktasına gelir.",
+     "destek": [
+      {
+       "ref": "K13",
+       "neden": "Yunanistan 12 mil hakkını saklı tutuyor ve koşullar uygun olduğunda kullanacağını söylüyor."
+      },
+      {
+       "ref": "A40",
+       "neden": "Türkiye'nin yasası Atina'da karşı adım baskısı yaratabilir."
+      }
+     ],
+     "karsi": [
+      {
+       "ref": "K13",
+       "neden": "1995 kararı otuz yıldır güçlü bir caydırıcı oldu."
+      },
+      {
+       "ref": "K8",
+       "neden": "Atina diyalog sürecini sürdürüyor."
+      },
+      {
+       "ref": "A1",
+       "neden": "İki NATO müttefiki arasındaki kriz ABD ve AB'nin hızlı müdahalesini getirir."
+      }
+     ],
+     "itiraz": "90 gün böyle bir karar için çok kısa. Yunan hükûmeti bu adımı seçim veya büyük bir kriz olmadan atmaz.",
+     "benzer": "",
+     "gosterge": [
+      "Yunan hükûmetinin kara suları için hukuki hazırlık duyurması",
+      "Yunan Meclisinde 12 mil için teklif verilmesi",
+      "Türkiye'de 1995 kararının resmî ağızlardan hatırlatılması"
+     ],
+     "gerekce": "Yunanistan bu hakkı saklı tutuyor, ama 1995'teki TBMM kararından beri Ege'de 6 mili aşmadı. 90 gün böyle bir karar için çok kısa.",
+     "kosul": [
+      "Atina'nın 1995 kararının sonuçlarını göze alması",
+      "Yunan Meclisine kara suları için yasa teklifi gelmesi"
+     ]
+    }
+   ]
+  },
+  "kafkasya": {
+   "ozet": "Barış metni hazır, ama imza Ermenistan anayasasına takılı; muhalefet 14 Aralık'ta uzlaşmayı yeniden reddetti. ABD ulaşım hattı ve Bakü ile imzalanan ortaklık belgesiyle bölgeye yerleşirken Rusya'nın ağırlığı azalıyor. Türkiye için sınırın açılması ve Orta Asya'ya kara bağlantısı söz konusu.",
+   "senaryolar": [
+    {
+     "sablon": "durum",
+     "olasilik": 68,
+     "baslik": "Barış fiilen sürer, imza bekler",
+     "anlatim": "Taraflar çatışmaz, ulaşım hattı hazırlıkları ilerler. Anayasa için gereken oylar bulunamadığından nihai imza ertelenir. Türkiye-Ermenistan sınırında yalnızca sınırlı adımlar atılır.",
+     "destek": [
+      {
+       "ref": "A30",
+       "neden": "Referandum için altı oy eksik ve muhalefet vermeyeceğini söylüyor."
+      },
+      {
+       "ref": "A31",
+       "neden": "İmza olmasa da ulaşım hattında ilerleme sağlandı."
+      }
+     ],
+     "karsi": [
+      {
+       "ref": "A31",
+       "neden": "Üç liderin aynı masada buluşması siyasi iradenin güçlü olduğunu gösteriyor; süreç hızlanabilir."
+      }
+     ],
+     "itiraz": "İmzasız barışın sakin kalacağı varsayılıyor. Uzayan belirsizlik iki ülkede de sertlik yanlılarına alan açabilir.",
+     "benzer": "",
+     "gosterge": [
+      "Ermenistan meclisinde anayasa oylamasının ertelenmesi",
+      "Hattın yapım çalışmalarına ilişkin duyurular",
+      "Sınırda aylarca can kaybı olmaması"
+     ],
+     "gerekce": "Referandum için gereken oylar yok ve muhalefet uzlaşmayı aralık ortasında yeniden reddetti. Buna karşılık açık kaynaklarda ciddi bir sınır olayı görünmüyor ve ulaşım hattı ilerliyor. İkisi birlikte bugünkü durumun sürmesini gösteriyor.",
+     "kosul": [
+      "Muhalefetin anayasa oylamasına destek vermemesi",
+      "Bakü'nün anayasa koşulunu koruması",
+      "Sınırda can kaybı yaşanmaması"
+     ]
+    },
+    {
+     "sablon": "yumusama",
+     "olasilik": 9,
+     "baslik": "Muhalefetle uzlaşı sağlanır, imza takvimi netleşir",
+     "anlatim": "Paşinyan eksik oyları bulur ya da Bakü daha esnek bir ara çözümü kabul eder. Referandum ve imza için tarih verilir. Türkiye sınır kapısını açma yönünde adım atar.",
+     "destek": [
+      {
+       "ref": "A32",
+       "neden": "ABD'nin Bakü'ye sunduğu kazanımlar Azerbaycan'ı esnekliğe teşvik edebilir."
+      },
+      {
+       "ref": "A30",
+       "neden": "Barış metni üzerinde anlaşma var; geriye tek büyük koşul kaldı."
+      }
+     ],
+     "karsi": [
+      {
+       "ref": "A30",
+       "neden": "Muhalefet 14 Aralık'ta uzlaşmayı yeniden reddetti; koşul değişmeden yol açılmıyor."
+      }
+     ],
+     "itiraz": "Azerbaycan üstün konumda. Kazanımlarını zaten alıyorken koşulundan vazgeçmesi için neden az.",
+     "benzer": "A31",
+     "benzerNeden": "Ulaşım hattı da uzun süre imkânsız görünürken ABD aracılığıyla çözüldü.",
+     "gosterge": [
+      "Referandum tarihinin açıklanması",
+      "Türkiye-Ermenistan sınır kapısında geçişin başlaması",
+      "Bakü'nün anayasa koşulunu yumuşatan açıklaması"
+     ],
+     "gerekce": "Bu yol, ya eksik altı oyun bulunmasına ya da Bakü'nün koşulunu yumuşatmasına bağlı. İkisi için de güncel bir işaret yok; Paşinyan muhalefetin onayı olmadan erken seçime gitmeyeceğini söyledi.",
+     "kosul": [
+      "Muhalefetten en az altı oy gelmesi",
+      "Ya da Bakü'nün imzayı anayasa koşulundan ayırması"
+     ]
+    },
+    {
+     "sablon": "sinirli",
+     "olasilik": 15,
+     "baslik": "Rusya ve İran baskıyı ekonomi ve bilgi savaşıyla artırır",
+     "anlatim": "Moskova enerji, ticaret ve Avrasya Ekonomik Birliği üyeliğini koz olarak kullanır. İran ABD'nin sınırına yakın varlığına karşı çıkar. Ermenistan'da dezenformasyon ve siber olaylar artar.",
+     "destek": [
+      {
+       "ref": "A31",
+       "neden": "Hat, ABD'yi Rusya ve İran'ın etki alanına getiriyor."
+      },
+      {
+       "ref": "A19",
+       "neden": "Ermenistan üyeliğini dondurdu ama ayrılmadı; kopuşun tamamlanmaması Moskova'ya baskı alanı bırakıyor."
+      }
+     ],
+     "karsi": [
+      {
+       "ref": "K3",
+       "neden": "Rusya'nın kaynakları Ukrayna'ya bağlı."
+      },
+      {
+       "ref": "K1",
+       "neden": "İran savaşta olduğu için yeni bir cephe açması zor."
+      }
+     ],
+     "itiraz": "Bu baskı yıllardır var ve Erivan'ın yönünü değiştirmedi. Tersine Batı'ya yaklaşmasını hızlandırdı.",
+     "benzer": "",
+     "gosterge": [
+      "Rusya'nın Ermeni ürünlerine kısıtlama getirmesi",
+      "Gaz fiyatı tartışması",
+      "Ermeni kurumlarına siber saldırı bildirimleri"
+     ],
+     "gerekce": "Moskova'nın elinde enerji ve ticaret kozu var. Kaynaklarının Ukrayna'ya bağlı olması ve İran'ın savaşta bulunması baskının ölçüsünü sınırlıyor.",
+     "kosul": [
+      "Moskova'nın ticaret veya enerji kısıtlaması getirmesi",
+      "Ulaşım hattında yapım çalışmasının gözle görülür biçimde ilerlemesi"
+     ]
+    },
+    {
+     "sablon": "tirmanma",
+     "olasilik": 5,
+     "baslik": "Sınırda çatışma süreci dondurur",
+     "anlatim": "Sınırın işaretlenmediği bir bölgede olay çıkar ve can kaybı olur. Bakü baskıyı artırır, Erivan'da hükûmet zayıflar. ABD ve Türkiye tarafları hızla masaya döndürmeye çalışır.",
+     "destek": [
+      {
+       "ref": "A30",
+       "neden": "Nihai anlaşma imzalanmadığı için hukuki güvence hâlâ eksik."
+      }
+     ],
+     "karsi": [
+      {
+       "ref": "A31",
+       "neden": "Hat iki ülkeye de çatışmayla kaybedecekleri bir çıkar sağlıyor."
+      },
+      {
+       "ref": "A6",
+       "neden": "Türkiye'nin Bakü üzerindeki etkisi istikrar yönünde kullanılabilir."
+      }
+     ],
+     "itiraz": "Son dönemde açık kaynaklarda ciddi sınır çatışması görünmüyor. Bu senaryo güncel kanıttan çok geçmişe dayanıyor.",
+     "benzer": "",
+     "gosterge": [
+      "Sınırda ölümlü olay",
+      "Karşılıklı seferberlik suçlamaları",
+      "Görüşmelerin iptal edilmesi"
+     ],
+     "gerekce": "Açık kaynaklarda son dönemde ciddi bir sınır olayı görünmüyor. Ulaşım hattı, çatışma çıkarsa iki tarafın da kaybedeceği bir kazanç sunuyor.",
+     "kosul": [
+      "Sınırın işaretlenmediği bir kesimde can kaybı olması",
+      "Tarafların olayı yerel düzeyde kapatamaması"
+     ]
+    },
+    {
+     "sablon": "surpriz",
+     "olasilik": 3,
+     "baslik": "Ermenistan Rusya önderliğindeki yapılardan bütünüyle ayrılır",
+     "anlatim": "Erivan güvenlik örgütünden resmen çıkar ve Avrupa'ya yönelimini referanduma götürür. Rus askerî varlığı tartışmaya açılır. Kafkasya'da 1991'den beri süren denge değişir.",
+     "destek": [
+      {
+       "ref": "A30",
+       "neden": "Paşinyan Avrupa ile Avrasya arasında seçim için ayrı bir referandum önerdi."
+      },
+      {
+       "ref": "A19",
+       "neden": "Paşinyan beş yıl içinde örgüte dönmeyeceklerini açıkladı."
+      }
+     ],
+     "karsi": [
+      {
+       "ref": "A19",
+       "neden": "Üyelikten çıkış resmen gerçekleşmedi ve ekonomik bağımlılık sürüyor."
+      }
+     ],
+     "itiraz": "90 gün böyle bir karar için kısa. Paşinyan aralıkta Putin'le görüştü ve köprüleri atmaktan kaçınıyor.",
+     "benzer": "",
+     "gosterge": [
+      "Örgütten çıkış için resmî bildirim",
+      "Rus üssünün geleceğine dair açık görüşme"
+     ],
+     "gerekce": "Ermenistan örgütteki katılımını dondurdu, ama ayrılmadı. Ekonomik bağlar ve 90 günlük kısa süre bu adımı zayıf bir ihtimal yapıyor.",
+     "kosul": [
+      "Erivan'ın resmî çıkış bildirimi yapması",
+      "Rusya'nın ekonomik karşılığının göze alınması"
+     ]
+    }
+   ]
+  }
+ }
+}

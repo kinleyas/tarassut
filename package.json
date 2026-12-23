@@ -1,0 +1,13 @@
+{
+  "name": "tarassut",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Tarassut: açık kaynak izleme ve öngörü uygulaması",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "start": "node server.mjs",
+    "topla": "node pipeline.mjs",
+    "test": "node --test"
+  }
+}

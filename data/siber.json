@@ -1,0 +1,196 @@
+{
+  "yazar": "Claude Opus 5.5",
+  "guncelleme": "2026-12-21",
+  "ufuk": 90,
+  "kaynaklar": [
+    {"id":"certeu","ad":"CERT-EU","ulke":"AB","tur":"Kurum","adres":"https://cert.europa.eu/publications/threat-intelligence-rss"},
+    {"id":"certeu-uyari","ad":"CERT-EU (uyarılar)","ulke":"AB","tur":"Kurum","adres":"https://cert.europa.eu/publications/security-advisories-rss"},
+    {"id":"cisa","ad":"CISA","ulke":"ABD","tur":"Kurum","adres":"https://github.com/cisagov/CSAF"},
+    {"id":"ncsc","ad":"NCSC","ulke":"Birleşik Krallık","tur":"Kurum","adres":"https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml"},
+    {"id":"certua","ad":"CERT-UA","ulke":"Ukrayna","tur":"Kurum","adres":"https://cert.gov.ua/api/articles/rss"},
+    {"id":"microsoft","ad":"Microsoft","ulke":"ABD","tur":"Şirket","adres":"https://www.microsoft.com/en-us/security/blog/feed/"},
+    {"id":"google","ad":"Google Tehdit İstihbaratı","ulke":"ABD","tur":"Şirket","adres":"https://cloudblog.withgoogle.com/topics/threat-intelligence/rss/"},
+    {"id":"talos","ad":"Cisco Talos","ulke":"ABD","tur":"Şirket","adres":"https://blog.talosintelligence.com/rss/"},
+    {"id":"unit42","ad":"Unit 42 (Palo Alto)","ulke":"ABD","tur":"Şirket","adres":"https://unit42.paloaltonetworks.com/feed/"},
+    {"id":"eset","ad":"ESET","ulke":"Slovakya","tur":"Şirket","adres":"https://www.welivesecurity.com/en/rss/feed/"},
+    {"id":"checkpoint","ad":"Check Point","ulke":"İsrail","tur":"Şirket","adres":"https://research.checkpoint.com/feed/"},
+    {"id":"record","ad":"The Record","ulke":"ABD","tur":"Basın","adres":"https://therecord.media/feed"},
+    {"id":"cyberscoop","ad":"CyberScoop","ulke":"ABD","tur":"Basın","adres":"https://cyberscoop.com/feed/"},
+    {"id":"thn","ad":"The Hacker News","ulke":"Hindistan","tur":"Basın","adres":"https://feeds.feedburner.com/TheHackersNews"},
+    {"id":"industrial","ad":"Industrial Cyber","ulke":"ABD","tur":"Basın","adres":"https://industrialcyber.co/feed/"}
+  ],
+  "kanitlar": {
+    "S1": {"ad":"Fransa, 700 noktadaki soğutma saldırısını İran Devrim Muhafızlarına bağladı","tarih":"2026-11-09","kaynak":"CERT-EU bülteni","url":"https://cert.europa.eu/publications/threat-intelligence/cb26-12/","durum":"Fransa resmen açıkladı"},
+    "S2": {"ad":"AB, bu saldırılar için İranlı kişilere ve bir birime yaptırım koydu","tarih":"2026-12-14","kaynak":"AB Konseyi","url":"https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/cyber-attacks-council-lists-four-iranian-individuals-and-entity-over-recent-hacks-against-france-and-the-eu/","durum":"Resmî karar"},
+    "S3": {"ad":"İran bağlantılı grup ABD ve İngiltere'de su ve enerji sistemlerini hedef aldı","tarih":"2026-12-03","kaynak":"The Hacker News","url":"https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html","durum":"Şirket raporu"},
+    "S4": {"ad":"İran bağlantılı veri hırsızlığında Türkiye'den bir sigorta aracısı da var","tarih":"2026-05-26","kaynak":"The Hacker News","url":"https://thehackernews.com/2026/05/muddywater-uses-dll-side-loading-in.html","durum":"Şirket raporu"},
+    "S5": {"ad":"İngiltere, enerji sektörüne saldırıyı Rus FSB'nin 16. Merkezine bağladı","tarih":"2026-12-14","kaynak":"The Record","url":"https://therecord.media/uk-blames-fsb-for-energy-cyberattack","durum":"İngiltere resmen açıkladı, Rusya reddetti"},
+    "S6": {"ad":"Polonya'da yaklaşık 30 enerji tesisinin denetim sistemleri ele geçirildi","tarih":"2026-01-28","kaynak":"The Record","url":"https://therecord.media/poland-electrical-grid-cyberattack-30-facilities-affected","durum":"Şirket raporu, kesinti olmadı"},
+    "S7": {"ad":"Rusya bağlantılı APT28, iki NATO ülkesinde savaş gemisi ve uçak motoru üreticisine sızdı","tarih":"2026-10-20","kaynak":"CERT-EU bülteni","url":"https://cert.europa.eu/publications/threat-intelligence/cb26-11/","durum":"Şirket raporu, ülke adı verilmedi"},
+    "S8": {"ad":"İngiltere ve müttefikleri, Rus istihbaratının yönlendiricilere sızdığı konusunda uyardı","tarih":"2026-07-13","kaynak":"NCSC","url":"https://www.ncsc.gov.uk/news/uk-and-allies-urge-critical-sectors-to-improve-defences-against-russian-intelligence-targeting","durum":"Resmî uyarı, Türkiye imzacılar arasında yok"},
+    "S9": {"ad":"MİT, savunma şirketlerinin kablosuz ağlarını haritalayan iki şüpheliyi yakaladı","tarih":"2026-11-26","kaynak":"commonspace.eu","url":"https://www.commonspace.eu/news/turkish-intelligence-busts-spy-cell-mapping-wi-fi-networks-defence-firms","durum":"MİT kaynaklı haber, ülke adı verilmedi"},
+    "S10": {"ad":"Patchwork grubu, Türk güdümlü füze üreticisine sahte konferans davetiyle saldırdı","tarih":"","kaynak":"Eventus","url":"https://advisory.eventussecurity.com/advisory/dropping-elephant-apt-targets-turkish-defense-sector-with-malware-campaign/","durum":"Şirket raporu, tarih belirtilmemiş"},
+    "S11": {"ad":"Alman İHA üreticisinin yazılımına zararlı güncelleme girdi, askerî İHA'ların uçuşu önlem olarak durduruldu","tarih":"2026-11-13","kaynak":"CERT-EU bülteni","url":"https://cert.europa.eu/publications/threat-intelligence/cb26-12/","durum":"Şirket açıkladı"},
+    "S12": {"ad":"Türkiye'de 430 kritik sistemin zayıf parola kullandığı öne sürüldü","tarih":"2026-10-28","kaynak":"ShiftDelete","url":"https://shiftdelete.net/en/weak-passwords-leave-430-turkish-critical-infrastructure-systems-vulnerable","durum":"Doğrulanmadı, araştırmacının adı verilmedi"},
+    "S13": {"ad":"Siber Güvenlik Kurulu 15 kritik altyapı sektörünü belirledi","tarih":"2026-05-05","kaynak":"Legal 500","url":"https://www.legal500.com/intelligence/turkey/technology/turkiyes-cybersecurity-board-determines-critical-infrastructure-sectors-a-major-step-in-the-implementation-of-the-new-cybersecurity-regime","durum":"Hukuk bürosunun aktarımı"},
+    "S14": {"ad":"Siber Dayanıklılık Yönetmeliği taslağı görüşe açıldı","tarih":"2026-11-20","kaynak":"Erdem & Erdem","url":"https://www.erdem-erdem.av.tr/siber-dayaniklilik-yonetmeligi-ve-denetim-yonetmeligi-taslaklari-yayimlandi","durum":"Taslak, görüş süresi 3 Aralık'ta bitti"},
+    "S15": {"ad":"GPS bozma olaylarının büyük bölümü Basra Körfezi'nde, ikinci bölge Karadeniz","tarih":"2026-06-25","kaynak":"Hellenic Shipping News","url":"https://www.hellenicshippingnews.com/?p=1138672","durum":"Şirket tahmini"},
+    "S16": {"ad":"İran, Hürmüz'deki deniz altı kablolarının hassas olduğu uyarısını yaptı","tarih":"2026-04-28","kaynak":"Reuters, The Star","url":"https://www.thestar.com.my/news/world/2026/04/28/explainer-the-hormuz-digital-chokepoint-how-does-the-iran-war-threaten-subsea-cables","durum":"Haber tarihinde kablolar zarar görmemişti"},
+    "S17": {"ad":"Kızıldeniz'de kablo kesintisi Asya ve Orta Doğu'da interneti yavaşlattı","tarih":"2025-09-07","kaynak":"AP, CTV News","url":"https://www.ctvnews.ca/world/article/undersea-cables-cut-in-the-red-sea-disrupting-internet-access-in-asia-and-the-mideast/","durum":"Haber"},
+    "S18": {"ad":"Moldova'da yaklaşık 750.000 kimlik numarasına ait veri toplu sorgularla çekildi","tarih":"2026-10-27","kaynak":"CERT-EU bülteni","url":"https://cert.europa.eu/publications/threat-intelligence/cb26-11/","durum":"Moldova resmen açıkladı, saldıran bilinmiyor"}
+  },
+  "aktorler": [
+    {"ulke":"İran","ad":"Şehit Kave Grubu (CyberAv3ngers)","bagli":"Devrim Muhafızları Siber Elektronik Komutanlığı","hedef":"Su, enerji, soğutma sistemleri","turkiye":"Türkiye'ye saldırı kaydı bulunamadı","kanit":["S1","S3"]},
+    {"ulke":"İran","ad":"İstihbarat Bakanlığı bağlantılı gruplar","bagli":"İran İstihbarat Bakanlığı","hedef":"Veri hırsızlığı ve casusluk","turkiye":"2026 baharındaki veri hırsızlığında Türkiye de var","kanit":["S4"]},
+    {"ulke":"Rusya","ad":"FSB 16. Merkez","bagli":"Rusya Federal Güvenlik Servisi","hedef":"Enerji sektörü, yönlendiriciler","turkiye":"Açık kaynakta Türkiye'ye saldırı kaydı bulunamadı","kanit":["S5","S8"]},
+    {"ulke":"Rusya","ad":"APT28","bagli":"Rus askerî istihbaratı (GRU)","hedef":"NATO ülkelerinde savunma sanayii","turkiye":"Hedef alınan iki NATO ülkesinin adı verilmedi","kanit":["S7"]},
+    {"ulke":"Hindistan (şirket raporlarına göre)","ad":"Patchwork (Dropping Elephant)","bagli":"Hindistan bağlantılı olduğu değerlendiriliyor","hedef":"Savunma sanayii, diplomasi","turkiye":"Türk güdümlü füze üreticisini hedef aldı","kanit":["S10"]}
+  ],
+  "konular": [
+    {
+      "id":"altyapi","ad":"Kritik altyapı","soru":"Türkiye'de enerji, su, ulaşım veya kamu hizmetini aksatan bir siber saldırı olur mu?",
+      "ozet":"Avrupa'da saldırganlar artık yalnızca veri çalmıyor, sistemleri de bozuyor. Türkiye'de bu yıl hizmeti durduran bir saldırı açık kaynakta doğrulanmadı.",
+      "senaryolar":[
+        {"sablon":"durum","olasilik":62,"baslik":"Denemeler sürer, hizmet aksamaz","anlatim":"Kurumlara yönelik sızma girişimleri ve kimlik avı devam eder. Etkiler veri kaybı veya kısa süreli site kesintisiyle sınırlı kalır, vatandaşın aldığı hizmet durmaz.",
+          "destek":[["S13","Kurallar ve sorumlu kurumlar belirlendi, hazırlık sürüyor."],["S6","Polonya'da geniş bir saldırı bile elektrik kesintisine yol açmadı."]],
+          "karsi":[["S12","Zayıf parola iddiası doğruysa saldırının önünde ciddi bir engel yok."]],
+          "gosterge":["Siber Güvenlik Başkanlığının ayrıntılı duyuru sayısının artması","Kurumların kısa süreli bakım veya erişim kesintisi duyurmaları"]},
+        {"sablon":"sinirli","olasilik":25,"baslik":"Küçük bir tesiste sınırlı aksama olur","anlatim":"Belediye su tesisi veya küçük bir enerji santrali gibi az korunan bir yer hedef alınır. Hizmet birkaç saat veya birkaç gün elle yürütülür, etkisi yerel kalır.",
+          "destek":[["S1","Saldırganlar büyük merkezleri değil, yüzlerce küçük noktadaki denetim cihazını seçti."],["S12","İddia, su ve atık su tesislerini de kapsıyor."]],
+          "karsi":[["S12","İddia bağımsız olarak doğrulanmadı."]],
+          "gosterge":["Bir belediyenin arıtma veya pompa sistemini elle çalıştırdığını duyurması","İnternete açık denetim cihazları için acil uyarı yayımlanması"]},
+        {"sablon":"tirmanma","olasilik":8,"baslik":"Bir sektörde geniş çaplı kesinti yaşanır","anlatim":"Enerji, ödeme veya kamu hizmetlerinde birden çok şehri etkileyen bir kesinti olur. Bölgesel bir askerî krizle aynı güne denk gelirse toplumsal etkisi büyür.",
+          "destek":[["S6","Polonya'da aynı anda yaklaşık 30 tesis hedef alındı."],["S18","Moldova saldırıdan sonra kamu hizmetlerini durdurdu."]],
+          "karsi":[["S6","Aynı saldırı kesintiye yol açmadan önlendi."]],
+          "gosterge":["Aynı gün birden çok kurumda benzer arıza","Birden çok ülkede aynı üretici cihazlarının bozulması"]},
+        {"sablon":"yumusama","olasilik":5,"baslik":"Yeni kurallar açığı belirgin biçimde kapatır","anlatim":"Siber Dayanıklılık Yönetmeliği yürürlüğe girer, denetimler başlar ve internete açık sistemlerin sayısı hızla düşer.",
+          "destek":[["S14","Taslak hazır, görüş süresi tamamlandı."]],
+          "karsi":[["S14","Taslağın ne zaman yürürlüğe gireceği belli değil; uygulamanın 90 günde sonuç vermesi zor."]],
+          "gosterge":["Yönetmeliğin Resmî Gazete'de yayımlanması","İlk denetim sonuçlarının açıklanması"]}
+      ],
+      "secenekler":[
+        ["Su, enerji ve belediye tesislerinde internete açık denetim cihazlarını hemen tarat ve kapat","En sık kullanılan saldırı yolunu kısa sürede ve düşük maliyetle kapatır","Küçük tesislerde yetişmiş personel az, uzaktan destek gerekir"],
+        ["Yönetmeliğin yürürlüğe girmesini bekle, denetimi ondan sonra başlat","Hukuki dayanak tam olur","Bilinen açıklar aylarca açık kalır"],
+        ["Tesislerin internet bağlantısını tümüyle kes","Uzaktan saldırı yolu kapanır","Uzaktan bakım durur, günlük işletme aksar"]
+      ],
+      "oneri":0,"tetik":"Komşu veya müttefik bir ülkede denetim cihazlarına yönelik yeni bir saldırı açıklanırsa tarama öne alınır",
+      "simdi":[["Hizmeti elle sürdürme tatbikatı yap","İlgili bakanlıklar, belediyeler","Denetim sistemi bozulduğunda hizmeti ayakta tutacak tek yol, elle çalışabilmektir."],["Varsayılan ve kolay parolaları değiştir, sonucu tek merkezde topla","Siber Güvenlik Başkanlığı","İddia doğrulanmasa bile denetimin maliyeti düşüktür."]]
+    },
+    {
+      "id":"iran","ad":"İran siber cephesi","soru":"İran bağlantılı gruplar Türkiye'yi doğrudan hedef alır mı?",
+      "ozet":"İran bağlantılı saldırılar İsrail ve ABD'nin dışına, Avrupa'ya yayıldı. Türkiye'de şu ana kadar yıkıcı saldırı değil, veri hırsızlığı kaydı var.",
+      "senaryolar":[
+        {"sablon":"durum","olasilik":60,"baslik":"Veri hırsızlığı sürer, yıkıcı saldırı gelmez","anlatim":"İran, Türkiye ile kanalları açık tutmak ister. Gruplar şirketlerden ve kurumlardan bilgi toplamayı sürdürür, hizmeti bozan bir saldırıdan kaçınır.",
+          "destek":[["S4","Türkiye'deki kayıt, yıkım değil veri hırsızlığıydı."]],
+          "karsi":[["S1","Fransa'daki saldırı, yıkıcı yöntemin Avrupa'da da kullanıldığını gösterdi."]],
+          "gosterge":["Türk şirketlerinden çalınan verilerin yayımlanması","Kimlik avı uyarılarında artış"]},
+        {"sablon":"sinirli","olasilik":22,"baslik":"Türkiye'deki yabancı şirketler hedef alınır","anlatim":"İsrail veya ABD bağlantılı şirketlerin Türkiye'deki tesisleri ya da onların kullandığı cihazlar vurulur. Türkiye hedef olmaz ama sonuçları burada yaşanır.",
+          "destek":[["S3","Grup, internete açık denetim sistemlerini arıyor."],["S1","Saldırı aynı tür cihazı kullanan yüzlerce noktayı birden etkiledi."]],
+          "karsi":[["S3","Raporda Türkiye'deki bir hedefin adı geçmiyor."]],
+          "gosterge":["Bölge ülkelerinde aynı marka cihazların bozulması","İranlı grupların Türkiye'deki şirketlerin adını vermesi"]},
+        {"sablon":"yumusama","olasilik":11,"baslik":"Siber saldırılar azalır","anlatim":"Diplomatik bir ilerleme veya yaptırım baskısı saldırıların hızını keser. Casusluk ise tümüyle durmaz.",
+          "destek":[["S2","AB'nin yaptırımı, saldırının bedelini artırdı."]],
+          "karsi":[["S3","Aralık ayındaki rapor, bu grupların hedeflerini genişlettiğini bildiriyor."]],
+          "gosterge":["Yeni saldırı duyurularının haftalarca kesilmesi","Taraflar arasında siber konuyu da kapsayan bir görüşme"]},
+        {"sablon":"tirmanma","olasilik":7,"baslik":"Türk altyapısına yıkıcı saldırı olur","anlatim":"Türkiye, bölgesel bir krizde İran tarafından karşı tarafa yardım etmekle suçlanır. Bunun ardından bir kamu veya altyapı sistemi bozulur.",
+          "destek":[["S1","Yıkıcı saldırı bir NATO üyesine karşı kullanıldı."]],
+          "karsi":[["S4","Bugüne kadarki kayıtlar casusluk düzeyinde kaldı."]],
+          "gosterge":["İran devlet basınında Türkiye'ye yönelik doğrudan suçlama","İranlı grupların Türkiye'yi hedef ilan etmesi"]}
+      ],
+      "secenekler":[
+        ["Fransa ve İngiltere ile saldırı izlerini paylaşan bir teknik kanal kur, İran'la siyasi kanalı açık tut","Türkiye saldırı yöntemini önceden öğrenir, gerilimi artırmaz","Tarafların bilgi paylaşımı sınırlı kalabilir"],
+        ["İran'ı açıkça suçlayan ortak açıklamalara katıl","Müttefiklerle ortak tutum görünür olur","Türkiye'yi gereksiz yere hedef yapabilir, ara buluculuğu zorlaştırır"],
+        ["Yalnızca iç önlem al, dışarıyla temas kurma","Siyasi maliyeti yoktur","Yeni saldırı yöntemlerini geç öğrenir"]
+      ],
+      "oneri":0,"tetik":"Türkiye'deki bir sistemde İran bağlantılı bir iz doğrulanırsa konu önce kapalı kanaldan Tahran'a iletilir",
+      "simdi":[["Fransa raporundaki cihaz türlerinin Türkiye'deki envanterini çıkar","Siber Güvenlik Başkanlığı, ilgili bakanlıklar","Fransa'da yaklaşık 700 nokta aynı yolla etkilendi."],["Kan ve aşı depolarının soğutma sistemlerini öncelikli koru","Sağlık Bakanlığı","Kasım ayında Avrupa'da kan depoları da hedef alındı. Saldıranın kim olduğu açıklanmadı."]]
+    },
+    {
+      "id":"rusya","ad":"Rusya'nın siber faaliyeti","soru":"Rusya bağlantılı saldırılar Türkiye'ye uzanır mı?",
+      "ozet":"İngiltere ve AB, enerji sistemlerine saldırıları Rus istihbaratına bağlıyor, Rusya reddediyor. Açık kaynakta Türkiye'ye yönelik benzer bir saldırı kaydı bulunamadı.",
+      "senaryolar":[
+        {"sablon":"durum","olasilik":63,"baslik":"Saldırılar Avrupa'da kalır, Türkiye'de casusluk öne çıkar","anlatim":"Rusya, enerji ve ticaret bağları nedeniyle Türkiye'de yıkıcı saldırıdan kaçınır. Savunma, diplomasi ve Karadeniz konularında bilgi toplamaya çalışır.",
+          "destek":[["S7","NATO ülkelerinde hedef savunma sanayii ve bilgi toplamaydı."],["S5","Resmen açıklanan saldırılar İngiltere ve Polonya'ya yöneldi."]],
+          "karsi":[["S8","Yönlendiricilere sızma tek bir ülkeyle sınırlı değil."]],
+          "gosterge":["Türk kurumlarında uzun süreli sızma açıklanması","Karadeniz konulu kimlik avı iletileri"]},
+        {"sablon":"sinirli","olasilik":20,"baslik":"Karadeniz'de liman veya enerji sistemleri dolaylı etkilenir","anlatim":"Ukrayna veya Romanya'yı hedefleyen bir saldırı, ortak yazılım ya da ticaret bağlantısı üzerinden Türk şirketlerine de sıçrar.",
+          "destek":[["S6","Saldırılar dağınık ve küçük enerji tesislerine yöneldi."],["S11","Tek bir yazılım güncellemesi birçok kullanıcıyı aynı anda etkileyebildi."]],
+          "karsi":[["S6","Polonya'daki saldırının başka ülkelere sıçradığına dair kayıt yok."]],
+          "gosterge":["Romanya veya Bulgaristan'da liman ya da enerji sistemi arızası","Denizcilik yazılımları için acil güncelleme uyarısı"]},
+        {"sablon":"yumusama","olasilik":10,"baslik":"Ateşkes siber alana da yansır","anlatim":"Ukrayna'da deniz veya enerji konulu bir ateşkes, enerji sistemlerine siber saldırıları da azaltır.",
+          "destek":[["S5","Resmî suçlama ve yaptırım, saldırıların siyasi bedelini artırıyor."]],
+          "karsi":[["S5","Rusya sorumluluğu kabul etmiyor, bu yüzden siber faaliyet pazarlık konusu yapılamıyor."]],
+          "gosterge":["Ateşkes metninde enerji sistemlerinin geçmesi","Ukrayna'nın siber saldırı bildirimlerinde düşüş"]},
+        {"sablon":"tirmanma","olasilik":7,"baslik":"Türkiye doğrudan hedef olur","anlatim":"Boğazlar, Ukrayna'ya askerî destek veya yaptırımlar yüzünden ilişkiler bozulur. Enerji ya da ulaştırma sistemlerine doğrudan saldırı olur.",
+          "destek":[["S5","İngiltere'nin açıklaması, bir NATO üyesinin enerji sektörüne saldırıldığını gösteriyor."]],
+          "karsi":[["S7","Türkiye'nin adı bu saldırılarda geçmiyor."]],
+          "gosterge":["Montrö konusunda sert resmî açıklamalar","Türk enerji şirketlerinde aynı anda sızma tespiti"]}
+      ],
+      "secenekler":[
+        ["Yönlendirici uyarısındaki önlemleri kamu ve savunma ağlarında uygula, sonucu müttefiklerle paylaş","Rusya'yı suçlamadan açık kapanır, NATO içinde katkı görünür olur","Eski cihazların yenilenmesi bütçe ister"],
+        ["Ortak uyarılara imza at ve Rusya'yı adıyla suçla","Müttefiklerle bilgi akışı artar","Enerji ve Karadeniz dosyalarında pazarlık alanı daralır"],
+        ["Konuyu yalnızca ikili kanaldan Moskova'ya ilet","İlişki korunur","Tek başına caydırıcı olmaz"]
+      ],
+      "oneri":0,"tetik":"Romanya veya Bulgaristan'da enerji ya da liman sistemi vurulursa Karadeniz ortaklarıyla ortak teknik ekip kurulur",
+      "simdi":[["Eski yönlendiricileri ve yönetim ayarlarını denetle","Siber Güvenlik Başkanlığı, MSB","Temmuz uyarısında savunma ve kamu ağları en riskli alanlar arasında sayıldı."],["Karadeniz limanları için ortak arıza bildirim hattı kur","Ulaştırma ve Altyapı Bakanlığı","Dolaylı etkilenme en hızlı böyle fark edilir."]]
+    },
+    {
+      "id":"savunma","ad":"Savunma sanayii casusluğu","soru":"Türk savunma sanayiine yönelik siber casusluk nasıl gelişir?",
+      "ozet":"Türk savunma sanayii büyüdükçe daha çok ülkenin ilgisini çekiyor. Hem kimlik avı hem de kablosuz ağların yerinde haritalanması kayda geçti.",
+      "senaryolar":[
+        {"sablon":"durum","olasilik":58,"baslik":"Kimlik avı ve yerinde casusluk sürer","anlatim":"Sahte konferans davetleri, iş ilanları ve kablosuz ağ taramaları devam eder. Olayların çoğu veri sızmadan yakalanır.",
+          "destek":[["S9","İki şüpheli, savunma şirketlerinin ağlarını haritalarken yakalandı."],["S10","Aynı sektör sahte davetle hedef alındı."]],
+          "karsi":[["S7","Savaş gemisi üreticisindeki sızma en az iki ay sürdü."]],
+          "gosterge":["Yeni casusluk operasyonları","Savunma fuarları öncesinde sahte davet uyarıları"]},
+        {"sablon":"sinirli","olasilik":27,"baslik":"Küçük bir tedarikçi üzerinden sızma ortaya çıkar","anlatim":"Ana şirket yerine parça veya yazılım sağlayan küçük bir firma ele geçirilir. Bir projenin teslimatı güvenlik incelemesi için gecikir.",
+          "destek":[["S11","Almanya'da yazılım güncellemesi üzerinden sızma, askerî İHA'ların durdurulmasına yol açtı."]],
+          "karsi":[["S11","Türkiye'de benzer bir olay açık kaynakta bulunamadı."]],
+          "gosterge":["Bir üründe beklenmeyen güncelleme durdurma kararı","Tedarikçilere yönelik yeni güvenlik şartı"]},
+        {"sablon":"tirmanma","olasilik":10,"baslik":"Önemli bir projenin verisi sızar","anlatim":"Füze, İHA veya savaş gemisi projesine ait belgeler yayımlanır ya da rakip bir ülkenin eline geçer. İhracat görüşmeleri etkilenir.",
+          "destek":[["S7","NATO ülkelerinde savaş gemisi ve uçak motoru üreticilerine sızıldı."]],
+          "karsi":[["S9","Son olayda şüpheliler haritalama aşamasında yakalandı."]],
+          "gosterge":["Teknik belgelerin internette satışa çıkması","Alıcı ülkenin güvenlik güvencesi istemesi"]},
+        {"sablon":"yumusama","olasilik":5,"baslik":"Girişimler belirgin biçimde azalır","anlatim":"Tedarikçi denetimi ve yakalamalar caydırıcı olur, saldırganlar başka ülkelere yönelir.",
+          "destek":[["S9","Yakalanan iki şüpheli tutuklandı."]],
+          "karsi":[["S10","Grup, doğrudan sektörün bir üreticisini seçti."]],
+          "gosterge":["Aylarca yeni olay açıklanmaması"]}
+      ],
+      "secenekler":[
+        ["Tedarikçiler için asgari güvenlik şartı koy ve küçük firmalara ortak izleme hizmeti ver","En zayıf halkayı güçlendirir","İlk yıl maliyeti ve teslimat süresini artırır"],
+        ["Yalnızca ana şirketleri denetle","Hızlı ve ucuzdur","Saldırılar tedarikçiye kayar"],
+        ["Bütün yazılımları yerli ürünle değiştir","Dışa bağımlılığı azaltır","Uzun sürer, geçişte yeni açıklar doğurur"]
+      ],
+      "oneri":0,"tetik":"Bir tedarikçide sızma doğrulanırsa o firmanın yazılım güncellemeleri inceleme bitene kadar durdurulur",
+      "simdi":[["Yazılım güncellemelerini kullanmadan önce ayrı bir ortamda sına","SSB, ana şirketler","Almanya'daki olay güncelleme üzerinden oldu."],["Tesis çevresindeki kablosuz ağları düzenli tara","MSB, savunma şirketleri","Kasımdaki casusluk olayı bu ağlara yönelikti."]]
+    },
+    {
+      "id":"baglanti","ad":"Kablolar ve GPS","soru":"Deniz altı kablolarındaki ve GPS'teki bozulmalar Türkiye'yi nasıl etkiler?",
+      "ozet":"Basra Körfezi ve Karadeniz, 2025 sonunda GPS bozulmasının en yoğun olduğu iki bölgeydi. Kablolarda ise risk konuşuluyor; Akdeniz'de bu yıl doğrulanmış bir kesinti bulunamadı.",
+      "senaryolar":[
+        {"sablon":"durum","olasilik":66,"baslik":"GPS bozulmaları sürer, kablolar çalışır","anlatim":"Karadeniz ve Doğu Akdeniz'de gemiler ve uçaklar zaman zaman yanlış konum alır. Yedek yöntemlerle seyir sürer, internet hızı normal kalır.",
+          "destek":[["S15","Karadeniz, 2025 sonunda olayların yaklaşık beşte birini oluşturdu."],["S16","Hürmüz'deki kablolar savaşa rağmen nisan sonunda sağlamdı."]],
+          "karsi":[["S17","2025'te Kızıldeniz'de kablolar kesildi."]],
+          "gosterge":["Denizcilere ve havacılara GPS uyarısı yayımlanması"]},
+        {"sablon":"sinirli","olasilik":21,"baslik":"Bir kablo arızası interneti yavaşlatır","anlatim":"Kızıldeniz veya Körfez'de bir kablo kopar. Trafik Akdeniz ve Türkiye üzerindeki kara hatlarına kayar, hız düşer.",
+          "destek":[["S17","Kızıldeniz'deki kesinti birçok ülkede interneti yavaşlattı."],["S16","Dünyada yılda 150-200 kablo arızası oluyor."]],
+          "karsi":[["S16","Arızaların yüzde 70-80 kadarı balıkçılık ve çapa gibi kazalardan kaynaklanıyor."]],
+          "gosterge":["Ağ ölçüm kuruluşlarının yavaşlama bildirmesi","Onarım gemisinin bölgeye girememesi"]},
+        {"sablon":"tirmanma","olasilik":7,"baslik":"GPS bozulması ciddi bir kazaya yol açar","anlatim":"Boğaz girişinde, Karadeniz'de veya Körfez'de yanlış konum alan bir gemi ya da uçak kaza yapar. Ulaşım geçici olarak durur.",
+          "destek":[["S15","Katar, 2025'te GPS bozulması yüzünden deniz ulaşımını iki gün durdurdu."]],
+          "karsi":[["S15","Binlerce olay kayda geçti, ancak bu kaynakta ölümlü bir kazadan söz edilmiyor."]],
+          "gosterge":["Kıl payı atlatılan kaza bildirimleri","Sigorta şirketlerinin bölge için prim artırması"]},
+        {"sablon":"yumusama","olasilik":6,"baslik":"Bozulmalar belirgin biçimde azalır","anlatim":"Körfez'de veya Karadeniz'de ateşkes olur, elektronik karıştırma azalır.",
+          "destek":[["S15","Bozulmalar doğrudan çatışma bölgelerinde yoğunlaşıyor."]],
+          "karsi":[["S15","Karadeniz, 2025 sonunda hâlâ en yoğun ikinci bölgeydi."]],
+          "gosterge":["Denizcilik uyarılarının kaldırılması"]}
+      ],
+      "secenekler":[
+        ["Boğazlar ve limanlarda GPS'e bağlı olmayan yedek konumlama düzenini güçlendir","Kaza riskini doğrudan azaltır, barışta da işe yarar","Yatırım ve personel eğitimi gerekir"],
+        ["Yalnızca denizcilere uyarı yayımla","Hızlı ve ucuzdur","Bozulma sırasında elde yedek kalmaz"],
+        ["Türkiye üzerinden geçecek yeni kara ve deniz kabloları için çağrı yap","Türkiye veri yolu olarak öne çıkar","Yıllar sürer, 90 günde etkisi olmaz"]
+      ],
+      "oneri":0,"tetik":"Boğaz trafiğinde GPS kaynaklı ilk ciddi olayda yedek seyir düzeni zorunlu tutulur",
+      "simdi":[["Kamu hizmetlerinin kullandığı yurt dışı bağlantıların yedeğini sına","Ulaştırma ve Altyapı Bakanlığı, BTK","Bir kablo koptuğunda trafiğin hangi yoldan gideceği önceden bilinmeli."],["Kıyı istasyonlarında GPS bozulmalarını kayda al ve paylaş","Ulaştırma ve Altyapı Bakanlığı, Sahil Güvenlik","Bozulmanın yoğunlaştığı bölgeler erken görülür."]]
+    }
+  ]
+}

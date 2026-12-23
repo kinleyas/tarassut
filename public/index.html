@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tarassut</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230b3c49'/%3E%3Cpath d='M4 21a12 12 0 0 1 24 0' fill='none' stroke='%23fff' stroke-width='2.6'/%3E%3Ccircle cx='16' cy='21' r='4' fill='%23ffc933'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="/stil.css">
+</head>
+<body>
+<aside class="yan" id="yan">
+  <div class="marka"><h1><svg viewBox="0 0 32 24" width="32" height="24" aria-hidden="true"><path d="M3 20a13 13 0 0 1 26 0" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="M0 20h9M23 20h9" stroke="currentColor" stroke-width="2.6"/><circle cx="16" cy="20" r="4" fill="#ffc933"/></svg>Tarassut</h1><button id="menu-kapat" type="button" aria-label="Menüyü kapat">×</button></div>
+  <nav aria-label="Ana menü">
+    <p class="grup">Özet</p>
+    <ul>
+      <li><button id="t-arz" type="button">Arz</button></li>
+    </ul>
+    <p class="grup">Gündem</p>
+    <ul>
+      <li><button id="t-bugun" type="button">Haberler</button></li>
+      <li><button id="t-ajanlar" type="button">Ülke ajanları</button></li>
+      <li><button id="t-siyaset" type="button">Komşu siyaseti</button></li>
+      <li><button id="t-mavivatan" type="button">Mavi Vatan</button></li>
+      <li><button id="t-siber" type="button">Siber</button></li>
+      <li><button id="t-sosyal" type="button">Sosyal medya</button></li>
+      <li><button id="t-kayitlar" type="button">Resmî kayıtlar</button></li>
+    </ul>
+    <p class="grup">Değerlendirme</p>
+    <ul>
+      <li><button id="t-senaryolar" type="button">Senaryolar</button></li>
+      <li><button id="t-karne" type="button">Tahmin karnesi</button></li>
+      <li><button id="t-anlasmalar" type="button">Anlaşmalar</button></li>
+    </ul>
+    <p class="grup">Dayanak</p>
+    <ul>
+      <li><button id="t-kaynaklar" type="button">Kaynaklar</button></li>
+    </ul>
+  </nav>
+  <div class="yan-alt"><button id="yardim" type="button" aria-haspopup="dialog">Nasıl kullanılır?</button><button id="telefon" type="button" aria-haspopup="dialog" hidden>Telefondan aç</button></div>
+</aside>
+<div class="ortu" id="ortu" hidden></div>
+<header class="ust">
+  <button id="menu-ac" type="button" aria-expanded="false" aria-controls="yan">Menü</button>
+  <p class="yol" id="yol"></p>
+  <span id="durum" role="status">Yükleniyor</span>
+  <button id="topla" type="button" title="Bütün ülke ajanlarını şimdi çalıştırır. Sürerken sayfayı kullanabilirsin.">Güncelle</button>
+</header>
+<nav class="konular" id="altmenu" aria-label="Bu sayfanın bölümleri" hidden></nav>
+
+<main id="icerik" tabindex="-1">
+  <section id="arz" aria-labelledby="t-arz">
+    <div class="sahne">
+      <div class="yazi">
+        <p id="z-tarih" class="tarih"></p>
+        <h2 id="z-baslik"></h2>
+        <p id="z-giris" class="giris"></p>
+        <button id="z-yazdir" class="ana" type="button">Yazdır veya PDF kaydet</button>
+      </div>
+      <div class="harita" id="z-harita"></div>
+    </div>
+    <div class="band degisim" id="z-degisim">
+      <h2>Dünden bu yana ne değişti?</h2>
+      <p id="z-degisimnot" class="ince"></p>
+      <ul id="z-degisimliste" class="degisimliste"></ul>
+    </div>
+    <div class="band">
+      <h2>Karar gerektiren üç konu</h2>
+      <ol id="z-kararlar" class="kararlar"></ol>
+    </div>
+    <div class="band" id="z-tablobant">
+      <h2>Yedi konunun görünümü</h2>
+      <p class="ince aciklama">Numaralar haritadakilerle aynıdır. Sıra, konunun Türkiye'ye doğrudan etkisine göredir. Yüzdeler yargıya dayanan tahmindir.</p>
+      <table class="gorunum">
+        <thead><tr><th scope="col">Konu</th><th scope="col">En olası gidişat</th><th scope="col">En tehlikeli gidişat</th><th scope="col">Öneri</th></tr></thead>
+        <tbody id="z-tablo"></tbody>
+      </table>
+    </div>
+    <div class="band" id="z-haberbant">
+      <h2>Son günün öne çıkan gelişmeleri</h2>
+      <ol id="z-haber" class="gelisme"></ol>
+    </div>
+    <div class="band" id="z-notbant"><p id="z-not" class="ince aciklama"></p></div>
+  </section>
+
+  <section id="bugun" aria-labelledby="t-bugun" hidden>
+    <div class="sahne gun">
+      <div class="yazi">
+        <h2 id="gun"></h2>
+        <p id="sayilar" class="giris"></p>
+        <ol id="ozet"></ol>
+        <p id="ozetnot" class="ince"></p>
+      </div>
+      <div class="harita-kap">
+        <div class="harita" id="b-harita"><div class="bilgi" id="b-bilgi" hidden></div></div>
+        <p id="b-not" class="ince haritaalti"></p>
+      </div>
+    </div>
+    <div class="band">
+      <div class="suzgec">
+        <label>Tür<select id="f-tur"></select></label>
+        <label>Ülke<select id="f-ulke"></select></label><label>Kaynağın ülkesi<select id="f-yazan"></select></label>
+        <label>En az güven<select id="f-puan"><option value="0">Hepsi</option><option value="35">35 ve üstü</option><option value="55">55 ve üstü</option><option value="75">75 ve üstü</option></select></label>
+        <label>Sıralama<select id="f-sira"><option value="onem">Önem</option><option value="son">En yeni</option><option value="puan">Güven</option></select></label>
+        <label>Süre<select id="f-saat"><option value="24">Son 24 saat</option><option value="48">Son 48 saat</option></select></label>
+        <label class="genis">Ara<input id="f-ara" type="search" placeholder="Yer, silah, kişi"></label>
+      </div>
+      <p id="adet" class="ince" role="status"></p>
+      <div id="liste"></div>
+      <button id="daha" type="button" hidden>Daha fazla göster</button>
+    </div>
+  </section>
+
+  <section id="ajanlar" aria-labelledby="t-ajanlar" hidden>
+    <div class="band" data-bolum="">
+      <h2>Ülke ajanları</h2>
+      <p class="aciklama">Her komşu ülkenin kendi ajanı vardır. Ajan, zamanı gelince o ülkenin ulusal ve yerel basınını, tanınmış gazetecilerin herkese açık hesaplarını tarar; askerî ve diplomatik haberleri Türkçeye çevirir, ülke raporunu yazar. Yanıt vermeyen kaynağı da bildirir.</p>
+      <p id="j-durum" class="ince" role="status"></p>
+      <div class="kaydir"><table class="ajantablo">
+        <thead><tr><th scope="col">Ülke</th><th scope="col">Son tur</th><th scope="col">Sonraki tur</th><th scope="col" class="s">Ulusal kaynak</th><th scope="col" class="s">Yerel kaynak</th><th scope="col" class="s">Gazeteci ve yorumcu</th><th scope="col" class="s">24 saatte gelen haber</th><th scope="col" class="s">Askerî ve diplomatik</th><th scope="col">Yanıt vermeyen</th></tr></thead>
+        <tbody id="j-tablo"></tbody>
+      </table></div>
+      <h2>Bir ajan ne yapar?</h2>
+      <ol class="aciklama">
+        <li>Ülkesinin ajanslarını, gazetelerini ve yerel sitelerini belirli aralıklarla tarar.</li>
+        <li>Savaş, savunma, güvenlik ve diplomasiyle ilgili haberleri ayırır, Türkçeye çevirir ve çeviriyi özgün metinle denetler.</li>
+        <li>Aynı olayı yazan kaynakları birleştirir; güven puanını sabit formül hesaplar.</li>
+        <li>Gazetecilerin açık hesaplarındaki ilgili paylaşımları okur. Bunlar yorum sayılır, güven puanını değiştirmez.</li>
+        <li>Ülkenin basınında öne çıkanları en fazla üç cümleyle raporlar.</li>
+        <li>Bir kaynak art arda beş kez yanıt vermezse ona altı saatte bir bakar ve burada gösterir.</li>
+      </ol>
+      <p class="aciklama ince">Ajanlar yalnızca haber ve görüş okur. Asker, birlik, konvoy veya sevkiyat takibi yapmaz.</p>
+    </div>
+    <div class="band" id="j-yunanistan"></div>
+    <div class="band" id="j-kibris"></div>
+    <div class="band" id="j-bulgaristan"></div>
+    <div class="band" id="j-romanya"></div>
+    <div class="band" id="j-suriye"></div>
+    <div class="band" id="j-lubnan"></div>
+    <div class="band" id="j-irak"></div>
+    <div class="band" id="j-iran"></div>
+    <div class="band" id="j-ermenistan"></div>
+    <div class="band" id="j-azerbaycan"></div>
+    <div class="band" id="j-gurcistan"></div>
+    <div class="band" id="j-rusya"></div>
+    <div class="band" id="j-ukrayna"></div>
+  </section>
+
+  <section id="siyaset" aria-labelledby="t-siyaset" hidden>
+    <div class="band" data-bolum="">
+      <h2>Komşularda siyasetin durumu</h2>
+      <p class="aciklama">Komşu ülkelerin iç ve dış siyaseti, Türkiye ile ilişkisi, seçim takvimi ve olası seçim sonuçları. Ayrıntı için ülkeye bas.</p>
+      <ol id="p-ozet" class="gelisme"></ol>
+      <h3 class="altbaslik">Türkiye için dört sonuç</h3>
+      <div id="p-bakis" class="basliklar"></div>
+      <h3 class="altbaslik">Ülkelerin karşılaştırması</h3>
+      <table class="gorunum siyasettablo"><thead><tr><th scope="col">Ülke</th><th scope="col">İç durum</th><th scope="col">Türkiye ile ilişkisi</th><th scope="col">Sıradaki seçim</th><th scope="col">En olası gidişat</th></tr></thead><tbody id="p-tablo"></tbody></table>
+      <p id="p-not" class="ince aciklama"></p>
+    </div>
+    <div class="band" id="p-takvim">
+      <h2>Seçim ve siyaset takvimi</h2>
+      <p class="aciklama">Tarihi belli olanlar resmî karara veya anayasaya dayanır. "Beklenen" yazanlar haberlere dayanır, değişebilir.</p>
+      <ol id="p-takvimliste" class="takvim"></ol>
+    </div>
+    <div class="band" id="p-haber">
+      <h2>Siyaset haberleri</h2>
+      <p class="aciklama">Ülke ajanlarının komşu basınından son dört günde seçtiği haberler. Çeviriyi yapay zekâ yapar ve ikinci kez denetler; denetimden geçmeyen haber gösterilmez. Bu haberler güven puanına ve yüzdelere girmez.</p>
+      <div class="suzgec"><label>Ülke<select id="p-ulke"></select></label><label>Tür<select id="p-tur"></select></label></div>
+      <div id="p-haberliste"></div>
+    </div>
+    <div class="band" id="p-yunanistan"></div>
+    <div class="band" id="p-kktc"></div>
+    <div class="band" id="p-gkry"></div>
+    <div class="band" id="p-bulgaristan"></div>
+    <div class="band" id="p-romanya"></div>
+    <div class="band" id="p-suriye"></div>
+    <div class="band" id="p-lubnan"></div>
+    <div class="band" id="p-irak"></div>
+    <div class="band" id="p-iran"></div>
+    <div class="band" id="p-ermenistan"></div>
+    <div class="band" id="p-azerbaycan"></div>
+    <div class="band" id="p-gurcistan"></div>
+    <div class="band" id="p-rusya"></div>
+    <div class="band" id="p-ukrayna"></div>
+  </section>
+
+  <section id="mavivatan" aria-labelledby="t-mavivatan" hidden>
+    <div class="band" data-bolum="">
+      <h2>Mavi Vatan'da son durum</h2>
+      <p class="aciklama">Türkiye'nin deniz yetki alanlarıyla ilgili bütün başlıklar tek sayfada: anlaşmazlıklar, haberler, ihtimaller, Türkiye'nin seçenekleri ve önümüzdeki tarihler. Yalnızca açık kaynak kullanılır; gemi veya birlik konumu izlenmez.</p>
+      <ol id="v-ozet" class="gelisme"></ol>
+      <p id="v-not" class="ince"></p>
+    </div>
+    <div class="band" id="v-nedir">
+      <h2>Mavi Vatan nedir?</h2>
+      <div id="v-nediric" class="metin"></div>
+    </div>
+    <div class="band" id="v-baslik">
+      <h2>Anlaşmazlık başlıkları</h2>
+      <p class="aciklama">Her başlıkta son gelişme, iki tarafın tutumu ve izlenecek bir sonraki adım yer alır. Kırmızı başlıklar önümüzdeki 90 günde sahada gerilim çıkarabilecek olanlardır.</p>
+      <div id="v-basliklar" class="basliklar"></div>
+    </div>
+    <div class="band" id="v-haber">
+      <h2>Mavi Vatan haberleri</h2>
+      <p class="aciklama">Son yedi günde Ege, Doğu Akdeniz, Kıbrıs ve Libya ile ilgili, güven puanı 35 ve üstü olaylardır. Türü belirsiz haberler yalnızca denizle ilgili bir konu içeriyorsa alınır. Soldaki sayı 100 üzerinden güven puanıdır.</p>
+      <ol id="v-haberliste" class="gelisme"></ol>
+    </div>
+    <div class="band" id="v-ihtimal">
+      <h2>İhtimaller</h2>
+      <p id="v-ihtimalnot" class="aciklama"></p>
+      <table class="gorunum sayili"><thead><tr><th scope="col">Gidişat</th><th scope="col">Olasılık</th><th scope="col">Ne olur?</th></tr></thead><tbody id="v-ihtimaltablo"></tbody></table>
+      <button id="v-senaryoac" type="button" class="baglanti">Senaryoları kanıtları ve haritasıyla aç</button>
+    </div>
+    <div class="band" id="v-yanit">
+      <h2>Türkiye ne yapmalı?</h2>
+      <div id="v-yanitic"></div>
+    </div>
+    <div class="band" id="v-takvim">
+      <h2>Önümüzdeki tarihler</h2>
+      <p class="aciklama">Kesin tarihler resmî ilan veya izinlerden gelir. "Beklenen" yazanlar haberlere dayanır, değişebilir.</p>
+      <ol id="v-takvimliste" class="takvim"></ol>
+    </div>
+    <div class="band" id="v-kaynak">
+      <h2>Kaynaklar</h2>
+      <p id="v-kaynaknot" class="aciklama"></p>
+      <ul id="v-kaynakliste" class="baglantilar"></ul>
+    </div>
+  </section>
+
+  <section id="karne" aria-labelledby="t-karne" hidden>
+    <div class="band">
+      <h2>Tahmin karnesi</h2>
+      <p class="aciklama">Sistemin verdiği her tahmin saklanır. Süresi dolunca neyin gerçekleştiğini sen işaretlersin, karne de tahminin ne kadar isabetli olduğunu hesaplar. Böylece "bu sistem geçmişte ne kadar doğru çıktı?" sorusu ölçülerek yanıtlanır.</p>
+      <ol id="k-ozet" class="gelisme"></ol>
+    </div>
+    <div class="band" id="k-dolanbant">
+      <h2>Süresi dolan tahminler: ne gerçekleşti?</h2>
+      <p class="aciklama">Senaryolardan hangisinin gerçekleştiğini seç. Hiçbiri uymuyorsa "Hiçbiri" de. Kararını bir cümleyle not edersen ileride neden öyle işaretlediğin görülür.</p>
+      <div id="k-dolan"></div>
+    </div>
+    <div class="band" id="k-bekleyenbant">
+      <h2>Süresi dolmamış tahminler</h2>
+      <p class="aciklama">En olası gidişatın altında, tahmin verildiğindeki yüzde ve yeni haberlerle güncellenen şimdiki yüzde yazar. Karne ikisini de puanlar; böylece haberlerle yapılan düzeltmenin işe yarayıp yaramadığı da görülür.</p>
+      <table class="gorunum sayili"><thead><tr><th scope="col">Konu</th><th scope="col">Verildi</th><th scope="col">Süre sonu</th><th scope="col">En olası gidişat</th></tr></thead><tbody id="k-tablo"></tbody></table>
+    </div>
+    <div class="band" id="k-bitenbant">
+      <h2>Sonuçlanan tahminler</h2>
+      <div id="k-biten"></div>
+    </div>
+    <div class="band">
+      <h2>Puan nasıl hesaplanıyor?</h2>
+      <p class="aciklama">Her tahmin için hata puanı hesaplanır (Brier puanı): her senaryoya verilen olasılık ile gerçekleşip gerçekleşmediği (1 ya da 0) arasındaki farkın karesi toplanır. 0 kusursuz tahmindir, 2 tamamen yanlış tahmindir. Karşılaştırma için her senaryoya eşit olasılık veren "bilgisiz" bir tahminin puanı da gösterilir; sistemin puanı bundan düşük değilse tahminler bilgi katmıyor demektir. Bir tahminin yerine aynı gün düzeltilmiş hâli yazılırsa eskisi sayılmaz; daha sonraki bir günde yenisi yazılırsa eskisi de karnede kalır.</p>
+      <p class="aciklama">Karne 21 Aralık 2026'da başladı. Birkaç tahmin sonuçlanmadan ortalamaya güvenilmemeli; anlamlı bir sonuç için en az 20 işaretli tahmin gerekir.</p>
+    </div>
+  </section>
+
+  <section id="siber" aria-labelledby="t-siber" hidden>
+    <div class="band" data-bolum="">
+      <h2>Siberde son durum</h2>
+      <p class="aciklama">Siber saldırı haberleri, resmî uyarılar, ihtimaller ve senaryolar tek sayfada. Yalnızca herkese açık yayınlar okunur; hiçbir sistem taranmaz ve saldırı yöntemi anlatılmaz.</p>
+      <ol id="y-ozet" class="gelisme"></ol>
+      <p id="y-durum" class="ince"></p>
+    </div>
+    <div class="band" id="y-haber">
+      <h2>Siber haberler</h2>
+      <p class="aciklama">Son yedi günün haberleridir. Aynı olayı yazan kaynaklar tek maddede toplanır. Özetleri yerel yapay zekâ yazar; önemli bir karardan önce özgün haberi aç.</p>
+      <div class="suzgec"><label>Tür<select id="y-tur"></select></label><label>Konu<select id="y-konu"></select></label></div>
+      <div id="y-haberliste"></div>
+    </div>
+    <div class="band" id="y-ihtimal">
+      <h2>İhtimaller</h2>
+      <p class="aciklama">Önümüzdeki 90 gün için beş konunun olasılıklarıdır. Konu adına basınca senaryosu açılır.</p>
+      <table class="gorunum ihtimal"><thead><tr><th scope="col">Konu</th><th scope="col">Mevcut durum sürer</th><th scope="col">Sınırlı olay</th><th scope="col">Tırmanma</th><th scope="col">Yumuşama</th></tr></thead><tbody id="y-ihtimaltablo"></tbody></table>
+      <p class="ince aciklama">Yüzdeler yargıya dayanan tahmindir, ölçülmüş değildir. Siber haberler bu yüzdeleri kendiliğinden değiştirmez; yeni haberler senaryonun altında ayrıca gösterilir.</p>
+    </div>
+    <div class="band" id="y-senaryo">
+      <h2>Siber senaryolar</h2>
+      <p id="y-senaryonot" class="aciklama"></p>
+      <div class="secenek" id="y-konular" role="group" aria-label="Siber konu"></div>
+      <h3 id="y-soru"></h3>
+      <p id="y-konuozet" class="aciklama"></p>
+      <div id="y-senaryolar"></div>
+      <div id="y-yeni"></div>
+    </div>
+    <div class="band" id="y-yanit" data-bolum="y-senaryo">
+      <h2>Türkiye ne yapmalı?</h2>
+      <p id="y-yanitnot" class="aciklama"></p>
+      <div id="y-yanitic"></div>
+    </div>
+    <div id="y-hazirlik" data-bolum="y-senaryo"></div>
+    <div class="band" id="y-aktor">
+      <h2>Kim saldırıyor?</h2>
+      <p class="aciklama">Açık kaynaklarda adı geçen ve Türkiye için önem taşıyan gruplardır. Bir saldırının kime ait olduğu çoğu zaman kesin kanıtlanamaz; suçlamayı kimin yaptığı kaynağında yazar.</p>
+      <table class="gorunum sayili"><thead><tr><th scope="col">Grup</th><th scope="col">Kime bağlı?</th><th scope="col">Neyi hedef alıyor?</th><th scope="col">Türkiye için durum</th></tr></thead><tbody id="y-aktortablo"></tbody></table>
+    </div>
+    <div class="band" id="y-acik">
+      <h2>Saldırılarda kullanılan açıklar</h2>
+      <p class="aciklama">ABD Siber Güvenlik Ajansının son 14 günde listeye eklediği ürünlerdir. Listede olması, açığın gerçek saldırılarda kullanıldığını gösterir. Bu ürünü kullanan kurum güncellemeyi hemen yapmalıdır.</p>
+      <table class="gorunum sayili"><thead><tr><th scope="col">Ürün</th><th scope="col">Listeye giriş</th><th scope="col">Açık</th><th scope="col">Türkiye'nin duyurusu</th></tr></thead><tbody id="y-aciktablo"></tbody></table>
+      <div id="y-acikdaha"></div>
+    </div>
+    <div class="band" id="y-sgb">
+      <h2>Türkiye'nin resmî siber uyarıları</h2>
+      <p class="aciklama">Siber Güvenlik Başkanlığının son 14 günde yayımladığı güvenlik duyurularıdır. Metinler kurumun kendi sözleridir.</p>
+      <p id="y-sgbnot" class="ince"></p>
+      <div id="y-sgbliste"></div>
+    </div>
+    <div class="band" id="y-yaptirim">
+      <h2>Siber yaptırımlar</h2>
+      <p class="aciklama">ABD Hazine Bakanlığının ve AB Konseyinin siber saldırılar nedeniyle aldığı son kararlardır.</p>
+      <div id="y-yaptirimliste"></div>
+    </div>
+    <div class="band" id="y-kaynak">
+      <h2>Okunan siber kaynaklar</h2>
+      <p class="aciklama">Şirketler kendi ürünlerini satmak ister, bu yüzden bulguları tek başına kesin sayılmaz. Otomatik okumaya izin vermeyen siteler listeye alınmadı.</p>
+      <div class="kaydir"><table><thead><tr><th scope="col">Kaynak</th><th scope="col">Ülke</th><th scope="col">Tür</th><th scope="col">Son tarama</th></tr></thead><tbody id="y-kaynaktablo"></tbody></table></div>
+    </div>
+  </section>
+
+  <section id="kayitlar" aria-labelledby="t-kayitlar" hidden>
+    <div class="band" data-bolum="">
+      <h2>Resmî kayıtlarda son durum</h2>
+      <p class="aciklama">Haber değil, kurumların kendi duyuru, karar ve verileridir. Haberlerin güven puanını ve senaryo yüzdelerini değiştirmez.</p>
+      <ol id="r-ozet" class="gelisme"></ol>
+    </div>
+    <div class="band" id="r-kurum">
+      <h2>Birleşmiş Milletler ve Atom Enerjisi Ajansı</h2>
+      <p class="aciklama">Son 14 günde bölgemizle ilgili açıklamalardır. Türkçe özetleri yerel yapay zekâ yazar.</p>
+      <div id="r-kurumliste"></div>
+    </div>
+    <div class="band" id="r-yaptirim">
+      <h2>Yaptırımlar</h2>
+      <p class="aciklama">ABD Hazine Bakanlığının ve AB Konseyinin son 45 gündeki kararlarıdır. Yalnızca bölgemizi, terörü, siber saldırıları ve silah yayılmasını ilgilendirenler gösterilir.</p>
+      <div id="r-yaptirimliste"></div>
+    </div>
+    <div class="band" id="r-silah">
+      <h2>ABD'nin silah satışı bildirimleri</h2>
+      <p class="aciklama">Son altı ayda ABD Resmî Gazetesinde yayımlanan ve bölge ülkeleriyle NATO komşularını ilgilendiren bildirimlerdir. Bildirim, satışın kesinleştiğini göstermez; tutar en üst sınırdır.</p>
+      <table class="gorunum sayili"><thead><tr><th scope="col">Alıcı</th><th scope="col">Ne satılıyor?</th><th scope="col">En yüksek tutar</th><th scope="col">Yayın tarihi</th></tr></thead><tbody id="r-silahtablo"></tbody></table>
+    </div>
+    <div class="band" id="r-deniz">
+      <h2>Deniz güvenliği uyarıları</h2>
+      <p class="aciklama">ABD Denizcilik İdaresinin ticari gemiler için yayımladığı ve hâlâ geçerli olan uyarılardır. Gemi konumu veya hareketi izlenmez.</p>
+      <table class="gorunum sayili"><thead><tr><th scope="col">Bölge</th><th scope="col">Tehlike</th><th scope="col">Başlangıç</th><th scope="col">Geçerlilik sonu</th></tr></thead><tbody id="r-deniztablo"></tbody></table>
+    </div>
+    <div class="band" id="r-petrol">
+      <h2>Petrol fiyatı</h2>
+      <p class="aciklama">Brent petrolün varil fiyatıdır. Ani yükseliş, Hürmüz veya Kızıldeniz'deki gerilimin ekonomiye yansıdığını gösterebilir; tek başına kanıt değildir.</p>
+      <dl id="r-petrolic" class="fiyat"></dl>
+      <p id="r-petrolnot" class="ince aciklama"></p>
+    </div>
+    <div class="band" id="r-ucdp">
+      <h2>Çatışma verileri</h2>
+      <p class="aciklama">Uppsala Üniversitesinin çatışma veri programı (UCDP), silahlı çatışmalarda ölenleri olay olay sayar ve her ay yayımlar. Sayılar can kaybı tahminidir; haberlerin güven puanını ve senaryo yüzdelerini değiştirmez. Ülkeler son ayın can kaybına göre sıralanır; ayrıntı için ülkenin adına bas.</p>
+      <p id="u-bos" hidden>Veri henüz indirilmedi. "Güncelle" düğmesine bas.</p>
+      <div id="u-ic">
+        <table class="gorunum sayili ucdp"><thead><tr id="u-bas"></tr></thead><tbody id="u-tablo"></tbody></table>
+        <p id="u-sifir" class="ince aciklama"></p>
+        <h3 id="u-ad" class="ucdpad" tabindex="-1"></h3>
+        <p id="u-ozet" class="aciklama"></p>
+        <div class="ucdpikili">
+          <div><h4 id="u-aybas"></h4><ul class="ucdpanahtar"><li><i class="k1"></i>Netleşmiş kayıt</li><li><i class="k2"></i>Denetlenen kayıt</li></ul><div id="u-ay"></div></div>
+          <div><h4 id="u-yilbas"></h4><ul class="ucdpanahtar"><li><i class="k1"></i>Kesinleşmiş yıllık veri</li></ul><div id="u-yil"></div></div>
+        </div>
+        <h4 id="u-tarafbas"></h4>
+        <ul id="u-taraf" class="ucdptaraf"></ul>
+        <h4>Bu sayılar nasıl okunmalı?</h4>
+        <ul class="aciklama">
+          <li>Aylık veri ön sürümdür. Kesinleşmiş yıllık toplamlarla birebir karşılaştırılmaz.</li>
+          <li>Netleşmiş kayıtta taraflar, yer ve kaynak bellidir. Denetlenen kayıtta bunlardan en az biri belirsizdir; kayıt sonradan değişebilir veya çıkarılabilir.</li>
+          <li>Birkaç haftaya yayılan olayın tamamı bittiği aya yazılır. Bir ayın ani yükselişi bundan da kaynaklanabilir.</li>
+          <li>Yıllık toplamlara yalnızca bir yılda en az 25 can kaybına ulaşmış çatışmalar girer.</li>
+          <li>Buradaki ülke, tarafların değil olayın geçtiği yerin ülkesidir. UCDP, Gazze ve Batı Şeria'yı İsrail ile aynı satırda sayar.</li>
+        </ul>
+        <p id="u-kaynak" class="ince aciklama"></p>
+      </div>
+    </div>
+    <div class="band" id="r-gazete">
+      <h2>Resmî Gazete</h2>
+      <p class="aciklama">Savunma, güvenlik ve milletlerarası anlaşmalarla ilgili başlıklardır. Başlıklar sözcük süzgeciyle seçilir, bu yüzden eksik olabilir.</p>
+      <div id="r-gazeteliste"></div>
+    </div>
+    <div class="band" id="r-tbmm">
+      <h2>Türkiye Büyük Millet Meclisi</h2>
+      <p class="aciklama">Meclis, otomatik okunabilecek bir duyuru akışı sunmuyor. Güncel gündem, kanun ve kararlar aşağıdaki sayfalardan açılır.</p>
+      <ul class="baglantilar">
+        <li><a href="https://www.tbmm.gov.tr/Gundem/GenelKurulGundemi" target="_blank" rel="noopener noreferrer">Genel Kurul gündemi</a></li>
+        <li><a href="https://www.tbmm.gov.tr/Yasama/Kanunlar" target="_blank" rel="noopener noreferrer">Kabul edilen kanunlar</a></li>
+        <li><a href="https://www.tbmm.gov.tr/Yasama/Kararlar" target="_blank" rel="noopener noreferrer">Meclis kararları</a></li>
+      </ul>
+    </div>
+    <div class="band" id="r-kaynak">
+      <h2>Okunan resmî kaynaklar</h2>
+      <p class="aciklama">Her kaynağın son okunma zamanı aşağıdadır.</p>
+      <div class="kaydir"><table><thead><tr><th scope="col">Kaynak</th><th scope="col">Son tarama</th></tr></thead><tbody id="r-kaynaktablo"></tbody></table></div>
+    </div>
+  </section>
+
+  <section id="sosyal" aria-labelledby="t-sosyal" hidden>
+    <div class="band dar" id="m-suz" data-bolum="*"><div class="secenek" id="m-konular" role="group" aria-label="Konu"></div></div>
+    <div class="band" data-bolum="">
+      <h2>Sosyal medyada son üç gün</h2>
+      <p class="aciklama">Burada kurumların, uzmanların ve kullanıcıların herkese açık paylaşımları yer alır. Bu bilgiler tek başına kanıt sayılmaz; haberlerin güven puanını ve senaryo yüzdelerini değiştirmez.</p>
+      <ol id="m-ozet" class="gelisme"></ol>
+      <p id="m-durum" class="ince"></p>
+    </div>
+    <div class="band" id="m-gundem">
+      <h2>Hangi konu olağandan çok konuşuluyor?</h2>
+      <p class="aciklama">Bir konunun etiketlerini bir günde kullanan hesap sayısı, önceki günlerin ortalamasıyla karşılaştırılır. Ortalamayı en az yarısı kadar aşan konu uyarı alır.</p>
+      <table class="gorunum sayili"><thead><tr><th scope="col">Konu</th><th scope="col">Son gün</th><th scope="col">Önceki ortalama</th><th scope="col">Sonuç</th></tr></thead><tbody id="m-gundemtablo"></tbody></table>
+      <p class="ince aciklama">Sayılar Mastodon'dan gelir. Bu ağın kitlesi küçüktür ve çoğunlukla İngilizce yazar; Türkiye'deki kamuoyunu göstermez. Yalnızca toplam sayı tutulur, kişi bilgisi tutulmaz.</p>
+    </div>
+    <div class="band" id="m-soylem">
+      <h2>Taraflar aynı konuyu nasıl anlatıyor?</h2>
+      <p class="aciklama">Her konuda iki tarafın sözleri yan yana durur. Sözler resmî hesaplardan, devlet kaynaklarından ve basının aktardığı demeçlerden alınır. Aynı olaya ait sözleri yerel yapay zekâ seçer ve farkı yazar; kimin haklı olduğuna karar vermez.</p>
+      <div id="m-soylemliste"></div>
+    </div>
+    <div class="band" id="m-resmi">
+      <h2>Resmî kurumlar ne dedi?</h2>
+      <p class="aciklama">Bakanlıkların, orduların, devlet ajanslarının ve uluslararası kuruluşların kendi sitelerinde ve hesaplarında yazdıklarıdır. Kurumun bunu söylediği kesindir, söylediğinin doğru olduğu ayrıca kontrol edilmelidir.</p>
+      <div id="m-resmiliste"></div>
+    </div>
+    <div class="band" id="m-iddia">
+      <h2>Hangi iddialar doğrulanmadı?</h2>
+      <p class="aciklama">En az üç kez paylaşılan ama haber kaynaklarımızda yeterli kanıtı bulunmayan iddialardır. Listede olması yanlış olduğunu göstermez; doğrulanana kadar kullanılmaması gerektiğini gösterir.</p>
+      <div id="m-iddialiste"></div>
+    </div>
+    <div class="band" id="m-yorum">
+      <h2>Uzmanlar ne yorum yaptı?</h2>
+      <p class="aciklama">Düşünce kuruluşlarının görüşleridir. Haber değil yorumdur; kurumun kendi bakış açısını taşıyabilir.</p>
+      <div id="m-yorumliste"></div>
+    </div>
+    <div class="band" id="m-gazeteci">
+      <h2>Gazeteciler ve yorumcular ne yazıyor?</h2>
+      <p class="aciklama">Komşu ülkelerin savunma ve dış politikasını yazan tanınmış gazeteci ve analistlerin herkese açık mesleki paylaşımlarıdır. Haber değil yorum sayılır; güven puanını değiştirmez.</p>
+      <div id="m-gazeteciliste"></div>
+    </div>
+    <div class="band" id="m-ag">
+      <h2>Hangi ağlar taranıyor?</h2>
+      <p class="aciklama">Yalnızca kuralları izin veren ağlar okunur. Hiçbirinde asker, birlik, konvoy veya sevkiyat takibi yapılmaz.</p>
+      <table class="gorunum"><thead><tr><th scope="col">Ağ</th><th scope="col">Durum</th><th scope="col">Açıklama</th></tr></thead><tbody id="m-aglar"></tbody></table>
+      <details id="m-hesaplar"></details>
+    </div>
+    <div class="band" id="m-tg">
+      <h2>Telegram'daki resmî kanallar</h2>
+      <p class="aciklama">Kanal adına basınca kanal Telegram'da açılır. Bir gönderiyi burada görmek için bağlantısını kopyalayıp aşağıya yapıştır.</p>
+      <ul id="m-tgkanal"></ul>
+      <div class="suzgec"><label class="genis">Gönderi bağlantısı<input id="m-tglink" type="url" placeholder="https://t.me/MFARussia/123" autocomplete="off"></label><button id="m-tgac" type="button">Gönderiyi göster</button></div>
+      <p id="m-tgdurum" class="ince" role="status"></p>
+      <div id="m-tgkutu"></div>
+    </div>
+  </section>
+
+  <section id="senaryolar" aria-labelledby="t-senaryolar" hidden>
+    <div class="band konubas">
+      <div>
+        <h2 id="s-soru"></h2>
+        <p id="s-ozet" class="aciklama"></p>
+        <p id="s-not" class="ince"></p>
+      </div>
+      
+    </div>
+    <div class="pafta">
+      <div id="s-secim" role="group" aria-label="Senaryolar"></div>
+      <div class="harita" id="s-harita"><div class="bilgi" id="s-bilgi" hidden></div></div>
+    </div>
+    <div class="sema" id="s-sema" hidden>
+      <div class="sema-cubuk">
+        <div><p class="sema-ad">Hareket şeması</p><ul class="sema-taraf" id="s-semataraf"></ul></div>
+        <ol class="sema-adim" id="s-semaadim" aria-label="Aşamalar"></ol>
+        <div class="sema-dugmeler"><button type="button" id="s-semaoynat">Baştan oynat</button><label><input type="checkbox" id="s-semagoster" checked>Haritada göster</label></div>
+      </div>
+    </div>
+    <div class="band dar">
+      <details class="isaretler"><summary>Harita işaretleri ve son haberler</summary>
+        <ul class="anahtar" id="s-anahtar" aria-label="Harita işaretleri"></ul>
+        <p id="s-haritanot" class="aciklama ince"></p>
+      </details>
+    </div>
+    <div class="bolme" id="s-bolme" role="group" aria-label="Senaryonun ayrıntıları"></div>
+    <div class="band" id="s-p-degerlendirme"></div>
+    <div id="s-p-yanit" hidden><div class="band" id="s-yanit"></div><div id="s-hazirlik"></div></div>
+    <div class="band" id="s-p-cizelge" hidden>
+      <h3>Hareket çizelgesi</h3>
+      <p class="ince aciklama" id="s-semanot"></p>
+      <div class="kaydir"><table class="cizelge gorunum"><thead><tr><th scope="col">Aşama</th><th scope="col">Kod</th><th scope="col">Taraf</th><th scope="col">Hareket</th><th scope="col">Unsur</th></tr></thead><tbody id="s-cizelge"></tbody></table></div>
+    </div>
+    <div class="band" id="s-p-yer" hidden></div>
+    <div class="band">
+      <p class="aciklama ince" id="s-uyari">Senaryolar kesin tahmin değildir; açık kaynaklar bir ülkenin gerçek niyetini gösteremez. Olasılıklar yargıya dayanır, ölçülmüş değildir. Seçenekler açık kaynaktan yapılan değerlendirmedir, resmî görüş değildir. Haritadaki konumlar yaklaşıktır. "Olası yer" işaretleri bir gözlemi değil, senaryodan çıkan değerlendirmeyi gösterir.</p>
+    </div>
+  </section>
+
+  <section id="anlasmalar" aria-labelledby="t-anlasmalar" hidden>
+    <div class="band">
+      <h2>Kim kiminle?</h2>
+      <p class="aciklama">Bir kutuya basınca iki ülke arasındaki kayıtlar aşağıda açılır. Montrö gibi çok taraflı düzenleyici sözleşmeler, çöken ve doğrulanmayan anlaşmalar tabloda yer almaz.</p>
+      <ul class="acar"><li><b class="i-ittifak">İ</b> İttifak</li><li><b class="i-ortak">O</b> İş birliği</li><li><b class="i-baris">B</b> Barış veya ateşkes</li><li><b class="i-gerilim">G</b> Gerilim</li><li><b class="i-catisma">Ç</b> Çatışma</li></ul>
+      <div class="kaydir matris"><table id="a-matris"></table></div>
+    </div>
+    <div class="band">
+      <div class="suzgec">
+        <label>Ülke<select id="a-ulke"></select></label>
+        <label>Karşı taraf<select id="a-karsi"></select></label>
+      </div>
+      <p id="a-adet" class="ince" role="status"></p>
+      <div id="a-liste"></div>
+    </div>
+  </section>
+
+  <section id="kaynaklar" aria-labelledby="t-kaynaklar" hidden>
+    <div class="band">
+      <h2>Kaynak karnesi</h2>
+      <p id="k-dagilim" class="aciklama"></p>
+      <p class="aciklama">Harf notu kaynağın genel güvenilirliğidir (A en iyi, F bilinmiyor). Notlar başlangıç değerlendirmesidir, ölçülmüş sonuç değildir. Değiştirmek için <code>data/kaynaklar.json</code> dosyasındaki "not" alanını düzenleyip uygulamayı yeniden başlat. Sayılar son 7 güne aittir.</p>
+      <div class="kaydir"><table>
+        <thead><tr><th>Ülke</th><th>Kaynak</th><th>Not</th><th>Dil</th><th>Tür</th><th class="s">Askerî haber</th><th class="s">Başka kaynakla teyitli</th><th>Son tarama</th></tr></thead>
+        <tbody id="ktablo"></tbody>
+      </table></div>
+      <h2>Puan nasıl hesaplanıyor?</h2>
+      <p class="aciklama">Puanı yapay zekâ değil, sabit bir formül verir. Her bağımsız kaynak notuna göre katkı yapar; aynı yayın grubundan ya da aynı ajanstan gelen haberler tek kaynak sayılır. "İddia" veya söylenti dili ile yalnızca taraf ülkelerin kaynaklarına dayanma puanı düşürür. Haberlerin çoğu tek tarafın açıklamasını aktarıyorsa puan 74'ü geçemez; böyle bir olay "Teyit edildi" sayılmaz. Kaynaklar arası çelişki şimdilik kendiliğinden saptanmaz. En yüksek puan 95'tir. Puan, olayın kesin doğruluğunu değil eldeki kanıtın gücünü gösterir. Demeçlerde yalnızca sözün söylenmiş olması puanlanır, içeriğinin doğruluğu değil.</p>
+      <h2>Senaryo yüzdeleri nasıl değişiyor?</h2>
+      <p class="aciklama">Yazılmış tahmin, 20 güçlü haber ağırlığında sayılır. Güven puanı 45 ve üstü her yeni olay için yerel yapay zekâ, olayın hangi senaryoyu güçlendirdiğini seçer. Yüzdeyi yapay zekâ değil formül hesaplar ve haberler sonucu en fazla %30 oranında etkileyebilir. Yanlış işaretlediğin olay hesaptan çıkar. Yerel yapay zekâ bu eşleştirmeyi daha önce görmediği 29 örnekte 25 kez doğru yaptı; örnekler yapay zekâ desteğiyle etiketlendi.</p>
+    </div>
+  </section>
+</main>
+<button id="yukari" class="yukari" type="button" hidden>Başa dön</button>
+<dialog id="telefonp" class="pencere" aria-labelledby="telefon-baslik">
+  <div class="kilavuz-ust"><h2 id="telefon-baslik">Telefondan açmak</h2><button type="button" class="kapat" id="telefon-kapat" aria-label="Kapat">×</button></div>
+  <p>Telefon ile bu bilgisayar aynı Wi-Fi ağında olmalı. Mobil veriyle bağlanılamaz.</p>
+  <ol class="telefon-adim">
+    <li>Telefonda tarayıcıyı aç ve şu adresi yaz:<span class="telefon-deger" id="telefon-adres"></span></li>
+    <li>Açılan sayfaya şu erişim kodunu gir:<span class="telefon-deger" id="telefon-kod"></span></li>
+  </ol>
+  <p class="ince">Kod, sunucu her açıldığında değişir. Telefon bir kez girdikten sonra sunucu kapanana kadar yeniden sormaz. On yanlış denemeden sonra kapı kapanır.</p>
+  <div class="kilavuz-alt"><button type="button" id="telefon-tamam" class="tamam">Tamam</button></div>
+</dialog>
+<dialog id="kilavuz" aria-labelledby="kilavuz-baslik">
+  <div class="kilavuz-ust"><h2 id="kilavuz-baslik">Tarassut nasıl kullanılır?</h2><button type="button" class="kapat" id="kilavuz-kapat" aria-label="Kapat">×</button></div>
+  <p>Tarassut, Türkiye ve çevresindeki askerî ve diplomatik gelişmeleri açık kaynaklardan toplar, her haberin güvenilirliğini puanlar ve konu konu olası gidişatları gösterir. Yüzdeler ve öneriler değerlendirmedir, resmî görüş değildir.</p>
+  <h3>Sayfalar</h3>
+  <p class="ince">Sayfanın adına basarsan o sayfa açılır.</p>
+  <dl id="kilavuz-sekmeler" class="kilavuz-liste"></dl>
+  <h3>Terimler</h3>
+  <dl class="kilavuz-liste">
+    <dt>Güven puanı</dt><dd>100 üzerinden. Olayı kaç bağımsız kaynağın bildirdiğine ve bu kaynakların notuna göre hesaplanır. Olayın kesin doğru olduğunu değil, eldeki kanıtın gücünü gösterir. 60 ve üstü güçlü kanıt demektir. Hesabın ayrıntısı Kaynaklar sayfasındadır.</dd>
+    <dt>Yüzde ve aralık</dt><dd>Senaryo yüzdeleri açık kaynaklara dayanan yargıdır, ölçüm değildir. "%40-65" gibi bir aralık, belirsizliğin ne kadar büyük olduğunu gösterir. Yeni haberler yüzdeleri sınırlı ölçüde değiştirir.</dd>
+    <dt>En olası gidişat</dt><dd>Yüzdesi en yüksek senaryo.</dd>
+    <dt>En tehlikeli gidişat</dt><dd>Gerçekleşirse Türkiye'ye en çok zarar verecek senaryo. Olasılığı düşük olabilir; bu yüzden ayrıca gösterilir.</dd>
+    <dt>Hata puanı</dt><dd>Tahmin karnesinde kullanılır. 0 kusursuz, 2 tamamen yanlış demektir. Her senaryoya eşit yüzde veren bilgisiz bir tahminden düşük çıkması gerekir.</dd>
+  </dl>
+  <h3>Kullanım</h3>
+  <ul>
+    <li>Bütün sayfalar soldaki menüdedir. Adının yanında ok bulunan sayfaların alt başlıkları vardır; oka basınca açılır. Telefonda menü, sol üstteki "Menü" düğmesiyle gelir.</li>
+    <li>Sağ üstteki "Güncelle" düğmesi bütün kaynakları hemen yeniden tarar. Ülke ajanları bunu kendiliğinden de yapar: her ajan ülkesini 30 veya 60 dakikada bir tarar. Tarama sürerken sayfayı kullanabilirsin.</li>
+    <li>Senaryolar sayfasında önce soldan konuyu, sonra listeden gidişatı seç. Haritanın altındaki düğmeler değerlendirmeyi, Türkiye'nin seçeneklerini, hareket çizelgesini ve haritadaki yerleri açar.</li>
+    <li>Sağ alttaki "Başa dön" düğmesi sayfanın başına çıkarır.</li>
+    <li>Tarayıcının geri düğmesi bir önceki sayfaya döner.</li>
+    <li>Arz sayfasındaki "Yazdır veya PDF kaydet" düğmesi A4 çıktısı verir.</li>
+    <li>Önemli bir kararda özetle yetinme; haberin altındaki bağlantıdan özgün habere bak.</li>
+  </ul>
+  <div class="kilavuz-alt"><button type="button" id="kilavuz-tamam">Anladım</button></div>
+</dialog>
+<script src="/harita.js"></script>
+<script src="/uygulama.js"></script>
+</body>
+</html>
